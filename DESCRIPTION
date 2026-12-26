@@ -1,0 +1,29 @@
+Package: omnibio
+Type: Package
+Title: Self-Contained Biostatistics with Publication-Ready Tables and Figures
+Version: 1.0.0
+Date: 2026-12-26
+Authors@R: person("Jin Hyun", "Nam", email = "elflini@users.noreply.github.com", role = c("aut", "cre"),
+    comment = "Bio-Health Big Data Lab")
+Description: One command-line interface to the analyses used in clinical and
+    health research: descriptive statistics, t and rank tests, analysis of
+    variance and covariance, contingency tables, diagnostic accuracy, linear,
+    logistic and generalized linear regression, survival analysis, competing
+    risks, repeated measurements, mixed models, generalized estimating
+    equations, multiple imputation, and sample size. All tests and models are
+    estimated by functions of the package itself; no contributed package is
+    needed. Every result shares the same table, figure, interpretation and
+    export functions, including Excel and Word files written without external
+    software.
+License: GPL (>= 3)
+URL: https://elflini.github.io/omnibio/, https://github.com/elflini/omnibio
+BugReports: https://github.com/elflini/omnibio/issues
+Encoding: UTF-8
+Language: en-GB
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: graphics, grDevices, stats, utils
+Suggests: MASS, nlme, survival, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

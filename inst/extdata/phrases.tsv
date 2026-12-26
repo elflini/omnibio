@@ -1,0 +1,38 @@
+key	ko	en
+reject	귀무가설 기각	Reject H0
+keep	귀무가설 기각 못함	Do not reject H0
+na	판정 불가	Not available
+int	모든 수치형 변수가 0이고 범주형 변수가 기준범주일 때 {y}의 추정값은 {b}입니다. 자료 범위 밖의 값일 수 있습니다.	The estimated value of {y} is {b} when all numeric variables are 0 and factors are at their reference level, which may lie outside the data.
+Estimate_num	다른 변수를 고정하면 {v}{G} 1단위 클 때 {y}의 평균이 {a} {dir} (95% CI {lo} ~ {hi}).	Holding the other variables fixed, a one-unit higher {v} goes with a mean of {y} that is {a} {dir} (95% CI {lo} to {hi}).
+Estimate_cat	다른 변수를 고정하면 {l} 군은 {r} 군보다 {y}의 평균이 {a} {dir} (95% CI {lo} ~ {hi}).	Holding the other variables fixed, the mean of {y} is {a} {dir} in {l} than in {r} (95% CI {lo} to {hi}).
+ratio_num	다른 변수를 고정하면 {v}{G} 1단위 클 때 {y}의 {m}{T} {e}배입니다 (95% CI {lo} ~ {hi}).	Holding the other variables fixed, a one-unit higher {v} multiplies the {m} of {y} by {e} (95% CI {lo} to {hi}).
+ratio_cat	다른 변수를 고정하면 {l} 군의 {m}{T} {r} 군의 {e}배입니다 (95% CI {lo} ~ {hi}).	Holding the other variables fixed, the {m} in {l} is {e} times that in {r} (95% CI {lo} to {hi}).
+inter	상호작용 또는 다항항입니다. 계수 {b}만 따로 해석하지 말고 plot_effect()나 tab_emmeans()로 확인하십시오.	Interaction or polynomial term: do not interpret the coefficient {b} on its own; use plot_effect() or tab_emmeans().
+cond	상호작용이 있으므로 상대 변수가 기준범주 또는 0일 때의 값입니다. 	Because of the interaction this applies at the reference level or zero of the other variable. 
+up	큽니다	higher
+down	작습니다	lower
+m_OR	오즈	odds
+m_RR	위험	risk
+m_IRR	발생률	rate
+m_Count ratio	평균 횟수	mean count
+m_Mean ratio	평균	mean
+m_HR	순간위험	hazard
+m_SHR	부분분포 순간위험	subdistribution hazard
+m_TR	생존시간	survival time
+q_t_one	{c}의 모평균이	the mean of {c}
+q_t_paired	짝지은 차이({c})의 평균이	the mean of the paired differences ({c})
+q_t_two	두 군의 모평균 차이({c})가	the difference of the means ({c})
+q_w_two	두 군의 위치 차이({c})가	the shift between the groups ({c})
+q_w_one	{c}의 중심이	the centre of {c}
+two.sided_h0	{q} 기준값({mu})과 같다	{q} equals {mu}
+two.sided_h1	{q} 기준값({mu})과 다르다	{q} differs from {mu}
+two.sided_yes	기준값({mu})과 다르다는 근거가 있습니다	there is evidence that it differs from {mu}
+two.sided_no	기준값({mu})과 다르다는 근거가 충분하지 않습니다	no sufficient evidence that it differs from {mu}
+greater_h0	{q} 기준값({mu}) 이하이다	{q} is at most {mu}
+greater_h1	{q} 기준값({mu})보다 크다	{q} is greater than {mu}
+greater_yes	기준값({mu})보다 크다는 근거가 있습니다	there is evidence that it is greater than {mu}
+greater_no	기준값({mu})보다 크다는 근거가 충분하지 않습니다	no sufficient evidence that it is greater than {mu}
+less_h0	{q} 기준값({mu}) 이상이다	{q} is at least {mu}
+less_h1	{q} 기준값({mu})보다 작다	{q} is less than {mu}
+less_yes	기준값({mu})보다 작다는 근거가 있습니다	there is evidence that it is less than {mu}
+less_no	기준값({mu})보다 작다는 근거가 충분하지 않습니다	no sufficient evidence that it is less than {mu}

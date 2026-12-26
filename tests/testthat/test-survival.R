@@ -1,0 +1,11 @@
+test_that("Kaplan-Meier, log-rank, Cox agree with survival", {
+  skip_if_not_installed("survival"); S <- survival::Surv; k <- fit_km(Surv(time, status) ~ arm, trial); s <- survival::survfit(S(time, status) ~ arm, trial); near(k$tables$Steps[c("surv", "lower", "upper")], cbind(s$surv, s$lower, s$upper)); near(tab_rmst(k, 36)$tables$RMST$RMST, summary(s, rmean = 36)$table[, 5]); near(test_logrank(Surv(time, status) ~ arm, trial)$tables$Test$Chi_squared, survival::survdiff(S(time, status) ~ arm, trial)$chisq)
+  m <- fit_cox(Surv(time, status) ~ arm + age, trial); g <- survival::coxph(S(time, status) ~ arm + age, trial); near(est(m), summary(g)$coef[, c(1, 3)]); near(test_ph(m)$tables[[1]]$Chi_squared, survival::cox.zph(g)$table[, 1]); near(fit_cox(S(time, status) ~ arm + age, trial)$coefficients, coef(m))
+  a <- fit_cox(Surv(start, stop, event) ~ arm, relapse, cluster = "id"); b <- survival::coxph(S(start, stop, event) ~ arm, relapse, cluster = id); near(est(a), summary(b)$coef[, c(1, 4)]); f <- fit_aft(Surv(time, status) ~ arm, trial, "lognormal"); near(f$loglik, survival::survreg(S(time, status) ~ arm, trial, dist = "lognormal")$loglik[2])
+})
+test_that("known answers", {
+  k <- fit_km(Surv(t, d) ~ 1, data.frame(t = c(1, 2, 3, 4, 5), d = c(1, 0, 1, 1, 0))); near(k$tables$Steps$surv, c(.8, .8, .8 * 2 / 3, .8 / 3, .8 / 3)); e <- fit_parametric(Surv(time, status) ~ 1, trial, "exponential"); near(e$tables$Parameters$Estimate, sum(trial$status) / sum(trial$time)); near(predict_surv(e, times = 10)$Survival, exp(-10 * sum(trial$status) / sum(trial$time)))
+  cf <- fit_cif(Surv(time, outcome) ~ 1, trial); t <- tab_cif(cf, 30); near(sum(t$Incidence), 1 - tab_survprob(fit_km(Surv(time, status) ~ 1, trial), 30)$Survival); fg <- fit_finegray(Surv(time, outcome) ~ arm, trial, event = "Death"); expect_equal(fg$ratio, "SHR"); expect_error(fit_cif(Surv(time, status) ~ arm, trial), "factor"); expect_error(fit_km(Surv(time, outcome) ~ arm, trial), "fit_cif")
+  g <- test_gray(Surv(time, outcome) ~ arm, trial)$tables$Test$Chi_squared; near(g, c(21.86966, 11.97793), 1e-4)
+  fr <- fit_cox(Surv(start, stop, event) ~ arm + age, relapse, frailty = "id"); expect_gt(fr$frailty$Theta, 0.2); tv <- fit_cox(Surv(time, status) ~ age + arm, trial, tvc = "age"); expect_length(coef(tv), 4)
+})

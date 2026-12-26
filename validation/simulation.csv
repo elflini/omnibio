@@ -1,0 +1,20 @@
+"Setting","Parameter","Truth","Mean","Coverage","Replicates"
+"MI (pmm, logreg, polyreg), MAR, m = 10","x",0.5,0.503554290513249,0.956,500
+"MI (pmm, logreg, polyreg), MAR, m = 10","b1",0.6,0.604948870294743,0.96,500
+"MI (pmm, logreg, polyreg), MAR, m = 10","kb",0.4,0.405794227674788,0.966,500
+"MI (pmm, logreg, polyreg), MAR, m = 10","kc",0.8,0.802432613352205,0.946,500
+"Complete cases of the same data","x",0.5,0.433538793429533,0.87,500
+"Complete cases of the same data","b1",0.6,0.509814968521246,0.918,500
+"Complete cases of the same data","kb",0.4,0.343283985904964,0.95,500
+"Complete cases of the same data","kc",0.8,0.676652637393848,0.902,500
+"mice, same settings","x",0.5,0.50273544204586,0.958,500
+"mice, same settings","b1",0.6,0.604951942006334,0.96,500
+"mice, same settings","kb",0.4,0.404639428088251,0.938,500
+"mice, same settings","kc",0.8,0.805185954833621,0.94,500
+"Linear mixed model, 24 clusters, random slope","g",0.8,0.777199368760973,0.964,500
+"Linear mixed model, 24 clusters, random slope","t",0.3,0.296967800841529,0.958,500
+"Linear mixed model, 24 clusters, random slope","g:t",0.2,0.202668630858533,0.954,500
+"Logistic mixed model, 150 clusters, 9 points","g",0.8,0.810905252658611,0.952,500
+"Logistic mixed model, 150 clusters, 9 points","t",0.3,0.299745668797115,0.958,500
+"Gamma frailty Cox, 100 clusters of 4","g",0.5,0.493389608056608,0.97,500
+"Fine-Gray, n = 300","x",0.5,0.497544081070664,0.956,500

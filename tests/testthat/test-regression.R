@@ -1,0 +1,11 @@
+test_that("linear regression", {
+  f <- sbp1 ~ arm * sex + sbp0 + I(age^2); m <- fit_lm(f, trial); l <- lm(f, trial); near(est(m, c("Estimate", "SE", "p_value")), summary(l)$coefficients[, c(1, 2, 4)]); near(c(AIC(m), BIC(m)), c(AIC(l), BIC(l))); nd <- data.frame(arm = "Low", sex = "Male", sbp0 = 140, age = 60)
+  near(predict(m, nd, interval = "prediction"), predict(l, nd, interval = "prediction")); i <- as.data.frame(tab_influence(m, Inf)); near(i$Cook[order(i$Row)], cooks.distance(l)); near(compare_models(fit_lm(sbp1 ~ sbp0, trial), fit_lm(sbp1 ~ sbp0 + arm, trial))$tables$Tests$p_value, anova(lm(sbp1 ~ sbp0, trial), lm(sbp1 ~ sbp0 + arm, trial))[2, 6])
+  expect_error(fit_lm(sbp1 ~ sbp0 + I(2 * sbp0), trial), "collinear"); expect_error(predict(m, data.frame(arm = "X", sex = "Male", sbp0 = 1, age = 1)), "Unknown level")
+})
+test_that("generalized linear models", {
+  trial$r <- as.numeric(trial$response == "Yes"); for (k in list(c("binomial", "logit"), c("binomial", "probit"), c("poisson", "log"), c("Gamma", "log"), c("Gamma", "inverse"), c("inverse.gaussian", "1/mu^2"))) { f <- switch(k[1], binomial = r ~ arm + age, poisson = visits ~ arm + offset(log(fu)), cost ~ arm + stage); g <- glm(f, get(k[1])(link = k[2]), trial, control = list(epsilon = 1e-13, maxit = 100)); m <- fit_glm(f, trial, k[1], k[2]); near(est(m), summary(g)$coefficients[, 1:2], 1e-4); near(AIC(m), AIC(g), 1e-4) }
+  a <- fit_logistic(response ~ arm, trial, event = "No"); b <- fit_logistic(response ~ arm, trial, event = "Yes"); near(coef(a), -coef(b)); expect_warning(fit_logistic(y ~ x, data.frame(x = 1:20, y = rep(0:1, each = 10))), "separated")
+  skip_if_not_installed("MASS"); g <- MASS::glm.nb(visits ~ arm + offset(log(fu)), trial); m <- fit_glm(visits ~ arm + offset(log(fu)), trial, "negbin"); near(c(coef(m), m$theta), c(coef(g), g$theta), 1e-4)
+})
+test_that("derived tables", { m <- fit_logistic(response ~ arm + age, trial); expect_equal(nrow(tab_model(m)), 4); u <- as.data.frame(tab_unimulti(m)); near(u$uni_est[4], exp(coef(glm(response ~ age, binomial, trial))[2])); near(tab_predict(m, list(age = 60))$Fit, predict(glm(response ~ arm + age, binomial, trial), data.frame(arm = "Placebo", age = 60), type = "response")) })

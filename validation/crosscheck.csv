@@ -1,0 +1,97 @@
+"area","what","ref","difference","tolerance","ok"
+"Means and ranks","Welch and Student t test: p, limits","stats::t.test",1.77635683940025e-15,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 3","stats::shapiro.test",6.43929354282591e-15,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 5","stats::shapiro.test",8.04911692853238e-16,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 8","stats::shapiro.test",2.22044604925031e-16,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 11","stats::shapiro.test",1.11022302462516e-16,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 12","stats::shapiro.test",0,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 50","stats::shapiro.test",1.28749007982654e-19,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 500","stats::shapiro.test",9.99200722162641e-16,1e-06,TRUE
+"Means and ranks","Shapiro-Wilk W and p, n = 5000","stats::shapiro.test",2.88657986402541e-15,1e-06,TRUE
+"Means and ranks","Rank-sum test, exact: p, estimate, limits","stats::wilcox.test",0,1e-06,TRUE
+"Means and ranks","Rank-sum test with ties: p","stats::wilcox.test",0,1e-06,TRUE
+"Means and ranks","Rank-sum test with ties: estimate, limits","stats::wilcox.test (root to 1e-4)",4.82915767156811e-05,0.001,TRUE
+"Means and ranks","Signed-rank test, exact: p, estimate, limits","stats::wilcox.test",0,1e-06,TRUE
+"Means and ranks","Kruskal-Wallis: H, p","stats::kruskal.test",0,1e-06,TRUE
+"Means and ranks","Bartlett; Brown-Forsythe","stats::bartlett.test, car::leveneTest",3.66373598126302e-15,1e-06,TRUE
+"Means and ranks","Pearson r, limits, p; Spearman rho, p","stats::cor.test",1.21661961742547e-64,1e-06,TRUE
+"ANOVA and ANCOVA","Tukey HSD: p, limits","stats::TukeyHSD",2.66453525910038e-14,1e-06,TRUE
+"ANOVA and ANCOVA","Welch ANOVA: p","stats::oneway.test",0,1e-06,TRUE
+"ANOVA and ANCOVA","Unbalanced two-way: Type III SS, p","car::Anova",3.63797880709171e-12,1e-06,TRUE
+"ANOVA and ANCOVA","Marginal means: estimate, SE","emmeans::emmeans",2.22044604925031e-16,1e-06,TRUE
+"ANOVA and ANCOVA","Simple pairwise comparisons, Tukey: p","emmeans::pairs",2.22044604925031e-16,1e-06,TRUE
+"ANOVA and ANCOVA","ANCOVA: adjusted means; slope test p","emmeans, stats::anova",2.8421709430404e-14,1e-06,TRUE
+"ANOVA and ANCOVA","Repeated measures, mixed design: F","afex::aov_ez",7.105427357601e-14,1e-06,TRUE
+"ANOVA and ANCOVA","  GG and HF epsilon, corrected p, Mauchly W and p","afex, car",4.43342594802498e-07,1e-06,TRUE
+"Categorical data","Chi-squared: statistic, p","stats::chisq.test",0,1e-06,TRUE
+"Categorical data","Fisher exact p, 2 x 2","stats::fisher.test",8.82167672244805e-11,1e-06,TRUE
+"Categorical data","Fisher exact p, 2 x 3","stats::fisher.test",1.54953827546933e-12,1e-06,TRUE
+"Categorical data","Fisher exact p, 2 x 4","stats::fisher.test",1.1980277880852e-11,1e-06,TRUE
+"Categorical data","Fisher exact p, 3 x 3","stats::fisher.test",1.43142164787946e-11,1e-06,TRUE
+"Categorical data","Fisher exact p, 3 x 4","stats::fisher.test",5.05231967373732e-12,1e-06,TRUE
+"Categorical data","Fisher exact p, 4 x 3","stats::fisher.test",2.93476354329414e-12,1e-06,TRUE
+"Categorical data","Conditional odds ratio and exact limits","stats::fisher.test (root to 1e-4)",0.00095272144616132,0.005,TRUE
+"Categorical data","McNemar: asymptotic, corrected, exact p","stats::mcnemar.test, binom.test",0,1e-06,TRUE
+"Categorical data","AUC with DeLong limits","pROC::ci.auc",1.11022302462516e-16,1e-06,TRUE
+"Regression","Linear regression: estimates, SE, p","stats::lm",3.5527136788005e-15,1e-06,TRUE
+"Regression","Leverage, standardised residuals, Cook's distance","stats",2.3303581286882e-13,1e-06,TRUE
+"Regression","Breusch-Pagan and score test: p","lmtest::bptest, car::ncvTest",8.80406858527749e-14,1e-06,TRUE
+"Regression","Generalised VIF","car::vif",0,1e-06,TRUE
+"Regression","Durbin-Watson exact p","lmtest::dwtest",1.09723341523704e-11,1e-06,TRUE
+"Regression","GLM binomial, logit: estimates, SE, AIC","stats::glm",5.25597304568137e-08,5e-05,TRUE
+"Regression","GLM binomial, probit: estimates, SE, AIC","stats::glm",1.32483172454734e-06,5e-05,TRUE
+"Regression","GLM binomial, cloglog: estimates, SE, AIC","stats::glm",1.1500471702397e-05,5e-05,TRUE
+"Regression","GLM poisson, log: estimates, SE, AIC","stats::glm",1.08601322379442e-11,5e-05,TRUE
+"Regression","GLM quasipoisson, log: estimates, SE","stats::glm",5.43649847362104e-12,5e-05,TRUE
+"Regression","GLM Gamma, log: estimates, SE, AIC","stats::glm",1.07273939176089e-07,5e-05,TRUE
+"Regression","GLM Gamma, inverse: estimates, SE, AIC","stats::glm",1.07596745369757e-12,5e-05,TRUE
+"Regression","GLM inverse.gaussian, log: estimates, SE, AIC","stats::glm",2.03655033642614e-06,5e-05,TRUE
+"Regression","GLM inverse.gaussian, 1/mu^2: estimates, SE, AIC","stats::glm",6.18409185965039e-16,5e-05,TRUE
+"Regression","Negative binomial: estimates, SE, theta, log-likelihood","MASS::glm.nb",9.5625729557014e-12,1e-05,TRUE
+"Survival","Kaplan-Meier with limits","survival::survfit",4.44089209850063e-16,1e-06,TRUE
+"Survival","Median survival and lower limits","survival::survfit",0,1e-06,TRUE
+"Survival","RMST and SE","survival::survfit",3.5527136788005e-15,1e-06,TRUE
+"Survival","Log-rank, plain and stratified","survival::survdiff",4.61852778244065e-14,1e-06,TRUE
+"Survival","Cox, efron: estimates, SE, log-likelihood, C-index","survival::coxph",2.27373675443232e-13,1e-06,TRUE
+"Survival","  martingale residuals, dfbeta, test of PH (efron)","survival",1.28785870856518e-14,1e-06,TRUE
+"Survival","Cox, breslow: estimates, SE, log-likelihood, C-index","survival::coxph",4.54747350886464e-13,1e-06,TRUE
+"Survival","  martingale residuals, dfbeta, test of PH (breslow)","survival",1.19904086659517e-14,1e-06,TRUE
+"Survival","Cox: predicted survival with limits","survival::survfit",3.33066907387547e-16,1e-06,TRUE
+"Survival","Stratified Cox","survival::coxph",9.85322934354826e-16,1e-06,TRUE
+"Survival","Andersen-Gill, robust SE","survival::coxph",1.38777878078145e-16,1e-06,TRUE
+"Survival","Time-dependent effect","survival::coxph with tt()",1.44978173910459e-09,1e-06,TRUE
+"Survival","Gamma frailty: variance, marginal log-likelihood","survival::coxph",0.000169443745591025,0.001,TRUE
+"Survival","Gamma frailty at this variance: estimates","survival::coxph",1.38111744263369e-13,1e-06,TRUE
+"Survival","AFT exponential: estimates, SE, log-likelihood","survival::survreg",1.168516677863e-08,1e-05,TRUE
+"Survival","AFT weibull: estimates, SE, log-likelihood","survival::survreg",3.37759666679815e-07,1e-05,TRUE
+"Survival","AFT lognormal: estimates, SE, log-likelihood","survival::survreg",9.61033922997068e-08,1e-05,TRUE
+"Survival","AFT loglogistic: estimates, SE, log-likelihood","survival::survreg",8.94885612834351e-08,1e-05,TRUE
+"Survival","Seven distributions: log-likelihood","omnisurv::fit_parametric",4.65206539956853e-10,1e-05,TRUE
+"Survival","Cumulative incidence","cmprsk::cuminc",5.55111512312578e-16,1e-06,TRUE
+"Survival","  its standard error (different estimators)","cmprsk::cuminc",0.000297671010656336,0.001,TRUE
+"Survival","Gray's test","cmprsk::cuminc",6.3948846218409e-14,1e-06,TRUE
+"Survival","Fine-Gray: estimates, SE","cmprsk::crr",2.99411988707865e-06,1e-05,TRUE
+"Repeated measurements","Random intercept: estimates, SE, REML log-likelihood","lme4::lmer",1.1653411156054e-06,1e-05,TRUE
+"Repeated measurements","  Satterthwaite df","lmerTest",0.000347421873641451,0.01,TRUE
+"Repeated measurements","  Type III F","lmerTest::anova",1.78528136842715e-05,0.001,TRUE
+"Repeated measurements","Random slope: estimates, SE, REML log-likelihood","lme4::lmer",2.3159256033578e-05,1e-04,TRUE
+"Repeated measurements","  Satterthwaite df","lmerTest",0.00829466996320605,0.05,TRUE
+"Repeated measurements","Logistic mixed model, Laplace: estimates, SE","lme4::glmer",0.00112778324378682,0.002,TRUE
+"Repeated measurements","  log-likelihood","lme4::glmer",0.000399903101026666,0.001,TRUE
+"Repeated measurements","Logistic mixed model, 9 quadrature points: estimates, SE","lme4::glmer",1.33939935781369e-06,0.002,TRUE
+"Repeated measurements","  log-likelihood","lme4::glmer",1.18234311230481e-11,0.001,TRUE
+"Repeated measurements","Poisson mixed model: estimates, SE","lme4::glmer",0.000685078125757022,0.002,TRUE
+"Repeated measurements","GEE independence, gaussian: estimates, robust SE","geepack::geeglm",7.105427357601e-15,1e-04,TRUE
+"Repeated measurements","GEE independence, binomial: estimates, robust SE","geepack::geeglm",9.99200722162641e-16,1e-04,TRUE
+"Repeated measurements","GEE independence, poisson: estimates, robust SE","geepack::geeglm",4.30211422042248e-16,1e-04,TRUE
+"Repeated measurements","GEE exchangeable, gaussian: estimates, robust SE","geepack::geeglm",2.61820076730146e-09,1e-04,TRUE
+"Repeated measurements","GEE exchangeable, binomial: estimates, robust SE","geepack::geeglm",2.33342517530488e-08,1e-04,TRUE
+"Repeated measurements","GEE exchangeable, poisson: estimates, robust SE","geepack::geeglm",9.25883530955574e-09,1e-04,TRUE
+"Repeated measurements","GEE ar1, gaussian: estimates, robust SE","geepack::geeglm",2.85918533338148e-06,1e-04,TRUE
+"Repeated measurements","GEE ar1, binomial: estimates, robust SE","geepack::geeglm",8.38119948354255e-06,1e-04,TRUE
+"Repeated measurements","GEE ar1, poisson: estimates, robust SE","geepack::geeglm",1.92576631066754e-06,1e-04,TRUE
+"Repeated measurements","GEE unstructured, gaussian: estimates, robust SE","geepack::geeglm",5.6447810778959e-06,1e-04,TRUE
+"Repeated measurements","GEE unstructured, binomial: estimates, robust SE","geepack::geeglm",1.79109965164903e-07,1e-04,TRUE
+"Repeated measurements","GEE unstructured, poisson: estimates, robust SE","geepack::geeglm",1.76360797099484e-06,1e-04,TRUE
+"Multiple imputation","Rubin's rules: estimates, SE, df, FMI","mice::pool",1.4210854715202e-13,1e-06,TRUE
+"Sample size","Two-sample t, one-way ANOVA, two proportions: N","stats::power.*",0,1e-06,TRUE

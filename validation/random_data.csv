@@ -1,0 +1,43 @@
+"what","reference","datasets","difference","tolerance","ok"
+"t tests: p, lower limit","stats::t.test",296,1.99109287849116e-15,1e-06,TRUE
+"Rank-sum test: p","stats::wilcox.test",296,0,1e-06,TRUE
+"Rank-sum test: limits of the shift","stats::wilcox.test",296,9.87377587806648e-05,0.002,TRUE
+"Kruskal-Wallis: p","stats::kruskal.test",296,0,1e-06,TRUE
+"Chi-squared test: p","stats::chisq.test",294,0,1e-06,TRUE
+"Fisher's exact test, r x c: p","stats::fisher.test",294,3.95715349377213e-10,1e-06,TRUE
+"tab_one(): p as printed (3 decimals)","stats::t.test, lm",296,0,0.0011,TRUE
+"One-way ANOVA: p","stats::lm",296,2.22044604925031e-14,1e-06,TRUE
+"Welch ANOVA: p","stats::oneway.test",296,3.60822483003176e-15,1e-06,TRUE
+"Tukey: adjusted p","stats::TukeyHSD",296,1.38777878078145e-14,1e-05,TRUE
+"Tukey: differences","stats::TukeyHSD",296,5.99520433297585e-15,1e-06,TRUE
+"Linear regression: b, SE, p","stats::lm",294,3.50766187816328e-15,1e-06,TRUE
+"Linear regression: AIC","stats::AIC",294,3.04507434220254e-15,1e-06,TRUE
+"Tests of terms: p","stats::drop1",294,5.42010880622001e-13,1e-06,TRUE
+"Cook's distance","stats::cooks.distance",294,1.10229151038166e-13,1e-06,TRUE
+"Prediction intervals","stats::predict",294,2.66453525910038e-14,1e-06,TRUE
+"Poisson regression: b, SE","stats::glm",295,5.39095563190095e-08,1e-05,TRUE
+"Median survival and limits","survival::survfit",296,0,1e-06,TRUE
+"RMST","survival::survfit",296,6.57406429611781e-16,1e-06,TRUE
+"Log-rank statistic","survival::survdiff",296,1.31006316905768e-14,1e-06,TRUE
+"Cox regression: b, SE","survival::coxph",289,6.80011602582908e-15,1e-05,TRUE
+"C-index","survival::coxph",289,1.11022302462516e-16,1e-06,TRUE
+"Proportional hazards test: p","survival::cox.zph",289,5.32907051820075e-15,1e-05,TRUE
+"Martingale residuals","survival::coxph",289,8.88178419700125e-15,1e-05,TRUE
+"Weibull AFT: b, SE","survival::survreg",292,6.97691589612859e-07,1e-04,TRUE
+"Pearson correlation: p","stats::cor.test",296,2.22044604925031e-16,1e-06,TRUE
+"Shapiro-Wilk: p","stats::shapiro.test",296,3.46389583683049e-13,1e-05,TRUE
+"Signed-rank test: p","stats::wilcox.test",296,0,1e-06,TRUE
+"McNemar: p","stats::mcnemar.test",295,0,1e-06,TRUE
+"Logistic regression: b, SE","stats::glm",271,3.13722141408423e-07,1e-05,TRUE
+"Mixed model: b, SE","lmerTest::lmer",100,1.92657728196322e-05,1e-04,TRUE
+"Mixed model: Satterthwaite df","lmerTest::lmer",100,0.00010429039443096,0.005,TRUE
+"Mixed model: Type III F","lmerTest::anova",100,5.72843931496945e-05,0.001,TRUE
+"Mixed model: marginal means","emmeans",100,5.43581126111192e-07,1e-04,TRUE
+"Logistic mixed model, 9 points: b","lme4::glmer",100,5.11034329786497e-05,0.002,TRUE
+"Logistic mixed model, 9 points: SE","lme4::glmer",91,4.28917791261973e-06,0.01,TRUE
+"GEE, exchangeable: b","geepack::geeglm",100,5.15021478819655e-06,0.01,TRUE
+"Fine-Gray: b, SE","cmprsk::crr",100,0.000837445817870819,0.001,TRUE
+"Gray's test statistic","cmprsk::cuminc",100,5.74124460081172e-15,1e-05,TRUE
+"Cumulative incidence","cmprsk::cuminc",100,1.11022302462516e-16,1e-06,TRUE
+"Random slope: b, SE","lme4::lmer",47,0.000785721173140796,0.002,TRUE
+"Random slope: REML log-likelihood","lme4::lmer",47,3.69655225783339e-07,1e-04,TRUE
