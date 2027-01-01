@@ -1,0 +1,1398 @@
+Dataset	Variable	Type	Values	Missing	Role	Description
+ACTG175	pidnum	integer	10060 to 990100	0	ID	대상자 식별번호
+ACTG175	age	integer	12 to 70	0		기저 연령 (세)
+ACTG175	wtkg	numeric	31 to 159.9	0		기저 체중 (kg)
+ACTG175	hemo	integer	0 to 1	0		혈우병 여부 (0=No; 1=Yes)
+ACTG175	homo	integer	0 to 1	0		동성 간 성적 활동 여부 (0=No; 1=Yes)
+ACTG175	drugs	integer	0 to 1	0		정맥주사 약물 사용력 (0=No; 1=Yes)
+ACTG175	karnof	integer	70 to 100	0		Karnofsky 수행 상태 점수 (0–100)
+ACTG175	oprior	integer	0 to 1	0		이전 비-ZDV 항레트로바이러스 치료 (0=No; 1=Yes)
+ACTG175	z30	integer	0 to 1	0		최근 30일 ZDV 사용 (0=No; 1=Yes)
+ACTG175	zprior	integer	1 to 1	0		이전 ZDV 사용 (0=No; 1=Yes)
+ACTG175	preanti	integer	0 to 2851	0		이전 항레트로바이러스 치료 기간 (일)
+ACTG175	race	integer	0 to 1	0		인종 (0=White; 1=Non-white)
+ACTG175	gender	integer	0 to 1	0		성별 (0=Female; 1=Male)
+ACTG175	str2	integer	0 to 1	0		항레트로바이러스 치료 경험 (0=Naive; 1=Experienced)
+ACTG175	strat	integer	1 to 3	0		이전 항레트로바이러스 치료 기간 층화 (1=Naive; 2=>1 to 52 weeks; 3=>52 weeks)
+ACTG175	symptom	integer	0 to 1	0		증상 여부 (0=Asymptomatic; 1=Symptomatic)
+ACTG175	treat	integer	0 to 1	0		치료 지시자 (0=ZDV only; 1=Other therapy)
+ACTG175	offtrt	integer	0 to 1	0		96주 이전 치료 중단 (0=No; 1=Yes)
+ACTG175	cd40	integer	0 to 1199	0		기저 CD4 세포 수
+ACTG175	cd420	integer	49 to 1119	0		20주 CD4 세포 수
+ACTG175	cd496	integer	0 to 1190	797		96주 CD4 세포 수
+ACTG175	r	integer	0 to 1	0		96주 CD4 관측 여부 (0=Missing; 1=Observed)
+ACTG175	cd80	integer	40 to 5011	0		기저 CD8 세포 수
+ACTG175	cd820	integer	124 to 6035	0		20주 CD8 세포 수
+ACTG175	cens	integer	0 to 1	0		복합 사건 관측 여부 (0=Censored; 1=Event)
+ACTG175	days	integer	14 to 1231	0		복합 사건 또는 중도절단까지 시간 (일)
+ACTG175	arms	integer	0 to 3	0	Group	무작위배정 치료군 (0=ZDV; 1=ZDV + ddI; 2=ZDV + ddC; 3=ddI)
+PBC	id	integer	1 to 418	0	ID	대상자 식별번호
+PBC	time	integer	41 to 4795	0		추적 종료까지 시간 (일)
+PBC	status	integer	0 to 2	0		추적 종료 상태 (0=Censored; 1=Transplant; 2=Death)
+PBC	trt	integer	1 to 2	106	Group	무작위배정 치료군 (1=D-penicillamine; 2=Placebo)
+PBC	age	numeric	26.28 to 78.44	0		등록 시 연령 (세)
+PBC	sex	factor	m, f	0		성별 (m=Male; f=Female)
+PBC	ascites	integer	0 to 1	106		복수 여부 (0=No; 1=Yes)
+PBC	hepato	integer	0 to 1	106		간비대 여부 (0=No; 1=Yes)
+PBC	spiders	integer	0 to 1	106		거미상 혈관종 (0=No; 1=Yes)
+PBC	edema	numeric	0 to 1	0		부종 상태 (0=None; 0.5=Edema without diuretics or resolved with diuretics; 1=Edema despite diuretics)
+PBC	bili	numeric	0.3 to 28	0		혈청 빌리루빈 (mg/dL)
+PBC	chol	integer	120 to 1775	134		혈청 콜레스테롤 (mg/dL)
+PBC	albumin	numeric	1.96 to 4.64	0		혈청 알부민 (g/dL)
+PBC	copper	integer	4 to 588	108		소변 구리 (µg/day)
+PBC	alk.phos	numeric	289 to 13860	106		알칼리성 인산분해효소 (U/L)
+PBC	ast	numeric	26.35 to 457.2	106		AST (U/mL)
+PBC	trig	integer	33 to 598	136		중성지방 (mg/dL)
+PBC	platelet	integer	62 to 721	11		혈소판 수 (10³/µL)
+PBC	protime	numeric	9 to 18	2		프로트롬빈 시간 (초)
+PBC	stage	integer	1 to 4	6		조직학적 단계 (1–4)
+pbcseq	id	integer	1 to 312	0	ID	대상자 식별번호
+pbcseq	futime	integer	41 to 5225	0		Number of days between enrolment and death, transplantation or end of follow-up.
+pbcseq	status	integer	0 to 2	0		추적 종료 상태 (0=Censored; 1=Transplant; 2=Death)
+pbcseq	trt	integer	0 to 1	0	Group	무작위배정 치료군 (1=D-penicillamine; 2=Placebo)
+pbcseq	age	numeric	26.28 to 78.44	0		등록 시 연령 (세)
+pbcseq	sex	factor	m, f	0		성별 (m=Male; f=Female)
+pbcseq	day	integer	0 to 5152	0		등록 후 방문일까지 시간 (일)
+pbcseq	ascites	integer	0 to 1	60		복수 여부 (0=No; 1=Yes)
+pbcseq	hepato	integer	0 to 1	61		간비대 여부 (0=No; 1=Yes)
+pbcseq	spiders	integer	0 to 1	58		거미상 혈관종 (0=No; 1=Yes)
+pbcseq	edema	numeric	0 to 1	0		부종 상태 (0=None; 0.5=Edema without diuretics or resolved with diuretics; 1=Edema despite diuretics)
+pbcseq	bili	numeric	0.1 to 41	0		혈청 빌리루빈 (mg/dL)
+pbcseq	chol	integer	55 to 1775	821		혈청 콜레스테롤 (mg/dL)
+pbcseq	albumin	numeric	1.17 to 8.01	0		혈청 알부민 (방문 시점)
+pbcseq	alk.phos	integer	73 to 13860	60		알칼리성 인산분해효소 (U/L)
+pbcseq	ast	numeric	6.2 to 1205	0		AST (U/mL)
+pbcseq	platelet	integer	40 to 991	73		혈소판 수 (10³/µL)
+pbcseq	protime	numeric	9 to 36	0		프로트롬빈 시간 (초)
+pbcseq	stage	integer	1 to 4	0		조직학적 단계 (1–4)
+aml	time	numeric	5 to 161	0		생존 또는 중도절단 시간
+aml	status	numeric	0 to 1	0		사건 상태
+aml	x	factor	Maintained, Nonmaintained	0	Group	유지 항암치료
+bladder1	id	integer	1 to 118	0	ID	환자 ID
+bladder1	treatment	factor	placebo, pyridoxine, thiotepa	0	Group	치료군
+bladder1	number	integer	1 to 8	0		기저 종양 수
+bladder1	size	integer	1 to 8	0		최대 기저 종양 크기 (cm)
+bladder1	recur	integer	0 to 9	0		재발 수
+bladder1	start	integer	0 to 52	0		구간 시작
+bladder1	stop	integer	0 to 64	0		구간 종료
+bladder1	status	numeric	0 to 3	0		구간 종료 상태 (0=Censored; 1=Recurrence; 2=Bladder disease death; 3=Other death)
+bladder1	rtumor	character	9 values	0		재발 시 종양 수
+bladder1	rsize	character	7 values	0		재발 종양 크기
+bladder1	enum	numeric	1 to 10	0		사건 순번
+cgd	id	integer	1 to 135	0	ID	환자 ID
+cgd	center	factor	13 levels	0		연구기관
+cgd	random	Date	67 values	0		무작위배정 일자
+cgd	treat	factor	placebo, rIFN-g	0	Group	치료군
+cgd	sex	factor	male, female	0		성별
+cgd	age	integer	1 to 44	0		연령 (세)
+cgd	height	numeric	76.3 to 189	0		신장 (cm)
+cgd	weight	numeric	10.4 to 101.5	0		체중 (kg)
+cgd	inherit	factor	X-linked, autosomal	0		유전 형태
+cgd	steroids	numeric	0 to 1	0		기저 스테로이드 사용
+cgd	propylac	numeric	0 to 1	0		기저 항생제 예방요법
+cgd	hos.cat	factor	US:NIH, US:other, Europe:Amsterdam, Europe:other	0		기관 분류
+cgd	tstart	integer	0 to 373	0		구간 시작
+cgd	enum	integer	1 to 8	0		관측 순번
+cgd	tstop	integer	4 to 439	0		구간 종료
+cgd	status	integer	0 to 1	0		감염 상태
+colon	id	numeric	1 to 929	0	ID	환자 ID
+colon	study	numeric	1 to 1	0		연구 코드
+colon	rx	factor	Obs, Lev, Lev+5FU	0	Group	치료군
+colon	sex	numeric	0 to 1	0		성별 (0=Female; 1=Male)
+colon	age	numeric	18 to 85	0		연령 (세)
+colon	obstruct	numeric	0 to 1	0		종양 폐색
+colon	perfor	numeric	0 to 1	0		천공
+colon	adhere	numeric	0 to 1	0		주변 장기 유착
+colon	nodes	numeric	0 to 33	36		양성 림프절 수
+colon	status	numeric	0 to 1	0		사건 상태
+colon	differ	numeric	1 to 3	46		종양 분화도
+colon	extent	numeric	1 to 4	0		국소 확장 범위
+colon	surg	numeric	0 to 1	0		수술 후 등록까지 시간 범주
+colon	node4	numeric	0 to 1	0		양성 림프절 4개 초과
+colon	time	numeric	8 to 3329	0		사건/중도절단까지 (일)
+colon	etype	numeric	1 to 2	0		평가 사건 유형 (1=Recurrence; 2=Death)
+retinopathy	id	integer	5 to 1749	0	ID	환자 ID
+retinopathy	laser	factor	xenon, argon	0		레이저 종류
+retinopathy	eye	factor	right, left	0		눈 (좌/우)
+retinopathy	age	integer	1 to 58	0		당뇨병 진단 연령
+retinopathy	type	factor	juvenile, adult	0		당뇨병 유형
+retinopathy	trt	integer	0 to 1	0	Group	치료 눈 여부 (0=Control; 1=Laser)
+retinopathy	futime	numeric	0.3 to 74.97	0		시력 상실/추적 종료 시간
+retinopathy	status	integer	0 to 1	0		시력 상실 상태 (0=Censored; 1=Visual loss)
+retinopathy	risk	integer	6 to 12	0		눈의 위험도 점수
+gbsg	pid	integer	1 to 1819	0	ID	환자 ID
+gbsg	age	integer	21 to 80	0		연령 (세)
+gbsg	meno	integer	0 to 1	0		폐경 상태
+gbsg	size	integer	3 to 120	0		종양 크기 (mm)
+gbsg	grade	integer	1 to 3	0		종양 등급
+gbsg	nodes	integer	1 to 51	0		양성 림프절 수
+gbsg	pgr	integer	0 to 2380	0		프로게스테론 수용체
+gbsg	er	integer	0 to 1144	0		에스트로겐 수용체
+gbsg	hormon	integer	0 to 1	0	Group	호르몬 치료 (0=No; 1=Yes)
+gbsg	rfstime	integer	8 to 2659	0		무재발 생존기간 (일)
+gbsg	status	integer	0 to 1	0		재발/사망 상태 (0=Alive without recurrence; 1=Recurrence or death)
+ovarian	futime	numeric	59 to 1227	0		생존/중도절단 시간
+ovarian	fustat	numeric	0 to 1	0		사건 상태
+ovarian	age	numeric	38.89 to 74.5	0		연령 (세)
+ovarian	resid.ds	numeric	1 to 2	0		잔존 질환 (1=No; 2=Yes)
+ovarian	rx	numeric	1 to 2	0	Group	치료군
+ovarian	ecog.ps	numeric	1 to 2	0		ECOG 수행 상태
+veteran	trt	numeric	1 to 2	0	Group	치료군 (1=Standard; 2=Test)
+veteran	celltype	factor	squamous, smallcell, adeno, large	0		폐암 조직형
+veteran	time	numeric	1 to 999	0		생존기간
+veteran	status	numeric	0 to 1	0		사건 상태
+veteran	karno	numeric	10 to 99	0		Karnofsky 점수
+veteran	diagtime	numeric	1 to 87	0		진단 후 배정까지 (개월)
+veteran	age	numeric	34 to 81	0		연령 (세)
+veteran	prior	numeric	0 to 10	0		이전 치료 (0=No; 10=Yes)
+rhDNase	id	integer	1 to 647	0	ID	환자 ID
+rhDNase	inst	integer	1 to 51	0		등록기관
+rhDNase	trt	integer	0 to 1	0	Group	치료군 (0=Placebo; 1=rhDNase)
+rhDNase	entry.dt	Date	67 values	0		등록일
+rhDNase	end.dt	Date	92 values	0		추적 종료일
+rhDNase	fev	numeric	16 to 140.8	0		기저 강제호기량
+rhDNase	ivstart	numeric	-49 to 170	400		정맥 항생제 시작 (등록 후 일)
+rhDNase	ivstop	numeric	3 to 175	400		정맥 항생제 종료 (등록 후 일)
+udca1	id	integer	1 to 170	0	ID	환자 ID
+udca1	trt	integer	0 to 1	0	Group	치료군 (0=Placebo; 1=UDCA)
+udca1	stage	integer	0 to 1	0		질환 단계
+udca1	bili	numeric	0.3 to 14.5	0		기저 빌리루빈
+udca1	riskscore	numeric	2.9 to 9.3	1		기저 Mayo 위험점수
+udca1	futime	array	0 to 1896	0		추적 시간
+udca1	status	array	0 to 1	0		사건 상태
+udca2	id	integer	1 to 170	0	ID	환자 ID
+udca2	trt	integer	0 to 1	0	Group	치료군 (0=Placebo; 1=UDCA)
+udca2	stage	integer	0 to 1	0		질환 단계
+udca2	bili	numeric	0.3 to 14.5	0		기저 빌리루빈
+udca2	riskscore	numeric	2.9 to 9.3	8		기저 Mayo 위험점수
+udca2	futime	numeric	0 to 1896	0		추적 시간
+udca2	status	numeric	0 to 1	0		사건 상태
+udca2	endpoint	character	8 values	0		평가 사건 종류
+lung	inst	numeric	1 to 33	1		기관 코드
+lung	time	numeric	5 to 1022	0		생존기간 (일)
+lung	status	numeric	1 to 2	0		사건 상태 (1=Censored; 2=Death)
+lung	age	numeric	39 to 82	0		연령 (세)
+lung	sex	numeric	1 to 2	0		성별 (1=Male; 2=Female)
+lung	ph.ecog	numeric	0 to 3	1		ECOG 수행 상태
+lung	ph.karno	numeric	50 to 100	1		의사 Karnofsky 점수
+lung	pat.karno	numeric	30 to 100	3		환자 Karnofsky 점수
+lung	meal.cal	numeric	96 to 2600	47		식사 열량
+lung	wt.loss	numeric	-24 to 68	14		6개월 체중 감소 (lb)
+nwtco	seqno	integer	1 to 4088	0	ID	환자 ID
+nwtco	instit	integer	1 to 2	0		기관 조직형
+nwtco	histol	integer	1 to 2	0		중앙 조직형
+nwtco	stage	integer	1 to 4	0		질환 단계
+nwtco	study	integer	3 to 4	0		연구 구분
+nwtco	rel	integer	0 to 1	0		재발 여부
+nwtco	edrel	integer	4 to 6209	0		재발까지 시간
+nwtco	age	integer	0 to 191	0		연령 (개월)
+nwtco	in.subcohort	logical	FALSE, TRUE	0		하위 코호트 포함
+myeloid	id	integer	1 to 646	0	ID	환자 ID
+myeloid	trt	character	B, A	0	Group	치료군
+myeloid	sex	factor	f, m	0		성별
+myeloid	flt3	factor	A, B, C	0		FLT3 변이
+myeloid	futime	numeric	4 to 2419	0		사망/추적종료 시간
+myeloid	death	numeric	0 to 1	0		사망 상태 (0=Censored; 1=Death)
+myeloid	txtime	numeric	24 to 1526	282		이식까지 시간
+myeloid	crtime	numeric	21 to 554	192		완전반응까지 시간
+myeloid	rltime	numeric	26 to 1905	420		재발까지 시간
+respiratory	center	integer	1 to 2	0	ID	연구기관
+respiratory	id	integer	1 to 56	0	ID	기관 내 환자 ID
+respiratory	treat	factor	A, P	0	Group	치료 또는 위약 배정군
+respiratory	sex	factor	F, M	0		성별
+respiratory	age	integer	11 to 68	0		기저 연령 (세)
+respiratory	baseline	integer	0 to 1	0		기저 호흡 상태 (0=Poor; 1=Good)
+respiratory	visit	integer	1 to 4	0		방문 순서 (1–4)
+respiratory	outcome	integer	0 to 1	0		방문 시 호흡 상태 (0=Poor; 1=Good)
+respdis	y1	integer	1 to 3	0		방문 1 호흡 상태 (1=Poor; 2=Good; 3=Excellent)
+respdis	y2	integer	1 to 3	0		방문 2 호흡 상태 (1=Poor; 2=Good; 3=Excellent)
+respdis	y3	integer	1 to 3	0		방문 3 호흡 상태 (1=Poor; 2=Good; 3=Excellent)
+respdis	y4	integer	1 to 3	0		방문 4 호흡 상태 (1=Poor; 2=Good; 3=Excellent)
+respdis	trt	integer	0 to 1	0	Group	치료군 (0=Placebo; 1=Active)
+epil	y	numeric	0 to 102	0		2주간 간질 발작 횟수
+epil	trt	factor	placebo, progabide	0	Group	치료 또는 위약군
+epil	base	integer	6 to 151	0		기저 8주간 간질 발작 횟수
+epil	age	integer	18 to 42	0		연령 (세)
+epil	V4	integer	0 to 1	0		4차 기간 지시자
+epil	subject	integer	1 to 59	0	ID	환자 ID
+epil	period	integer	1 to 4	0		측정 기간 순서
+epil	lbase	numeric	-1.362 to 1.863	0		중심화 로그 기저 발작 수
+epil	lage	numeric	-0.4294 to 0.4179	0		중심화 로그 연령
+anorexia	Treat	factor	CBT, Cont, FT	0	Group	신경성 식욕부진 치료군
+anorexia	Prewt	numeric	70 to 94.9	0		치료 전 체중 (lb)
+anorexia	Postwt	numeric	71.3 to 103.6	0		치료 후 체중 (lb)
+indo_rct	id	numeric	1001 to 4003	0	ID	환자 식별번호
+indo_rct	site	factor	1_UM, 2_IU, 3_UK, 4_Case	0		등록 연구기관
+indo_rct	age	numeric	19 to 90	0		연령 (세)
+indo_rct	risk	numeric	1 to 5.5	0		췌장염 위험 점수
+indo_rct	gender	factor	1_female, 2_male	0		성별
+indo_rct	outcome	factor	0_no, 1_yes	0		ERCP 후 췌장염 발생
+indo_rct	sod	factor	0_no, 1_yes	0		Oddi 괄약근 기능장애
+indo_rct	pep	factor	0_no, 1_yes	0		ERCP 후 췌장염 과거력
+indo_rct	recpanc	factor	0_no, 1_yes	0		재발성 췌장염 과거력
+indo_rct	psphinc	factor	0_no, 1_yes	0		췌관 괄약근 절개술
+indo_rct	precut	factor	0_no, 1_yes	0		유두 사전 절개
+indo_rct	difcan	factor	0_no, 1_yes	0		삽관 곤란
+indo_rct	pneudil	factor	0_no, 1_yes	0		유두 풍선 확장술
+indo_rct	amp	factor	0_no, 1_yes	0		팽대부 절제술
+indo_rct	paninj	factor	0_no, 1_yes	0		췌관 조영제 주입
+indo_rct	acinar	factor	0_no, 1_yes	0		영상상 선방 조영
+indo_rct	brush	factor	0_no, 1_yes	0		췌관 솔질 검체 채취
+indo_rct	asa81	factor	0_no, 1_yes, NA_NA	0		아스피린 81 mg 사용
+indo_rct	asa325	factor	0_no, 1_yes, NA_NA	0		아스피린 325 mg 사용
+indo_rct	asa	factor	0_no, 1_yes, NA_NA	0		아스피린 사용
+indo_rct	prophystent	factor	0_no, 1_yes	0		예방적 췌관 스텐트
+indo_rct	therastent	factor	0_no, 1_yes	0		치료적 췌관 스텐트
+indo_rct	pdstent	factor	0_no, 1_yes	0		췌관 스텐트 사용
+indo_rct	sodsom	factor	0_no, 1_yes	0		Oddi 괄약근 내압검사
+indo_rct	bsphinc	factor	0_no, 1_yes	0		담도 괄약근 절개술
+indo_rct	bstent	factor	0_no, 1_yes	0		담도 스텐트 삽입
+indo_rct	chole	factor	0_no, 1_yes	0		총담관 결석
+indo_rct	pbmal	factor	0_no, 1_yes	0		췌장 또는 담도 악성종양
+indo_rct	train	factor	0_no, 1_yes	0		수련의 시술 참여
+indo_rct	status	factor	0_inpatient, 1_outpatient	0		외래·입원 상태
+indo_rct	type	factor	0_no SOD, 1_type 1, 2_type 2, 3_type 3	0		Oddi 괄약근 기능장애 유형 (0–3)
+indo_rct	rx	factor	0_placebo, 1_indomethacin	0	Group	Indomethacin 또는 위약 배정군
+indo_rct	bleed	numeric	1 to 2	575		위장관 출혈 발생
+polyps	participant_id	character	22 values	0	ID	환자 ID
+polyps	sex	factor	female, male	0		성별
+polyps	age	numeric	13 to 50	0		연령 (세)
+polyps	baseline	integer	5 to 318	0		기저 대장 용종 수
+polyps	treatment	factor	placebo, sulindac	0	Group	Sulindac 또는 위약 배정군
+polyps	number3m	integer	1 to 347	0		3개월 대장 용종 수
+polyps	number12m	numeric	1 to 63	2		12개월 대장 용종 수
+scurvy	study_id	character	12 values	0	ID	재구성 대상자 ID
+scurvy	treatment	factor	cider, citrus, dilute_sulfuric_acid, purgative_mixture, sea_water, vinegar	0	Group	괴혈병 치료군
+scurvy	dosing_regimen_for_scurvy	character	1 quart per day, 25 drops of elixir of vitriol, three times a day, two spoonfuls, three times daily, half pint daily, two lemons and an orange daily, a nutmeg-sized paste of garlic, mustard seed, horseradish, balsam of Peru, and gum myrrh three times a day	0		치료 용량 및 투여 일정 설명
+scurvy	gum_rot_d6	factor	0_none, 1_mild, 2_moderate, 3_severe	0		6일째 잇몸 병변 중증도
+scurvy	skin_sores_d6	factor	0_none, 1_mild, 2_moderate, 3_severe	0		6일째 피부 병변 중증도
+scurvy	weakness_of_the_knees_d6	factor	0_none, 1_mild, 2_moderate, 3_severe	0		6일째 무릎 쇠약 중증도
+scurvy	lassitude_d6	factor	0_none, 1_mild, 2_moderate, 3_severe	0		6일째 전신 쇠약 중증도
+scurvy	fit_for_duty_d6	factor	0_no, 1_yes	0		6일째 선원 업무 수행 가능 여부
+strep_tb	patient_id	character	107 values	0	ID	재구성 환자 ID
+strep_tb	arm	factor	Streptomycin, Control	0	Group	Streptomycin 또는 대조군
+strep_tb	dose_strep_g	numeric	0 to 2	0		Streptomycin 용량 (g)
+strep_tb	dose_PAS_g	numeric	0 to 0	0		PAS 용량 (g)
+strep_tb	gender	factor	F, M	0		성별
+strep_tb	baseline_condition	factor	1_Good, 2_Fair, 3_Poor	0		기저 전신 상태
+strep_tb	baseline_temp	factor	1_98-98.9F, 2_99-99.9F, 3_100-100.9F, 4_100F+	0		기저 체온 범주
+strep_tb	baseline_esr	factor	1_0-10, 2_11-20, 3_21-50, 4_51+	1		기저 적혈구 침강속도 범주
+strep_tb	baseline_cavitation	factor	no, yes	0		기저 흉부 영상 공동 여부
+strep_tb	strep_resistance	factor	1_sens_0-8, 2_mod_8-99, 3_resist_100+	0		6개월 Streptomycin 내성 등급
+strep_tb	radiologic_6m	factor	6_Considerable_improvement, 5_Moderate_improvement, 4_No_change, 3_Moderate_deterioration, 2_Considerable_deterioration, 1_Death	0		6개월 흉부 영상 반응 등급
+strep_tb	rad_num	numeric	1 to 6	0		6개월 흉부 영상 반응 순위 점수 (1–6)
+strep_tb	improved	logical	TRUE, FALSE	0		영상 반응 호전 여부
+actg320	id	integer	1 to 1156	0	ID	Identification Code
+actg320	time	numeric	1 to 364	0		Time to AIDS diagnosis or death (days).
+actg320	censor	integer	0 to 1	0		Event indicator. 1 = AIDS defining diagnosis, 0 = Otherwise.
+actg320	time_d	numeric	1 to 364	0		Time to death (days)
+actg320	censor_d	integer	0 to 1	0		Event indicator for death (only). 1 = Death, 0 = Otherwise.
+actg320	tx	integer	0 to 1	0	Group	Treatment indicator. 1 = Treatment includes IDV, 0 = Control group.
+actg320	txgrp	factor	1, 2, 3, 4	0		Treatment group indicator. 1 = ZDV + 3TC. 2 = ZDV + 3TC + IDV. 3 = d4T + 3TC. 4 = d4T + 3TC + IDV.
+actg320	strat2	integer	0 to 1	0		CD4 stratum at screening. 0 = CD4 <= 50. 1 = CD4 > 50.
+actg320	sex	numeric	0 to 1	0		0 = Male. 1 = Female.
+actg320	raceth	factor	1, 2, 3, 4, 5	0		Race/Ethnicity. 1 = White Non-Hispanic. 2 = Black Non-Hispanic. 3 = Hispanic. 4 = Asian, Pacific Islander. 5 = American Indian, Alaskan Native. 6 = Other/unknown.
+actg320	ivdrug	factor	1, 2, 3	0		IV drug use history. 1 = Never. 2 = Currently. 3 = Previously.
+actg320	hemophil	integer	0 to 1	0		Hemophiliac. 1 = Yes. 0 = No.
+actg320	karnof	factor	70, 80, 90, 100	0		Karnofsky Performance Scale. 100 = Normal; no complaint no evidence of disease. 90 = Normal activity possible; minor signs/symptoms of disease. 80 = Normal activity with effort; some signs/symptoms of disease. 70 = Cares for self; normal activity/active work not possible.
+actg320	cd4	numeric	0 to 392	0		Baseline CD4 count (Cells/Milliliter).
+actg320	priorzdv	numeric	3 to 312	0		Months of prior ZDV use (months).
+actg320	age	numeric	15 to 73	0		Age at Enrollment (years).
+actg019	outcome	integer	0 to 1	0		outcome variable with 1 indicating death, development of AIDS or AIDS-related complex (ARC) and 0 otherwise
+actg019	age	integer	19 to 71	0		patient age in years
+actg019	treatment	integer	0 to 1	0	Group	treatment indicator, 0 = placebo, 1 = AZT
+actg019	race	integer	0 to 1	0		race indicator, 0 = non-white, 1 = white
+actg019	cd4	integer	30 to 704	0		CD4 cell count
+actg036	outcome	integer	0 to 1	0		outcome variable with 1 indicating death, development of AIDS or AIDS-related complex (ARC) and 0 otherwise
+actg036	age	integer	12 to 66	0		patient age in years
+actg036	treatment	integer	0 to 1	0	Group	treatment indicator, 0 = placebo, 1 = AZT
+actg036	race	integer	0 to 1	0		race indicator, 0 = non-white, 1 = white
+actg036	cd4	numeric	22 to 743.5	0		CD4 cell count
+aids_ddi_ddc	patient	factor	467 levels	0	ID	patients identifier; in total there are 467 patients.
+aids_ddi_ddc	Time	numeric	0.47 to 21.4	0		the time to death or censoring.
+aids_ddi_ddc	death	integer	0 to 1	0		a numeric vector with 0 denoting censoring and 1 death.
+aids_ddi_ddc	CD4	numeric	0 to 24.12	0		the CD4 cells count.
+aids_ddi_ddc	obstime	integer	0 to 18	0		the time points at which the CD4 cells count was recorded.
+aids_ddi_ddc	drug	factor	ddC, ddI	0	Group	a factor with levels ddC denoting zalcitabine and ddI denoting didanosine.
+aids_ddi_ddc	gender	factor	female, male	0		a factor with levels female and male.
+aids_ddi_ddc	prevOI	factor	noAIDS, AIDS	0		a factor with levels AIDS denoting previous opportunistic infection (AIDS diagnosis) at study entry, and noAIDS denoting no previous infection.
+aids_ddi_ddc	AZT	factor	intolerance, failure	0		a factor with levels intolerance and failure denoting AZT intolerance and AZT failure, respectively.
+aids_ddi_ddc	start	integer	0 to 18	0		Start of the interval (counting-process format). Not described in the source documentation.
+aids_ddi_ddc	stop	numeric	0.47 to 21.4	0		End of the interval (counting-process format). Not described in the source documentation.
+aids_ddi_ddc	event	numeric	0 to 1	0		Event indicator of the interval (counting-process format). Not described in the source documentation.
+otitis_bacteria	y	factor	n, y	0		presence or absence: a factor with levels n and y.
+otitis_bacteria	ap	factor	a, p	0	Group	active/placebo: a factor with levels a and p.
+otitis_bacteria	hilo	factor	hi, lo	0		hi/low compliance: a factor with levels hi amd lo.
+otitis_bacteria	week	integer	0 to 11	0		numeric: week of test.
+otitis_bacteria	ID	factor	50 levels	0	ID	subject ID: a factor.
+otitis_bacteria	trt	factor	placebo, drug, drug+	0		a factor with levels placebo, drug and drug+, a re-coding of ap and hilo.
+malaria_vaccine	treatment	factor	placebo, vaccine	0	Group	Whether a person was given the experimental vaccine or a placebo.
+malaria_vaccine	outcome	factor	infection, no infection	0		Whether the person got an infection or no infection.
+covid_vaccine_teens	group	factor	vaccine, placebo	0	Group	Study group: vaccine (Pfizer-BioNTech COVID-19 vaccine administered) or placebo.
+covid_vaccine_teens	outcome	factor	COVID-19, no COVID-19	0		Study outcome: COVID-19 or no COVID-19.
+sinusitis	group	factor	control, treatment	0	Group	a factor with levels control and treatment
+sinusitis	self_reported_improvement	factor	no, yes	0		a factor with levels no and yes
+polio_salk	Experiment	factor	ObservedControl, RandomizedControl	0		a factor with levels ObservedControl RandomizedControl
+polio_salk	Group	factor	Controls, Grade2NotInoculated, IncompleteVaccinations, NotInoculated, Placebo, Vaccinated	0	Group	a factor with levels Controls Grade2NotInoculated IncompleteVaccinations NotInoculated Placebo Vaccinated
+polio_salk	Population	integer	8484 to 725200	0		the size of the population in each group in each experiment
+polio_salk	Paralytic	integer	1 to 330	0		the number of cases of paralytic polio observed in that group
+polio_salk	NonParalytic	integer	0 to 61	0		the number of cases of paralytic polio observed in that group
+polio_salk	FalseReports	integer	0 to 48	0		the number of cases initially reported as polio, but later determined not to be polio in that group
+vitamin_c_cold	Treatment	factor	Placebo, VitC	0	Group	a factor with levels "Placebo" and "VitC"
+vitamin_c_cold	Cold	integer	302 to 335	0		the number of who got colds
+vitamin_c_cold	NoCold	integer	76 to 105	0		the number that did not get any colds
+ist	HOSPNUM	integer	1 to 568	0		Randomisation data: Hospital number
+ist	RDELAY	integer	1 to 48	0		Randomisation data: Delay between stroke and randomisation in hours
+ist	RCONSC	character	D, F, U	0		Randomisation data: Conscious state at randomisation (F - fully alert, D - drowsy, U - unconscious)
+ist	SEX	character	M, F	0		Randomisation data: M=male; F=female
+ist	AGE	integer	16 to 99	0		Randomisation data: Age in years
+ist	RSLEEP	character	Y, N	0		Randomisation data: Symptoms noted on waking (Y/N)
+ist	RATRIAL	character	, Y, N	0		Randomisation data: Atrial fibrillation (Y/N); not coded for pilot phase - 984 patients
+ist	RCT	character	Y, N	0		Randomisation data: CT before randomisation (Y/N)
+ist	RVISINF	character	Y, N	0		Randomisation data: Infarct visible on CT (Y/N)
+ist	RHEP24	character	, N, Y	0		Randomisation data: Heparin within 24 hours prior to randomisation (Y/N)
+ist	RASP3	character	, N, Y	0		Randomisation data: Aspirin within 3 days prior to randomisation (Y/N)
+ist	RSBP	integer	70 to 295	0		Randomisation data: Systolic blood pressure at randomisation (mmHg)
+ist	RDEF1	character	N, Y, C	0		Randomisation data: Face deficit (Y/N/C=can't assess)
+ist	RDEF2	character	N, Y, C	0		Randomisation data: Arm/hand deficit (Y/N/C=can't assess)
+ist	RDEF3	character	N, Y, C	0		Randomisation data: Leg/foot deficit (Y/N/C=can't assess)
+ist	RDEF4	character	Y, N, C	0		Randomisation data: Dysphasia (Y/N/C=can't assess)
+ist	RDEF5	character	N, Y, C	0		Randomisation data: Hemianopia (Y/N/C=can't assess)
+ist	RDEF6	character	Y, N, C	0		Randomisation data: Visuospatial disorder (Y/N/C=can't assess)
+ist	RDEF7	character	N, Y, C	0		Randomisation data: Brainstem/cerebellar signs (Y/N/C=can't assess)
+ist	RDEF8	character	Y, N, C	0		Randomisation data: Other deficit (Y/N/C=can't assess)
+ist	STYPE	character	PACS, LACS, POCS, OTH, TACS	0		Randomisation data: Stroke subtype (TACS/PACS/POCS/LACS/other)
+ist	RDATE	character	65 values	0		Randomisation data: Date of randomisation
+ist	HOURLOCAL	integer	0 to 99	0		Randomisation data: Local time – hours
+ist	MINLOCAL	integer	0 to 99	0		Randomisation data: Local time – minutes
+ist	DAYLOCAL	integer	1 to 7	0		Randomisation data: Estimate of local day of week (assuming RDATE is Oxford)
+ist	RXASP	character	Y, N	0	Group	Randomisation data: Trial aspirin allocated (Y/N)
+ist	RXHEP	character	N, L, H, M	0		Randomisation data: Trial heparin allocated (M/L/N) \[M is coded as H=high in pilot\]
+ist	DASP14	character	Y, N, y, n, U, 	0		Data collected on 14 day/discharge form about treatments given in hospital: Aspirin given for 14 days or till death or discharge (Y/N)
+ist	DASPLT	character	Y, N, , U	0		Data collected on 14 day/discharge form about treatments given in hospital: Discharged on long term aspirin (Y/N)
+ist	DLH14	character	N, Y, U, 	0		Data collected on 14 day/discharge form about treatments given in hospital: Low dose heparin given for 14 days or till death/discharge (Y/N)
+ist	DMH14	character	, N, Y, U	0		Data collected on 14 day/discharge form about treatments given in hospital: Date of Major non-cerebral haemorrhage (yyyy/mm/dd)
+ist	DHH14	character	N, Y, 	0		Data collected on 14 day/discharge form about treatments given in hospital: Medium dose heparin given for 14 days etc in pilot (combine with above)
+ist	ONDRUG	integer	0 to 14	1		Data collected on 14 day/discharge form about treatments given in hospital: Estimate of time in days on trial treatment
+ist	DSCH	character	, N, Y, U	0		Data collected on 14 day/discharge form about treatments given in hospital: Non trial subcutaneous heparin (Y/N)
+ist	DIVH	character	, N, Y, U	0		Data collected on 14 day/discharge form about treatments given in hospital: Non trial intravenous heparin (Y/N)
+ist	DAP	character	N, Y, , U	0		Data collected on 14 day/discharge form about treatments given in hospital: Non trial antiplatelet drug (Y/N)
+ist	DOAC	character	N, Y, , U	0		Data collected on 14 day/discharge form about treatments given in hospital: Other anticoagulants (Y/N)
+ist	DGORM	character	N, Y, , U	0		Data collected on 14 day/discharge form about treatments given in hospital: Glycerol or manitol (Y/N)
+ist	DSTER	character	N, Y, , U	0		Data collected on 14 day/discharge form about treatments given in hospital: Steroids (Y/N)
+ist	DCAA	character	N, Y, , U	0		Data collected on 14 day/discharge form about treatments given in hospital: Calcium antagonists (Y/N)
+ist	DHAEMD	character	N, , Y, U	0		Data collected on 14 day/discharge form about treatments given in hospital: Haemodilution (Y/N)
+ist	DCAREND	character	, N, Y, U	0		Data collected on 14 day/discharge form about treatments given in hospital: Carotid surgery (Y/N)
+ist	DTHROMB	character	, N, Y, U	0		Data collected on 14 day/discharge form about treatments given in hospital: Thrombolysis (Y/N)
+ist	DMAJNCH	character	N, Y, U, 	0		Data collected on 14 day/discharge form about treatments given in hospital: Major non-cerebral haemorrhage (Y/N)
+ist	DMAJNCHD	integer	0 to 267	19286		Data collected on 14 day/discharge form about treatments given in hospital: Date of Major non-cerebral haemorrhage (yyyy/mm/dd)
+ist	DMAJNCHX	character	118 values	0		Data collected on 14 day/discharge form about treatments given in hospital: Comment of Major non-cerebral haemorrhage
+ist	DSIDE	character	N, Y, U, 	0		Data collected on 14 day/discharge form about treatments given in hospital: Other side effect (Y/N)
+ist	DSIDED	integer	0 to 368	18802		Data collected on 14 day/discharge form about treatments given in hospital: Date of Other side effect
+ist	DSIDEX	character	516 values	0		Data collected on 14 day/discharge form about treatments given in hospital: Comment of Other side effect
+ist	DDIAGISC	character	Y, N, u, U, 	0		Final diagnosis of initial event: Ischaemic stroke
+ist	DDIAGHA	character	N, Y, , U	0		Final diagnosis of initial event: Haemorrhagic stroke
+ist	DDIAGUN	character	N, Y, , U	0		Final diagnosis of initial event: Indeterminate stroke
+ist	DNOSTRK	character	N, Y, , U	0		Final diagnosis of initial event: Not a stroke
+ist	DNOSTRKX	character	253 values	0		Final diagnosis of initial event: Comment on Not a stroke
+ist	DRSISC	character	N, Y, , U	0		Recurrent stroke within 14 days: Ischaemic recurrent stroke
+ist	DRSISCD	integer	0 to 252	19022		Recurrent stroke within 14 days: Date of Ischaemic recurrent stroke (yyyy/mm/dd)
+ist	DRSH	character	N, Y, U, 	0		Recurrent stroke within 14 days: Haemorrhagic stroke
+ist	DRSHD	integer	0 to 65	19338		Recurrent stroke within 14 days: Date of Haemorrhagic stroke (yyyy/mm/dd)
+ist	DRSUNK	character	, N, Y, U	0		Recurrent stroke within 14 days: Unknown type
+ist	DRSUNKD	integer	0 to 101	19175		Recurrent stroke within 14 days: Date of Unknown type (yyyy/mm/dd)
+ist	DPE	character	N, Y, U, 	0		Other events within 14 days: Pulmonary embolism
+ist	DPED	integer	0 to 69	19310		Other events within 14 days: Date of Pulmonary embolism (yyyy/mm/dd)
+ist	DALIVE	character	N, Y, , U	0		Recurrent stroke within 14 days: Discharged alive from hospital
+ist	DALIVED	integer	0 to 392	9113		Recurrent stroke within 14 days: Date Discharged alive from hospital
+ist	DPLACE	character	7 values	0		Other events within 14 days: Discharge destination (A-Home /B-Relatives home /C-Residential care /D-Nursing home /E-Other hospital departments /U-Unknown)
+ist	DDEAD	character	N, Y, , U	0		Other events within 14 days: Dead on discharge form
+ist	DDEADD	integer	0 to 579	17401		Date of dead on discharge form (yyyy/mm/dd); NOTE: this death is not necessarily within 14 days of randomisation
+ist	DDEADC	integer	0 to 8	17101		Other events within 14 days: Cause of death (1-Initial stroke/2-Recurrent stroke (ischaemic or unknown /3-Recurrent stroke (haemorrhagic)/4-Pneumonia /5-Coronary heart disease/6-Pulmonary embolism /7-Other vascular or unknown/8-Non-vascular/0-unknown)
+ist	DDEADX	character	139 values	0		Other events within 14 days: Comment on death
+ist	FDEAD	character	N, U, Y, 	0		Data collected at 6 months: Dead at six month follow-up (Y/N)
+ist	FLASTD	integer	0 to 606	19377		Data collected at 6 months: Date of last contact
+ist	FDEADD	integer	0 to 579	15089		Data collected at 6 months: Date of death; NOTE: this death is not necessarily within 6 months of randomisation
+ist	FDEADC	integer	0 to 8	15071		Data collected at 6 months: Cause of death (1-Initial stroke /2-Recurrent stroke (ischaemic or unknown) /3-Recurrent stroke (haemorrhagic) /4-Pneumonia /5-Coronary heart disease /6-Pulmonary embolism /7-Other vascular or unknown /8-Non-vascular /0-unknown)
+ist	FDEADX	character	383 values	0		Data collected at 6 months: Comment on death
+ist	FRECOVER	character	N, Y, U, 	0		Data collected at 6 months: Fully recovered at 6 month follow-up (Y/N)
+ist	FDENNIS	character	Y, N, U, 	0		Data collected at 6 months: Dependent at 6 month follow-up (Y/N)
+ist	FPLACE	character	7 values	0		Data collected at 6 months: Place of residance at 6 month follow-up ( A-Home /B-Relatives home /C-Residential care /D-Nursing home /E-Other hospital departments /U-Unknown)
+ist	FAP	character	, U, N, Y, n	0		Data collected at 6 months: On antiplatelet drugs
+ist	FOAC	character	, U, N, Y	0		Data collected at 6 months: On anticoagulants
+ist	FU1_RECD	integer	0 to 1036	13		Other data and derived variables: Date discharge form received
+ist	FU2_DONE	integer	0 to 1573	99		Other data and derived variables: Date 6 month follow-up done
+ist	COUNTRY	character	36 values	0		Other data and derived variables: Abbreviated country code
+ist	CNTRYNUM	integer	1 to 44	0		Other data and derived variables: Country code
+ist	FU1_COMP	integer	0 to 957	470		Other data and derived variables: Date discharge form completed
+ist	NCCODE	character	26 values	0		Other data and derived variables: Coding of compliance (see Table 3) doi:#110.1186/1745-6215-13-24doi:10.1186/1745-6215-13-24
+ist	CMPLASP	character	Y, N, 	0		Other data and derived variables: Compliant for aspirin
+ist	CMPLHEP	character	Y, N, 	0		Other data and derived variables: Compliant for heparin
+ist	DIED	integer	0 to 1	0		Other data and derived variables: Indicator variable for death (1=died; 0=did not die)
+ist	TD	integer	0 to 1322	2		Other data and derived variables: Time of death or censoring in days
+ist	EXPDD	numeric	0.0891 to 0.9952	0		Other data and derived variables: Predicted probability of death/dependence at 6 month
+ist	EXPD6	numeric	0.0035 to 0.9012	0		Other data and derived variables: Predicted probability of death at 6 month
+ist	EXPD14	numeric	0.005 to 0.5761	0		Other data and derived variables: Predicted probability of death at 14 days
+ist	SET14D	integer	0 to 1	0		Other data and derived variables: Know to be dead or alive at 14 days (1=Yes, 0=No); this does not necessarily mean that we know outcome at 6 monts – see OCCODE for this
+ist	ID14	integer	0 to 1	0		Other data and derived variables: Indicator of death at 14 days
+ist	OCCODE	integer	0 to 9	0		Other data and derived variables: Six month outcome ( 1-dead /2-dependent /3-not recovered /4-recovered /8 or 9 – missing status
+ist	DEAD1	integer	0 to 1	0		Indicator variables for specific causes of death: Initial stroke
+ist	DEAD2	integer	0 to 1	0		Indicator variables for specific causes of death: Reccurent ischaemic/unknown stroke
+ist	DEAD3	integer	0 to 1	0		Indicator variables for specific causes of death: Reccurent haemorrhagic stroke
+ist	DEAD4	integer	0 to 1	0		Indicator variables for specific causes of death: Pneumonia
+ist	DEAD5	integer	0 to 1	0		Indicator variables for specific causes of death: Coronary heart disease
+ist	DEAD6	integer	0 to 1	0		Indicator variables for specific causes of death: Pulmonary embolism
+ist	DEAD7	integer	0 to 1	0		Indicator variables for specific causes of death: Other vascular or unknown
+ist	DEAD8	integer	0 to 1	0		Indicator variables for specific causes of death: Non vascular
+ist	H14	integer	0 to 1	0		Indicator variables for specific causes of death: Cerebral bleed/heamorrhagic stroke within 14 days; this is slightly wider definition than DRSH an is used for analysis of cerebral bleeds
+ist	ISC14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of ischaemic stroke within 14 days
+ist	NK14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of indeterminate stroke within 14 days
+ist	STRK14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of any stroke within 14 days
+ist	HTI14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of haemorrhagic transformation within 14 days
+ist	PE14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of pulmonary embolism within 14 days
+ist	DVT14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of deep vein thrombosis on discharge form
+ist	TRAN14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of major non-cerebral bleed within 14 days
+ist	NCB14	integer	0 to 1	0		Indicator variables for specific causes of death: Indicator of any non-cerebral bleed within 14 days
+stent30	group	factor	control, treatment	0	Group	a factor with levels control and treatment
+stent30	outcome	factor	no event, stroke	0		a factor with levels no event and stroke
+stent365	group	factor	control, treatment	0	Group	a factor with levels control and treatment
+stent365	outcome	factor	no event, stroke	0		a factor with levels no event and stroke
+gtsg_gastric	time	integer	1 to 1736	0		survival times (in days)
+gtsg_gastric	status	integer	0 to 1	0		failure indicator (1 - failure; 0 - otherwise)
+gtsg_gastric	trt	integer	0 to 1	0	Group	treatments (1 - chemotherapy + radiation; 0 - chemotherapy alone)
+ipass	time	numeric	0.05135 to 21	0		progression free survival (in months)
+ipass	status	integer	0 to 1	0		failure indicator (1 - failure; 0 - otherwise)
+ipass	arm	numeric	0 to 1	0	Group	(1 - gefitinib; 0 - carboplatin/paclitaxel doublet chemotherapy)
+oropharynx	Case	integer	1 to 195	0	ID	Case number.
+oropharynx	Inst	integer	1 to 6	0		institution code, from 1 to 6, represents six participating institutions
+oropharynx	Sex	integer	1 to 2	0		1 = male, 2 = female.
+oropharynx	Trt	integer	1 to 2	0	Group	treatment: 1 = standard, 2 = test.
+oropharynx	Grade	integer	1 to 9	0		1 = well differentiated, 2 = moderately differentiated, 3 = poorly differentiated.
+oropharynx	Age	integer	20 to 90	0		in years at time of diagnosis.
+oropharynx	Cond	integer	0 to 9	0		condition: 1 = no disability, 2 = restricted work, 3 = requires assistance with self care, 4 = bed confined.
+oropharynx	Site	integer	1 to 4	0		1 = faucial arch, 2 = tonsillar fossa, 3 = posterior pillar, 4 = pharyngeal tongue, 5 = posterior wall.
+oropharynx	T	integer	1 to 4	0		T staging: 1 = primary tumor measuring 2 cm or less in largest diameter; 2 = primary tumor measuring 2 to 4 cm in largest diameter, minimal infiltration in depth; 3 = primary tumor measuring more than 4 cm; 4 = massive invasive tumor.
+oropharynx	N	integer	0 to 3	0		N staging: 0 = no clinical evidence of node metastases; 1 = single positive node 3 cm or less in diameter, not fixed; 2 = single positive node more than 3 cm in diameter, not fixed; 3 = multiple positive nodes or fixed positive nodes.
+oropharynx	EntryDate	integer	369 to 36370	0		Date of entry: Day of year and year.
+oropharynx	Status	integer	0 to 1	0		0 = censored, 1 = dead.
+oropharynx	Time	integer	11 to 1823	0		in days from day of diagnosis.
+smallcell	arm	integer	0 to 1	0	Group	Treatment sequence, either C + E or E + C. The source does not state which code is which.
+smallcell	entry	integer	36 to 79	0		Age at entry.
+smallcell	survival	integer	83 to 1980	0		Survival time.
+smallcell	indicator	integer	0 to 1	0		Censoring indicator (right censoring). 1 = event.
+bladder_eortc_cr	OBS	integer	1 to 396	0	ID	Observation number
+bladder_eortc_cr	center	integer	22 to 903	0		Institution number of 24 centers
+bladder_eortc_cr	surtime	integer	0 to 4689	0		Time to event
+bladder_eortc_cr	status	integer	0 to 2	0		Event indicator(1=recurrence, 2=death before recurrence, 0=no event)
+bladder_eortc_cr	CHEMO	integer	0 to 1	0	Group	Treatment indicator representing chemotherapy(0=No, 1=Yes)
+bladder_eortc_cr	AGE	integer	0 to 1	0		Age(0, <= 65 years; 1, > 65 years)
+bladder_eortc_cr	SEX	integer	0 to 1	0		Sex(0=male, 1=female)
+bladder_eortc_cr	PRIORREC	integer	0 to 2	0		Prior recurrent rate(0, primary; 1, <= 1/yr; 2, > 1/yr)
+bladder_eortc_cr	NOTUM	integer	0 to 2	0		Number of tumors(0, single; 1, 2-7 tumors; 2, >= 8 tumors)
+bladder_eortc_cr	TUM3CM	integer	0 to 1	0		Tumor size(0, < 3cm; 1, >= cm)
+bladder_eortc_cr	TLOCC	integer	0 to 1	0		T cotegory(0=Ta, 1=T1)
+bladder_eortc_cr	CIS	integer	0 to 1	0		Carcinoma in situ (0=No, 1=Yes)
+bladder_eortc_cr	GLOCAL	integer	0 to 2	0		G grage(0=G1, 1=G2, 2=G3)
+ovarian_meta	patientID	integer	1 to 1192	0	ID	The identification number of a patient
+ovarian_meta	trialID	numeric	1 to 50	0		The center in which a patient was treated
+ovarian_meta	trt	integer	0 to 1	0	Group	The treatment indicator, coded as 0 = cyclophosphamide plus cisplatin (CP) and 1 = cyclophosphamide plus adriamycin plus cisplatin(CAP)
+ovarian_meta	timeS	numeric	0.0007937 to 1.983	0		The candidate surrogate (progression-free survival)
+ovarian_meta	statusS	integer	0 to 1	0		Censoring indicator for for Progression-free survival
+ovarian_meta	timeT	numeric	0.00119 to 1.983	0		The true endpoint (survival time)
+ovarian_meta	statusT	integer	0 to 1	0		Censoring indicator for survival time
+colorectal_meta_bin	TRIAL	numeric	1 to 39	0		The ID number of a trial.
+colorectal_meta_bin	responder	numeric	1 to 2	0		Binary tumor response (the candidate surrogate), coded as 2=complete response (CR) or partial response (PR) and 1=stabled disease (SD) or progressive disease (PD).
+colorectal_meta_bin	SURVIND	numeric	0 to 1	0		Censoring indicator for survival time.
+colorectal_meta_bin	TREAT	numeric	0 to 1	0	Group	The treatment indicator, coded as 0=active control and 1=experimental treatment.
+colorectal_meta_bin	CENTER	numeric	1 to 39	0		The center in which a patient was treated. In this dataset, there was only one center per trial, hence TRIAL=CENTER.
+colorectal_meta_bin	patientid	numeric	1 to 4007	0	ID	The ID number of a patient.
+colorectal_meta_bin	surv	numeric	0.002778 to 8.739	0		Survival time (the true endpoint).
+colorectal_meta_ord	trialend	numeric	1 to 38	0		The ID number of a trial.
+colorectal_meta_ord	treatn	numeric	0 to 1	0	Group	The treatment indicator, coded as 0=active control and 1=experimental treatment.
+colorectal_meta_ord	trueind	numeric	0 to 1	0		Censoring indicator for survival time.
+colorectal_meta_ord	surrogend	numeric	1 to 4	0		Categorical ordered tumor response (the candidate surrogate), coded as 1=complete response (CR), 2=partial response (PR), 3=stabled disease (SD) and 4=progressive disease (PD).
+colorectal_meta_ord	patid	numeric	1 to 4010	0	ID	The ID number of a patient.
+colorectal_meta_ord	center	numeric	1 to 38	0		The center in which a patient was treated. In this dataset, there was only one center per trial, hence TRIAL=CENTER.
+colorectal_meta_ord	truend	numeric	0.002778 to 7.022	0		Survival time (the true endpoint).
+prostate_meta	TRIAL	numeric	1 to 24	0		The ID number of a trial.
+prostate_meta	TREAT	numeric	0 to 1	0	Group	The treatment indicator, coded as 0=active control and 1=experimental treatment.
+prostate_meta	PSA	numeric	-8.976 to 2.303	0		Prostate specific antigen (surrogate endpoint)
+prostate_meta	SURVTIME	numeric	0.08761 to 4.26	0		Survival time (the true endpoint).
+prostate_meta	SURVIND	numeric	0 to 1	0		Censoring indicator for survival time.
+prostate_meta	PATID	numeric	2 to 596	0	ID	The ID number of a patient.
+prostate_byar	ID	integer	1 to 505	0	ID	Subject identifier
+prostate_byar	Treatment	integer	0 to 1	0	Group	Treatment received. '0' for control and '1' for new
+prostate_byar	time	numeric	0.01 to 76	0		Survival time in months
+prostate_byar	status	integer	0 to 1	0		Censoring status. '0' for censored, '1' for died
+prostate_byar	age	integer	48 to 89	0		Age (in years) at diagnosis
+prostate_byar	pf	factor	Limited.Activity, Normal.Activity	0		Performance status (Normal Activity or Limited Activity)
+prostate_byar	sz	integer	0 to 69	0		Size of the primary tumor (cm2)
+prostate_byar	sg	integer	5 to 15	0		Index of a combination of tumor stage and histologic grade
+prostate_byar	ap	numeric	0.09999 to 999.9	0		Serum phosphatic acid phosphatase levels
+e1684	failtime	numeric	0 to 9.644	0		time to relapse in years
+e1684	failcens	integer	0 to 1	0		censoring indicator for time to relapse, 0 = did not relapse, 1 = relapsed
+e1684	survtime	numeric	0 to 9.644	0		time to death in years
+e1684	survcens	integer	0 to 1	0		censoring indicator for time to death, 0 = alive, 1 = dead
+e1684	treatment	integer	0 to 1	0	Group	treatment indicator, 0 = observation, 1 = high-dose IFN
+e1684	sex	integer	0 to 1	0		gender indicator, 0 = male, 1 = female
+e1684	age	numeric	17.04 to 78.73	0		patient age in years
+e1684	node_bin	numeric	0 to 1	0		indicator for having more than one cancerous lymph node, 0 = with one or no cancerous lymph nodes, 1 = with more than one cancerous lymph node
+e1690	failtime	numeric	0 to 6.976	0		time to relapse in years
+e1690	failcens	integer	0 to 1	0		censoring indicator for time to relapse, 0 = did not relapse, 1 = relapsed
+e1690	survtime	numeric	0.1478 to 7.012	0		time to death in years
+e1690	survcens	integer	0 to 1	0		censoring indicator for time to death, 0 = alive, 1 = dead
+e1690	treatment	integer	0 to 1	0	Group	treatment indicator, 0 = observation, 1 = high-dose IFN
+e1690	sex	integer	0 to 1	0		gender indicator, 0 = male, 1 = female
+e1690	age	numeric	19.13 to 78.05	0		patient age in years
+e1690	node_bin	numeric	0 to 1	0		indicator for having more than one cancerous lymph node, 0 = with one or no cancerous lymph nodes, 1 = with more than one cancerous lymph node
+e1694	failtime	numeric	0 to 61.83	0		relapse-free survival (RFS) times (in months)
+e1694	failind	integer	0 to 1	0		relapse indicator, 0 = right censored, 1 = relapse
+e1694	treatment	numeric	0 to 1	0	Group	treatment indicator, 0 = GMK, 1 = IFN
+e1694	sex	numeric	0 to 1	0		gender indicator, 0 = male, 1 = female
+e1694	age	numeric	20.09 to 78.9	0		patient age in years
+e1694	perform	integer	0 to 1	0		ECOG performance status indicator, 0 = fully active patient, able to carry on all pre-disease performance without restriction, 1 = restricted in physically strenuous activity, but are ambulatory and able to carry out work of a light or sedentary nature
+e2696	failtime	numeric	0.5914 to 24.87	0		relapse-free survival (RFS) times (in months)
+e2696	failind	numeric	0 to 1	0		relapse indicator, 0 = right censored, 1 = relapse
+e2696	treatment	numeric	0 to 1	0	Group	treatment indicator, 0 = GMK, 1 = GMK and IFN
+e2696	sex	numeric	0 to 1	0		gender indicator, 0 = male, 1 = female
+e2696	age	numeric	20.47 to 73.83	0		patient age in years
+e2696	perform	integer	0 to 1	0		ECOG performance status indicator, 0 = fully active patient, able to carry on all pre-disease performance without restriction, 1 = restricted in physically strenuous activity, but are ambulatory and able to carry out work of a light or sedentary nature
+ibcsg_vi_over40	phys18	numeric	5 to 100	0		outcome variable, integer scores between 0 and 100 measuring the patients' physical well-being on month 18, with a higher score indicating a better physical well-being
+ibcsg_vi_over40	phys1	numeric	0 to 100	0		physical well-being scores assessed at the start of the study
+ibcsg_vi_over40	n_init_cycles	numeric	3 to 6	0	Group	number of initial cycles of CMF, equal to 3 or 6
+ibcsg_vi_over40	reintroduction	numeric	0 to 1	0		indicator of reintroduction of chemotherapy, 0 = no reintroduction, 1 = having reintroduction
+ibcsg_vi_over40	age	numeric	40 to 57	0		patient age in years
+ibcsg_vi_over40	country	factor	ANZ, CH, SWED	0		country, ANZ = New Zealand/Australia, CH = Switzerland, SWED = Sweden
+ibcsg_vi_over40	nodegp	numeric	0 to 1	0		indicator of number of positive nodes being greater than or equal to 4, 0 = less than 4, 1 = 4+
+ibcsg_vi_over40	ER	numeric	0 to 1	0		estrogen receptor (ER) status indicator, 0 = negative, 1 = positive
+ibcsg_vi_under40	phys18	numeric	18 to 100	0		outcome variable, integer scores between 0 and 100 measuring the patients' physical well-being on month 18, with a higher score indicating a better physical well-being
+ibcsg_vi_under40	phys1	numeric	2 to 100	0		physical well-being scores assessed at the start of the study
+ibcsg_vi_under40	n_init_cycles	numeric	3 to 6	0	Group	number of initial cycles of CMF, equal to 3 or 6
+ibcsg_vi_under40	reintroduction	numeric	0 to 1	0		indicator of reintroduction of chemotherapy, 0 = no reintroduction, 1 = having reintroduction
+ibcsg_vi_under40	age	numeric	26 to 39	0		patient age in years
+ibcsg_vi_under40	country	factor	ANZ, CH, SWED	0		country, ANZ = New Zealand/Australia, CH = Switzerland, SWED = Sweden
+ibcsg_vi_under40	nodegp	numeric	0 to 1	0		indicator of number of positive nodes being greater than or equal to 4, 0 = less than 4, 1 = 4+
+ibcsg_vi_under40	ER	numeric	0 to 1	0		estrogen receptor (ER) status indicator, 0 = negative, 1 = positive
+cetuximab_hn	months	numeric	0.417 to 66.3	0		Survival in months since the date of diagnosis.
+cetuximab_hn	years	numeric	0.03475 to 5.525	0		Survival in years since the date of diagnosis.
+cetuximab_hn	d	integer	0 to 1	0		0 = censored, 1 = death.
+cetuximab_hn	treat	factor	Control, Cetuximab	0	Group	Treatment group: Cetuximab or Control. Both groups also received radiotherapy.
+gastric_xelox	timeWeeks	integer	4 to 253	0		survival time in weeks
+gastric_xelox	delta	integer	0 to 1	0		1 for death, 0 for censored
+appetite_n9741	Group	factor	FOLFOX, IFL, IROX	0	Group	A factor with levels FOLFOX IFL IROX.
+appetite_n9741	Score	numeric	1 to 4	0		A numeric vector containing the appetite scores.
+prostate_screening	ScrArm	factor	Control group, Screening group	0	Group	Whether in Screening Arm (1) or non-Screening arm (0) (numeric)
+prostate_screening	Follow.Up.Time	numeric	0.0027 to 14.94	0		The time, measured in years from randomization, at which follow-up was terminated
+prostate_screening	DeadOfPrCa	integer	0 to 1	0		Whether follow-up was terminated by Death from Prostate Cancer (1) or by death from other causes, or administratively (0)
+mammography	treatment	factor	control, mammogram	0	Group	a factor with levels control mammogram
+mammography	breast_cancer_death	factor	no, yes	0		a factor with levels no yes
+drug6mp	pair	integer	1 to 21	0	ID	pair number
+drug6mp	remstat	integer	1 to 2	0		Remission status at randomization (1=partial, 2=complete)
+drug6mp	t1	integer	1 to 23	0		Time to relapse for placebo patients, months
+drug6mp	t2	integer	6 to 35	0		Time to relapse for 6-MP patients, months
+drug6mp	relapse	integer	0 to 1	0		Relapse indicator (0=censored, 1=relapse) for 6-MP patients
+tamoxifen_alkfos	grp	integer	1 to 2	0	Group	a numeric vector, group code (1=placebo, 2=Tamoxifen).
+tamoxifen_alkfos	c0	integer	81 to 237	0		a numeric vector, concentration at baseline.
+tamoxifen_alkfos	c3	integer	79 to 277	0		a numeric vector, concentration after 3 months.
+tamoxifen_alkfos	c6	integer	79 to 298	0		a numeric vector, concentration after 6 months.
+tamoxifen_alkfos	c9	integer	74 to 240	1		a numeric vector, concentration after 9 months.
+tamoxifen_alkfos	c12	integer	73 to 289	2		a numeric vector, concentration after 12 months.
+tamoxifen_alkfos	c18	integer	69 to 288	4		a numeric vector, concentration after 18 months.
+tamoxifen_alkfos	c24	integer	68 to 260	5		a numeric vector, concentration after 24 months.
+chemo_nausea_thc	Drug	factor	Prochlorperazine, THC	0	Group	Prochlorperazine or THC
+chemo_nausea_thc	Effective	integer	16 to 36	0		Count of effective cases
+chemo_nausea_thc	NotEffective	integer	43 to 62	0		Count of noneffective cases
+chemo_nausea_thc	Patients	integer	78 to 79	0		Number of patients in the treatment
+chemo_vomiting_crossover	Subject	integer	1 to 15	0	ID	subject number 1--15
+chemo_vomiting_crossover	Marijuana	integer	0 to 25	0		total number of vomiting and retching episodes under marijuana treatment
+chemo_vomiting_crossover	Placebo	integer	0 to 113	0		total number of vomiting and retching episodes under placebo treatment
+sulfinpyrazone	group	factor	control, treatment	0	Group	a factor with levels control treatment
+sulfinpyrazone	outcome	factor	died, lived	0		a factor with levels died lived
+cpr_thrombolysis	group	factor	control, treatment	0	Group	a factor with levels control and treatment
+cpr_thrombolysis	outcome	factor	died, survived	0		a factor with levels died and survived
+whi_hormone	time	numeric	0 to 7.083	0		Years (continuous)
+whi_hormone	status	numeric	0 to 1	0		0=censored, 1=event
+whi_hormone	treatment	character	placebo, estPro	0	Group	placebo, estPro
+cholesterol_dose	trt	factor	1time, 2times, 4times, drugD, drugE	0	Group	treatment groups, a factor at levels 1time, 2times, 4times, drugD and drugE.
+cholesterol_dose	response	numeric	2.304 to 27.24	0		cholesterol reduction.
+angina_dose	dose	factor	0, 1, 2, 3, 4	0	Group	a factor with levels 0, 1, 2, 3, 4
+angina_dose	response	numeric	9.63 to 32.32	0		a numeric vector giving the change from pretreatment as measured in minutes of pain-free walking.
+calcium_bp	Treatment	factor	Calcium, Placebo	0	Group	Calcium or Placebo
+calcium_bp	Decrease	integer	-11 to 18	0		Beginning-ending blood pressure
+oat_bran	Baseline	integer	128 to 246	0		total serum cholesterol before treatment
+oat_bran	HiFiber	integer	102 to 220	0		total serum cholesterol after the high fiber diet
+oat_bran	LoFiber	integer	127 to 216	0		total serum cholesterol after the low fiber diet
+oat_bran	Order	factor	HL, LH	0	Group	factor to identify order of treatment, with two levels "HL" and "LH"
+bp_formulation_crossover	id	factor	12 levels	0	ID	patient identifier.
+bp_formulation_crossover	sequence	factor	ABC, BCA, CAB	0		sequence of treatment .
+bp_formulation_crossover	treatment	factor	A, B, C	0	Group	formulation of the treatment A (50 mg tablet) B (100 mg tablet) C (sustained-release formulation capsule)
+bp_formulation_crossover	period	factor	1, 2, 3	0		time period (in weeks).
+bp_formulation_crossover	duration	numeric	0.6 to 4.3	0		duration of the drug (in hours).
+heart_rate_drug	Patient	factor	24 levels	0	ID	an ordered factor indicating the patient.
+heart_rate_drug	Drug	factor	a, b, p	0	Group	the drug treatment - a factor with levels a, b and p where p represents the placebo.
+heart_rate_drug	baseHR	numeric	54 to 104	0		the patient's base heart rate
+heart_rate_drug	HR	numeric	50 to 104	0		the observed heart rate at different times in the experiment
+heart_rate_drug	Time	numeric	0.01667 to 1	0		the time of the observation
+today_t2d	treatment	factor	lifestyle, met, rosi	0	Group	The treatment the patient received.
+today_t2d	outcome	factor	failure, success	0		Whether there patient still needs insulin (failure) or met a basic positive outcome bar (success).
+potassium_crossover	id	factor	25 levels	0	ID	patient identifier.
+potassium_crossover	sequence	factor	AB, BA	0		treatment group to which the patient has been randomized.
+potassium_crossover	period	factor	1, 2	0		time period.
+potassium_crossover	treatment	factor	A, B	0	Group	treatment during the time period.
+potassium_crossover	auc	integer	51 to 1000	0		area under the curve of ?? during the time period.
+potassium_crossover	bsauc	numeric	3738 to 75340	0		??
+potassium_crossover	aldo	numeric	3842 to 75760	0		??
+weight_incentive	WeightLoss	numeric	-17 to 30	2		Weight loss (in pounds) after four months
+weight_incentive	Group	factor	Control, Incentive	0	Group	Treatment group: Control or Incentive
+weight_incentive	Month7Loss	numeric	-22 to 24.5	5		Weight loss (in pounds) after seven months
+cirrhosis_prednisone	id	integer	1 to 561	0	ID	patients identifier; in total there are 467 patients.
+cirrhosis_prednisone	pro	integer	6 to 176	0		prothrobin measurements.
+cirrhosis_prednisone	time	numeric	0 to 11.11	0		for data frame prothro the time points at which the prothrobin measurements were taken; for data frame prothros the time to death or censoring.
+cirrhosis_prednisone	treat	factor	placebo, prednisone	0	Group	randomized treatment; a factor with levels "placebo" and "prednisone".
+cirrhosis_prednisone	Time	numeric	0.01095 to 13.39	0		for data frame prothro the time points at which the prothrobin measurements were taken; for data frame prothros the time to death or censoring.
+cirrhosis_prednisone	start	numeric	0 to 11.11	0		Start of the interval (counting-process format). Not described in the source documentation.
+cirrhosis_prednisone	stop	numeric	0.01095 to 13.39	0		End of the interval (counting-process format). Not described in the source documentation.
+cirrhosis_prednisone	death	integer	0 to 1	0		a numeric vector with 0 denoting censoring and 1 death.
+cirrhosis_prednisone	event	numeric	0 to 1	0		Event indicator of the interval (counting-process format). Not described in the source documentation.
+pbc3	ptno	integer	1 to 736	0	ID	patient identification
+pbc3	unit	integer	1 to 6	0		hospital (1: Hvidovre, 2: London, 3: Copenhagen, 4: Barcelona, 5: Munich, 6: Lyon)
+pbc3	tment	integer	0 to 1	0	Group	treatment (0: placebo, 1: CyA)
+pbc3	sex	integer	0 to 1	0		(1: males, 0: females)
+pbc3	age	integer	26 to 75	0		age in years
+pbc3	stage	integer	1 to 4	58		histological stage (1, 2, 3, 4)
+pbc3	gibleed	integer	0 to 1	0		previous gastrointestinal bleeding (1: yes, 0: no)
+pbc3	crea	numeric	35 to 199	7		creatinine (micromoles/L)
+pbc3	alb	numeric	20.63 to 58	6		albumin (g/L)
+pbc3	bili	numeric	2.333 to 453.1	0		bilirubin (micromoles/L)
+pbc3	alkph	numeric	66.33 to 5108	0		alkaline phosphatase (IU/L)
+pbc3	asptr	numeric	10.5 to 316.3	3		aspartate transaminase (IU/L)
+pbc3	weight	integer	38 to 98	10		body weight (kg)
+pbc3	days	integer	1 to 2146	0		observation time (days)
+pbc3	status	integer	0 to 2	0		status at observation time (0: censored, 1: liver transplantation, 2 : dead)
+misoprostol_lanza	study	factor	I, II, III, IV	0		a factor with levels I, II, III, and IV describing the study number.
+misoprostol_lanza	treatment	factor	Misoprostol, Placebo	0	Group	a factor with levels Misoprostol Placebo
+misoprostol_lanza	classification	ordered	1, 2, 3, 4, 5	0		an ordered factor with levels 1 < 2 < 3 < 4 < 5 describing an ordered response variable.
+gallstone_ncgs	group	factor	highdose, placebo	0	Group	treatment group (highdose or placebo).
+gallstone_ncgs	id	factor	103 levels	0	ID	patient identifier.
+gallstone_ncgs	visit	factor	1, 2, 3, 4, 5	0		visit index.
+gallstone_ncgs	cholest	integer	141 to 418	68		cholesterol measurement.
+gallstone_ncgs	time	numeric	0 to 24	0		time after the start of the study at which the measurement has been done (in month). Treatment is given at 0+.
+ibs_dose	gender	factor	1, 2	0		a factor specifying the gender
+ibs_dose	resp	numeric	-1.6 to 3.429	0		a numeric vector
+ibs_dose	dose	integer	0 to 4	0	Group	a numeric vector
+alcoholic_hepatitis	time	numeric	2.9 to 182	0		the observed survival and censoring times
+alcoholic_hepatitis	censor	numeric	0 to 1	0		the censoring indicator
+alcoholic_hepatitis	group	numeric	1 to 2	0	Group	the grouping variable
+heartburn_crossover	OBS	integer	1 to 60	0		Row number.
+heartburn_crossover	center	factor	1, 2	0		a factor vector for two centers
+heartburn_crossover	sequence	factor	AP, PA	0	Group	a factor with levels AP and PA for sequence groups
+heartburn_crossover	ID	integer	1 to 30	0		Participant number.
+heartburn_crossover	age	integer	22 to 65	1		a numeric vector for age
+heartburn_crossover	sex	factor	female, male	0		a factor for sex with levels female and male
+heartburn_crossover	freq	numeric	2 to 45	0		a numeric vector for weekly frequency of condition from previous medical history
+heartburn_crossover	MD1	integer	2 to 60	0		a numeric vector for time to relief from first dose during period 1
+heartburn_crossover	MD2	integer	4 to 60	0		a numeric vector for time to relief from first dose during period 2
+heartburn_crossover	res1	factor	NR, R	0		a factor vector for relief status for period 1 (R = relief from first dose within 15 min, NF = no relief from first dose within 15 min)
+heartburn_crossover	res2	factor	NR, R	0		Relief status for period 2 with the same categories as res1.
+armd_wide	subject	factor	240 levels	0	ID	A factor with 240 levels: 1, 2, 3, 4, 5, ..., 240
+armd_wide	lesion	integer	1 to 4	1		An integer vector with values 1, 2, 3, 4
+armd_wide	line0	integer	5 to 17	0		An integer vector with values ranging from 5 to 17
+armd_wide	visual0	integer	20 to 85	0		An integer vector with values of visual acuity measured at baseline ranging from 20 to 85
+armd_wide	visual4	integer	12 to 84	9		An integer vector with values of visual acuity measured at 4 weeks ranging from 12 to 84
+armd_wide	visual12	integer	3 to 85	13		An integer vector with values of visual acuity measured at 12 weeks ranging from 3 to 85
+armd_wide	visual24	integer	5 to 85	26		An integer vector with values of visual acuity measured at 24 weeks ranging from 5 to 85
+armd_wide	visual52	integer	4 to 85	45		An integer vector with values of visual acuity measured at 52 weeks from 4 to 85
+armd_wide	treat.f	factor	Placebo, Active	0	Group	A factor with 2 levels: Placebo, Active
+armd_wide	miss.pat	factor	9 levels	0		A factor with 9 levels: ----, ---X, --X-, --XX, -XX-, ..., XXXX
+armd_center	Id	integer	1 to 181	0	ID	The Patient ID.
+armd_center	Center	integer	13400 to 15390	0		The center in which the patient was treated.
+armd_center	Treat	integer	-1 to 1	0	Group	The treatment indicator, coded as -1 = placebo and 1 = interferon-\alpha.
+armd_center	Diff24	integer	-54 to 26	0		The change in the visual acuity at 24 weeks after starting treatment. This endpoint is a potential surrogate for Diff52.
+armd_center	Diff52	integer	-59 to 23	0		The change in the visual acuity at 52 weeks after starting treatment. This outcome serves as the true endpoint.
+schizo_risperidone	Id	integer	1 to 2151	0	ID	The patient ID.
+schizo_risperidone	InvestId	integer	1 to 198	0		The ID of the investigator (psychiatrist) who treated the patient.
+schizo_risperidone	Treat	integer	-1 to 1	0	Group	The treatment indicator, coded as -1 = control and 1 = Risperidone.
+schizo_risperidone	CGI	integer	1 to 7	5		The change in the CGI score (= score at the start of the treatment - score at the end of the treatment).
+schizo_risperidone	PANSS	integer	-102 to 81	5		The change in the PANSS score.
+schizo_risperidone	BPRS	integer	-56 to 46	5		The change in the BPRS score.
+schizo_risperidone	PANSS_Bin	integer	0 to 1	7		The dichotomized PANSS change score, coded as 1 = a reduction of 20% or more in the PANSS score (score at the end of the treatment relative to score at the beginning of the treatment), 0 = otherwise.
+schizo_risperidone	BPRS_Bin	integer	0 to 1	6		The dichotomized BPRS change score, coded as 1 = a reduction of 20% or more in the BPRS score (score at the end of the treatment relative to score at the beginning of the treatment), 0 = otherwise.
+schizo_risperidone	CGI_Bin	integer	0 to 1	5		The sichtomized change in the CGI score, coded as 1 = a change of more than 3 points on the original scale (score at the end of the treatment relative to score at the beginning of the treatment), 0 = otherwise.
+schizo_panss_visits	Id	integer	1 to 2151	0	ID	The patient ID.
+schizo_panss_visits	InvestId	integer	1 to 198	0		The ID of the investigator (psychiatrist) who treated the patient.
+schizo_panss_visits	Treat	integer	-1 to 1	0	Group	The treatment indicator, coded as -1 = placebo and 1 = Risperidone.
+schizo_panss_visits	Week1	integer	-78 to 55	45		The change in the PANSS score 1 week after starting the treatment (= score at the end of the treatment - score at 1 week after starting the treatment).
+schizo_panss_visits	Week2	integer	-83 to 81	203		The change in the PANSS score 2 weeks after starting the treatment.
+schizo_panss_visits	Week4	integer	-98 to 69	365		The change in the PANSS score 4 weeks after starting the treatment.
+schizo_panss_visits	Week6	integer	-101 to 75	597		The change in the PANSS score 6 weeks after starting the treatment.
+schizo_panss_visits	Week8	integer	-102 to 52	789		The change in the PANSS score 8 weeks after starting the treatment.
+schizo_panss_visits	Week1_bin	integer	0 to 1	39		The dichotomized change in the PANSS score 1 week after starting the treatment (1=a 20% or higher reduction in PANSS score versus baseline, 0=otherwise).
+schizo_panss_visits	Week2_bin	integer	0 to 1	198		The dichotomized change in the PANSS score 2 weeks after starting the treatment.
+schizo_panss_visits	Week4_bin	integer	0 to 1	362		The dichotomized change in the PANSS score 4 weeks after starting the treatment.
+schizo_panss_visits	Week6_bin	integer	0 to 1	595		The dichotomized change in the PANSS score 6 weeks after starting the treatment.
+schizo_panss_visits	Week8_bin	integer	0 to 1	788		The dichotomized change in the PANSS score 8 weeks after starting the treatment.
+schizo_panss_subscales	Pat.ID	factor	2126 levels	0	ID	The patient ID.
+schizo_panss_subscales	Treat	numeric	-1 to 1	0	Group	The treatment indicator, coded as -1 = active control and 1 = Risperidone.
+schizo_panss_subscales	Invest	factor	126 levels	0		The ID of the investigator (psychiatrist) who treated the patient.
+schizo_panss_subscales	Neg	integer	6 to 63	1		The Negative symptoms scale score.
+schizo_panss_subscales	Exc	integer	4 to 28	1		The Excitement scale score.
+schizo_panss_subscales	Cog	integer	5 to 32	1		The Cognition scale score.
+schizo_panss_subscales	Pos	integer	5 to 35	2		The Positive symptoms scale score.
+schizo_panss_subscales	Dep	integer	5 to 28	2		The Depression scale score.
+schizo_panss_subscales	Total	integer	30 to 174	6		The Total PANSS score.
+schizo_nimh	id	integer	1103 to 9316	0	ID	a numeric vector indicating the unique patient identifier.
+schizo_nimh	imps79	numeric	1 to 7	0		a numeric vector from item 79 on the Inpatient Multidimensional Psychiatric Scale indicating severity of illness. The scores were applied to be interpreted as follows: 1 = normal, not ill at all, 2 = borderline mentally ill, 3 = mildly ill, 4 = moderately ill, 5 = markedly ill, 6 = severely ill, 7 = among the most extremely ill.
+schizo_nimh	imps79b	integer	0 to 1	0		a binary version of imps79.
+schizo_nimh	imps79o	integer	1 to 4	0		an ordinally scaled version of imps79.
+schizo_nimh	int	integer	1 to 1	0		a numeric vector of ones; used in stand-alone package to indicate intercept.
+schizo_nimh	TxDrug	integer	0 to 1	0	Group	a numeric vector indicating treatment with drug 1 or placebo 0.
+schizo_nimh	Week	integer	0 to 6	0		a numeric vector indicating time, in weeks.
+schizo_nimh	SqrtWeek	numeric	0 to 2.45	0		the square root of the Week variable.
+schizo_nimh	TxSWeek	numeric	0 to 2.45	0		a variable representing the TxDrug * Week interaction.
+mental_health_trial	id	integer	1 to 150	0	ID	integer: patient identifier.
+mental_health_trial	Y.t0	integer	36 to 98	0		integer: mental state assessment in week 0. Coded NA if missing.
+mental_health_trial	Y.t1	integer	29 to 84	2		integer: mental state assessment in week 1. Coded NA if missing.
+mental_health_trial	Y.t2	integer	24 to 93	23		integer: mental state assessment in week 2. Coded NA if missing.
+mental_health_trial	Y.t4	integer	22 to 82	42		integer: mental state assessment in week 4. Coded NA if missing.
+mental_health_trial	Y.t6	integer	20 to 92	66		integer: mental state assessment in week 6. Coded NA if missing.
+mental_health_trial	Y.t8	integer	22 to 76	82		integer: mental state assessment in week 8. Coded NA if missing.
+mental_health_trial	treat	integer	1 to 3	0	Group	integer: treatment allocation. Coded as 0 = placebo; 1 = active drug.
+mental_health_trial	n.obs	integer	1 to 6	0		integer: number of non-missing mental state assessments.
+mental_health_trial	surv.time	numeric	0.704 to 8.002	0		numeric: imputed dropout time in weeks. Coded as surv.time = 8.002 for completers.
+mental_health_trial	cens.ind	integer	0 to 1	0		integer: censoring indicator. Coded as 0 = completer or non-informative dropout; 1 = potentially informative dropout.
+beat_the_blues	drug	factor	No, Yes	0		did the patient take anti-depressant drugs (No or Yes).
+beat_the_blues	length	factor	<6m, >6m	0		the length of the current episode of depression, a factor with levels <6m (less than six months) and >6m (more than six months).
+beat_the_blues	treatment	factor	TAU, BtheB	0	Group	treatment group, a factor with levels TAU (treatment as usual) and BtheB (Beat the Blues)
+beat_the_blues	bdi.pre	numeric	2 to 49	0		Beck Depression Inventory II before treatment.
+beat_the_blues	bdi.2m	numeric	0 to 48	3		Beck Depression Inventory II after two months.
+beat_the_blues	bdi.3m	numeric	0 to 53	27		Beck Depression Inventory II after one month follow-up.
+beat_the_blues	bdi.5m	numeric	0 to 47	42		Beck Depression Inventory II after three months follow-up.
+beat_the_blues	bdi.8m	numeric	0 to 40	48		Beck Depression Inventory II after six months follow-up.
+antidepressant	PATIENT	factor	172 levels	0	ID	patients IDs.
+antidepressant	HAMATOTL	numeric	0 to 37	0		total score Hamilton Anxiety Rating Scale.
+antidepressant	PGIIMP	numeric	1 to 7	3		patient's Global Impression of Improvement Rating Scale.
+antidepressant	RELDAYS	numeric	4 to 72	0		number of days between visit and baseline.
+antidepressant	VISIT	factor	4, 5, 6, 7	0		post-baseline visit. Has levels 4,5,6,7.
+antidepressant	THERAPY	factor	DRUG, PLACEBO	0	Group	the treatment group variable. It is equal to PLACEBO for observations from the placebo arm, or DRUG for observations from the active arm.
+antidepressant	GENDER	character	F, M	0		patient's gender.
+antidepressant	POOLINV	character	17 values	0		pooled investigator.
+antidepressant	BASVAL	numeric	4 to 32	0		baseline outcome value.
+antidepressant	HAMDTL17	numeric	0 to 34	0		Hamilton 17-item rating scale value.
+antidepressant	CHANGE	numeric	-26 to 17	0		change from baseline in the Hamilton 17-item rating scale.
+sanad_epilepsy	id	integer	1 to 605	0	ID	integer: patient identifier.
+sanad_epilepsy	dose	numeric	0 to 6.75	0		numeric: calibrated dose.
+sanad_epilepsy	time	integer	3 to 2400	0		integer: timing of clinic visit at which dose recorded (days).
+sanad_epilepsy	with.time	integer	13 to 2400	0		integer: time of drug withdrawal/maximum follow up time (days).
+sanad_epilepsy	with.status	integer	0 to 1	0		censoring indicator (1 = withdrawal of randomized drug and 0 = not withdrawn from randomized drug/lost to follow up).
+sanad_epilepsy	with.status2	numeric	0 to 2	0		censoring indicator (1 = withdrawal of randomized drug due to inadequate seizure control, (2 = withdrawal of randomized drug due to unacceptable adverse effects, and 0 = not withdrawn from randomized drug/lost to follow up).
+sanad_epilepsy	with.status.uae	integer	0 to 1	0		1 = withdrawal due to unacceptable adverse effects, 0 = otherwise.
+sanad_epilepsy	with.status.isc	integer	0 to 1	0		1 = withdrawal due to inadequate seizure control, 0 = otherwise.
+sanad_epilepsy	treat	factor	CBZ, LTG	0	Group	factor: randomized treatment (CBZ or LTG).
+sanad_epilepsy	age	numeric	5.27 to 83.14	0		numeric: age of patient at randomization (years).
+sanad_epilepsy	gender	factor	F, M	0		factor: gender of patient. F = female, M = male.
+sanad_epilepsy	learn.dis	factor	No, Yes	0		factor: learning disability.
+sanad_qol	id	integer	1 to 544	0	ID	patients identifier; in total there are 544 patients.
+sanad_qol	with.time	numeric	0 to 2414	0		number of days between registration and the earlier of treatment failure or study analysis time.
+sanad_qol	trt	factor	CBZ, LTG	0	Group	a factor with levels CBZ and LTG denoting carbamazepine and lamotrigine, respectively.
+sanad_qol	with.status	integer	0 to 2	0		the reason for treatment failure. Coded as 0=censored; 1=unacceptable adverse effects; 2=inadequate seizure control.
+sanad_qol	time	numeric	9 to 966	0		the time the quality of life measures were recorded (days). The first measurement for each subject is the baseline measurement, however there was variability between the time taken to return the questionnaires; hence the reason this is non-zero. Similarly, the second, third, and fourth follow-up times, which were scheduled for 3-months, 1-year, and 2-years, respectively, also had variability in completion times.
+sanad_qol	anxiety	numeric	7 to 28	57		a continuous measure of anxiety, as defined according to the NEWQOL (Newly Diagnosed Epilepsy Quality of Life) assessment. Higher scores are indicative of worse QoL.
+sanad_qol	depress	numeric	7 to 28	53		a continuous measure of depression, as defined according to the NEWQOL (Newly Diagnosed Epilepsy Quality of Life) assessment. Higher scores are indicative of worse QoL.
+sanad_qol	aep	numeric	19 to 71	93		a continuous measure of the Liverpool Adverse Events Profile (AEP), as defined according to the NEWQOL (Newly Diagnosed Epilepsy Quality of Life) assessment. Higher scores are indicative of worse QoL.
+sanad_qol	with.status2	numeric	0 to 1	0		a binary indicator of composite treatment failure (for any reason), coded status2=1, or right-censoring status2=0.
+diet_depression	Group	factor	Control, Diet	0	Group	Control or Diet
+diet_depression	CESD1	integer	0 to 62	0		CESD depression score on Day 1
+diet_depression	CESD21	integer	0 to 58	0		CESD depression score on Day 21
+diet_depression	CESDDiff	integer	-24 to 47	0		Change in CESD depression score
+diet_depression	DASS1	integer	0 to 54	0		DASS depression score on Day 1
+diet_depression	DASS21	integer	0 to 48	0		DASS depression score on Day 21
+diet_depression	DASSDiff	integer	-23 to 28	0		Change in DASS depression score
+diet_depression	BMI1	numeric	14.9 to 30.9	0		Body Mass Index on Day 1
+diet_depression	BMI21	numeric	15.2 to 31.6	0		Body Mass Index on Day 21
+diet_depression	BMIDiff	numeric	-2.2 to 7	0		Change in Body Mass Index
+migraine_dose	dose	numeric	0 to 200	0	Group	a numeric vector containing the dose values
+migraine_dose	painfree	integer	4 to 21	0		number of treatment responders
+migraine_dose	ntrt	integer	32 to 133	0		number of subject per treatment group
+migraine_acupuncture	group	factor	control, treatment	0	Group	a factor with levels control treatment
+migraine_acupuncture	pain_free	factor	no, yes	0		a factor with levels no yes
+migraine_tms	Group	factor	Placebo, TMS	0	Group	Treatment group: Placebo or TMS
+migraine_tms	Yes	integer	22 to 39	0		Count of number of patients that were pain-free
+migraine_tms	No	integer	61 to 78	0		Count of number of patients that had pain
+migraine_tms	Trials	integer	100 to 100	0		Number of patients in the group
+headache_crossover	vas.active	integer	-167 to 29	0		a numeric vector, summary score when given active substance.
+headache_crossover	vas.plac	integer	-102 to 32	0		a numeric vector, summary score when given placebo treatment.
+headache_crossover	grp	integer	1 to 2	0	Group	a numeric vector code, 1: placebo first, 2: active first.
+sleep_hypnotics	Control	numeric	0.6 to 6.2	1		a numeric vector: mean hours of sleep
+sleep_hypnotics	L_hyoscyamine	numeric	1.1 to 6.6	0		a numeric vector: mean hours of sleep
+sleep_hypnotics	L_hyoscine	numeric	2.5 to 8	0		a numeric vector: mean hours of sleep
+sleep_hypnotics	DL_hyoscine	numeric	2.1 to 8.3	0		a numeric vector: number of observations
+cdisc_adsl	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_adsl	USUBJID	character	254 values	0	ID	Unique Subject Identifier
+cdisc_adsl	SUBJID	character	254 values	0		Subject Identifier for the Study
+cdisc_adsl	SITEID	character	17 values	0		Study Site Identifier
+cdisc_adsl	SITEGR1	character	11 values	0		Pooled Site Group 1
+cdisc_adsl	ARM	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0		Description of Planned Arm
+cdisc_adsl	TRT01P	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Planned Treatment for Period 01
+cdisc_adsl	TRT01PN	numeric	0 to 81	0		Planned Treatment for Period 01 (N)
+cdisc_adsl	TRT01A	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0		Actual Treatment for Period 01
+cdisc_adsl	TRT01AN	numeric	0 to 81	0		Actual Treatment for Period 01 (N)
+cdisc_adsl	TRTSDT	Date	205 values	0		Date of First Exposure to Treatment
+cdisc_adsl	TRTEDT	Date	214 values	0		Date of Last Exposure to Treatment
+cdisc_adsl	TRTDUR	numeric	1 to 212	0		Duration of Treatment (days)
+cdisc_adsl	AVGDD	numeric	0 to 78.6	0		Avg Daily Dose (as planned)
+cdisc_adsl	CUMDOSE	numeric	0 to 15420	0		Cumulative Dose (as planned)
+cdisc_adsl	AGE	numeric	51 to 89	0		Age
+cdisc_adsl	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_adsl	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_adsl	AGEU	character	YEARS	0		Age Units
+cdisc_adsl	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_adsl	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_adsl	SEX	character	F, M	0		Sex
+cdisc_adsl	ETHNIC	character	HISPANIC OR LATINO, NOT HISPANIC OR LATINO	0		Ethnicity
+cdisc_adsl	SAFFL	character	Y	0		Safety Population Flag
+cdisc_adsl	ITTFL	character	Y	0		Intent-To-Treat Population Flag
+cdisc_adsl	EFFFL	character	Y, N	0		Efficacy Population Flag
+cdisc_adsl	COMP8FL	character	Y, N	0		Completers of Week 8 Population Flag
+cdisc_adsl	COMP16FL	character	Y, N	0		Completers of Week 16 Population Flag
+cdisc_adsl	COMP24FL	character	Y, N	0		Completers of Week 24 Population Flag
+cdisc_adsl	DISCONFL	character	, Y	0		Did the Subject Discontinue the Study?
+cdisc_adsl	DSRAEFL	character	, Y	0		Discontinued due to AE?
+cdisc_adsl	DTHFL	character	, Y	0		Subject Died?
+cdisc_adsl	BMIBL	numeric	13.7 to 40.1	1		Baseline BMI (kg/m^2)
+cdisc_adsl	BMIBLGR1	character	25-<30, >=30, <25	0		Pooled Baseline BMI Group 1
+cdisc_adsl	HEIGHTBL	numeric	135.9 to 195.6	0		Baseline Height (cm)
+cdisc_adsl	WEIGHTBL	numeric	34 to 108	1		Baseline Weight (kg)
+cdisc_adsl	EDUCLVL	numeric	3 to 24	0		Years of Education
+cdisc_adsl	DISONSDT	Date	241 values	0		Date of Onset of Disease
+cdisc_adsl	DURDIS	numeric	2.2 to 183.1	0		Duration of Disease (Months)
+cdisc_adsl	DURDSGR1	character	>=12, <12	0		Pooled Disease Duration Group 1
+cdisc_adsl	VISIT1DT	Date	207 values	0		Date of Visit 1
+cdisc_adsl	RFSTDTC	character	205 values	0		Subject Reference Start Date/Time
+cdisc_adsl	RFENDTC	character	211 values	0		Subject Reference End Date/Time
+cdisc_adsl	VISNUMEN	numeric	4 to 12	0		End of Trt Visit (Vis 12 or Early Term.)
+cdisc_adsl	RFENDT	Date	211 values	0		Date of Discontinuation/Completion
+cdisc_adsl	DCDECOD	character	9 values	0		Standardized Disposition Term
+cdisc_adsl	DCREASCD	character	10 values	0		Reason for Discontinuation
+cdisc_adsl	MMSETOT	numeric	10 to 24	0		MMSE Total
+cdisc_adae	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_adae	SITEID	character	17 values	0		Study Site Identifier
+cdisc_adae	USUBJID	character	225 values	0	ID	Unique Subject Identifier
+cdisc_adae	TRTA	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Actual Treatment
+cdisc_adae	TRTAN	numeric	0 to 81	0		Actual Treatment (N)
+cdisc_adae	AGE	numeric	51 to 89	0		Age
+cdisc_adae	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_adae	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_adae	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_adae	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_adae	SEX	character	F, M	0		Sex
+cdisc_adae	SAFFL	character	Y	0		Safety Population Flag
+cdisc_adae	TRTSDT	Date	187 values	0		Date of First Exposure to Treatment
+cdisc_adae	TRTEDT	Date	193 values	0		Date of Last Exposure to Treatment
+cdisc_adae	ASTDT	Date	427 values	11		Analysis Start Date
+cdisc_adae	ASTDTF	character	, D	0		Analysis Start Date Imputation Flag
+cdisc_adae	ASTDY	numeric	-6970 to 194	11		Analysis Start Relative Day
+cdisc_adae	AENDT	Date	280 values	473		Analysis End Date
+cdisc_adae	AENDY	numeric	-2 to 211	473		Analysis End Relative Day
+cdisc_adae	ADURN	numeric	1 to 444	477		AE Duration (N)
+cdisc_adae	ADURU	character	, DAY	0		AE Duration Units
+cdisc_adae	AETERM	character	242 values	0		Reported Term for the Adverse Event
+cdisc_adae	AELLT	character	326 values	0		Lowest Level Term
+cdisc_adae	AELLTCD	numeric		1191		Lowest Level Term Code
+cdisc_adae	AEDECOD	character	242 values	0		Dictionary-Derived Term
+cdisc_adae	AEPTCD	numeric		1191		Preferred Term Code
+cdisc_adae	AEHLT	character	242 values	0		High Level Term
+cdisc_adae	AEHLTCD	numeric		1191		High Level Term Code
+cdisc_adae	AEHLGT	character	242 values	0		High Level Group Term
+cdisc_adae	AEHLGTCD	numeric		1191		High Level Group Term Code
+cdisc_adae	AEBODSYS	character	23 values	0		Body System or Organ Class
+cdisc_adae	AESOC	character	23 values	0		Primary System Organ Class
+cdisc_adae	AESOCCD	numeric		1191		Primary System Organ Class Code
+cdisc_adae	AESEV	character	MILD, MODERATE, SEVERE	0		Severity/Intensity
+cdisc_adae	AESER	character	N, Y	0		Serious Event
+cdisc_adae	AESCAN	character	N, Y	0		Involves Cancer
+cdisc_adae	AESCONG	character	N	0		Congenital Anomaly or Birth Defect
+cdisc_adae	AESDISAB	character	N, Y	0		Persist or Signif Disability/Incapacity
+cdisc_adae	AESDTH	character	N, Y	0		Results in Death
+cdisc_adae	AESHOSP	character	N, Y	0		Requires or Prolongs Hospitalization
+cdisc_adae	AESLIFE	character	N, Y	0		Is Life Threatening
+cdisc_adae	AESOD	character	N	0		Occurred with Overdose
+cdisc_adae	AEREL	character	PROBABLE, REMOTE, POSSIBLE, NONE, 	0		Causality
+cdisc_adae	AEACN	character		0		Action Taken with Study Treatment
+cdisc_adae	AEOUT	character	NOT RECOVERED/NOT RESOLVED, RECOVERED/RESOLVED, FATAL	0		Outcome of Adverse Event
+cdisc_adae	AESEQ	numeric	1 to 23	0		Sequence Number
+cdisc_adae	TRTEMFL	character	Y, N	0		Treatment Emergent Analysis Flag
+cdisc_adae	AOCCFL	character	Y, 	0		1st Occurrence of Any AE Flag
+cdisc_adae	AOCCSFL	character	Y, 	0		1st Occurrence of SOC Flag
+cdisc_adae	AOCCPFL	character	Y, 	0		1st Occurrence of Preferred Term Flag
+cdisc_adae	AOCC02FL	character	, Y	0		1st Occurrence 02 Flag for Serious
+cdisc_adae	AOCC03FL	character	, Y	0		1st Occurrence 03 Flag for Serious SOC
+cdisc_adae	AOCC04FL	character	, Y	0		1st Occurrence 04 Flag for Serious PT
+cdisc_adae	CQ01NAM	character	DERMATOLOGIC EVENTS, 	0		Customized Query 01 Name
+cdisc_adae	AOCC01FL	character	Y, 	0		1st Occurrence 01 Flag for CQ01
+cdisc_adtte	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_adtte	SITEID	character	17 values	0		Study Site Identifier
+cdisc_adtte	USUBJID	character	254 values	0	ID	Unique Subject Identifier
+cdisc_adtte	AGE	numeric	51 to 89	0		Age
+cdisc_adtte	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_adtte	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_adtte	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_adtte	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_adtte	SEX	character	F, M	0		Sex
+cdisc_adtte	TRTSDT	Date	205 values	0		Date of First Exposure to Treatment
+cdisc_adtte	TRTEDT	Date	214 values	0		Date of Last Exposure to Treatment
+cdisc_adtte	TRTDUR	numeric	1 to 212	0		Duration of treatment (days)
+cdisc_adtte	TRTP	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Planned Treatment
+cdisc_adtte	TRTA	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0		Actual Treatment
+cdisc_adtte	TRTAN	numeric	0 to 81	0		Actual Treatment (N)
+cdisc_adtte	PARAM	character	Time to First Dermatologic Event	0		Parameter Description
+cdisc_adtte	PARAMCD	character	TTDE	0		Parameter Code
+cdisc_adtte	AVAL	numeric	1 to 198	0		Analysis Value
+cdisc_adtte	STARTDT	Date	205 values	0		Time to Event Origin Date for Subject
+cdisc_adtte	ADT	Date	214 values	0		Analysis Date
+cdisc_adtte	CNSR	numeric	0 to 1	0		Censor
+cdisc_adtte	EVNTDESC	character	Dematologic Event Occured, Study Completion Date	0		Event or Censoring Description
+cdisc_adtte	SRCDOM	character	ADAE, ADSL	0		Source Domain
+cdisc_adtte	SRCVAR	character	ASTDT, RFENDT	0		Source Variable
+cdisc_adtte	SRCSEQ	numeric	1 to 9	102		Source Sequence Number
+cdisc_adtte	SAFFL	character	Y	0		Safety Population Flag
+cdisc_adqsadas	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_adqsadas	SITEID	character	17 values	0		Study Site Identifier
+cdisc_adqsadas	SITEGR1	character	11 values	0		Pooled Site Group 1
+cdisc_adqsadas	USUBJID	character	254 values	0	ID	Unique Subject Identifier
+cdisc_adqsadas	TRTSDT	Date	205 values	0		Date of First Exposure to Treatment
+cdisc_adqsadas	TRTEDT	Date	214 values	0		Date of Last Exposure to Treatment
+cdisc_adqsadas	TRTP	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Planned Treatment
+cdisc_adqsadas	TRTPN	numeric	0 to 81	0		Planned Treatment (N)
+cdisc_adqsadas	AGE	numeric	51 to 89	0		Age
+cdisc_adqsadas	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_adqsadas	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_adqsadas	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_adqsadas	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_adqsadas	SEX	character	F, M	0		Sex
+cdisc_adqsadas	ITTFL	character	Y	0		Intent-to-Treat Population Flag
+cdisc_adqsadas	EFFFL	character	Y, N	0		Efficacy Population Flag
+cdisc_adqsadas	COMP24FL	character	Y, N	0		Completers of Week 24 Population Flag
+cdisc_adqsadas	AVISIT	character	Baseline, Week 8, Week 16, Week 24	0		Analysis Visit
+cdisc_adqsadas	AVISITN	numeric	0 to 24	0		Analysis Visit (N)
+cdisc_adqsadas	VISIT	character	11 values	0		Visit Name
+cdisc_adqsadas	VISITNUM	numeric	3 to 201	0		Visit Number
+cdisc_adqsadas	ADY	numeric	1 to 286	0		Analysis Relative Day
+cdisc_adqsadas	ADT	Date	490 values	0		Analysis Date
+cdisc_adqsadas	PARAM	character	15 values	0		Parameter
+cdisc_adqsadas	PARAMCD	character	15 values	0		Parameter Code
+cdisc_adqsadas	PARAMN	numeric	1 to 15	0		Parameter (N)
+cdisc_adqsadas	AVAL	numeric	0 to 240	25		Analysis Value
+cdisc_adqsadas	BASE	numeric	0 to 240	22		Baseline Value
+cdisc_adqsadas	CHG	numeric	-237 to 238	3835		Baseline Value
+cdisc_adqsadas	PCHG	numeric	-100 to 11900	6143		Percent Change from Baseline
+cdisc_adqsadas	ABLFL	character	Y, 	0		ABLFL
+cdisc_adqsadas	ANL01FL	character	Y, 	0		Analysis Record Flag 01
+cdisc_adqsadas	DTYPE	character	, LOCF	0		Derivation Type
+cdisc_adqsadas	AWRANGE	character	<=1, 2-84, 85-140, >140	0		Analysis Window Valid Relative Range
+cdisc_adqsadas	AWTARGET	numeric	1 to 168	0		Analysis Window Target
+cdisc_adqsadas	AWTDIFF	numeric	0 to 167	0		Analysis Window Diff from Target
+cdisc_adqsadas	AWLO	numeric	2 to 141	3807		Analysis Window Beginning Timepoint
+cdisc_adqsadas	AWHI	numeric	1 to 140	2453		Analysis Window Ending Timepoint
+cdisc_adqsadas	AWU	character	DAYS	0		Analysis Window Unit
+cdisc_adqsadas	QSSEQ	numeric	5001 to 5075	0		Sequence Number
+cdisc_adqscibc	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_adqscibc	SITEID	character	17 values	0		Study Site Identifier
+cdisc_adqscibc	SITEGR1	character	11 values	0		Pooled Site Group 1
+cdisc_adqscibc	USUBJID	character	236 values	0	ID	Unique Subject Identifier
+cdisc_adqscibc	TRTSDT	Date	191 values	0		Date of First Exposure to Treatment
+cdisc_adqscibc	TRTEDT	Date	200 values	0		Date of Last Exposure to Treatment
+cdisc_adqscibc	TRTP	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Planned Treatment
+cdisc_adqscibc	TRTPN	numeric	0 to 81	0		Planned Treatment (N)
+cdisc_adqscibc	AGE	numeric	51 to 88	0		Age
+cdisc_adqscibc	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_adqscibc	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_adqscibc	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_adqscibc	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_adqscibc	SEX	character	F, M	0		Sex
+cdisc_adqscibc	ITTFL	character	Y	0		Intent-to-Treat Population Flag
+cdisc_adqscibc	EFFFL	character	Y, N	0		Efficacy Population Flag
+cdisc_adqscibc	COMP24FL	character	Y, N	0		Completers of Week 24 Population Flag
+cdisc_adqscibc	AVISIT	character	Week 8, Week 16, Week 24	0		Analysis Visit
+cdisc_adqscibc	AVISITN	numeric	8 to 24	0		Analysis Visit (N)
+cdisc_adqscibc	VISIT	character	10 values	0		Visit Name
+cdisc_adqscibc	VISITNUM	numeric	4 to 201	0		Visit Number
+cdisc_adqscibc	ADY	numeric	5 to 286	0		Analysis Relative Day
+cdisc_adqscibc	ADT	Date	396 values	0		Analysis Date
+cdisc_adqscibc	PARAMCD	character	CIBICVAL	0		Parameter Code
+cdisc_adqscibc	PARAM	character	CIBIC Score	0		Parameter
+cdisc_adqscibc	PARAMN	numeric	1 to 1	0		Parameter (N)
+cdisc_adqscibc	AVAL	numeric	2 to 6	0		Analysis Value
+cdisc_adqscibc	ANL01FL	character	Y, 	0		Analysis Record Flag 01
+cdisc_adqscibc	DTYPE	character	, LOCF	0		Derivation Type
+cdisc_adqscibc	AWRANGE	character	2-84, 85-140, >140	0		Analysis Window Valid Relative Range
+cdisc_adqscibc	AWTARGET	numeric	56 to 168	0		Analysis Window Target
+cdisc_adqscibc	AWTDIFF	numeric	0 to 163	0		Analysis Window Diff from Target
+cdisc_adqscibc	AWLO	numeric	2 to 141	0		Analysis Window Beginning Timepoint
+cdisc_adqscibc	AWHI	numeric	84 to 140	239		Analysis Window Ending Timepoint
+cdisc_adqscibc	AWU	character	DAYS	0		Analysis Window Unit
+cdisc_adqscibc	QSSEQ	numeric	6001 to 6004	0		Sequence Number
+cdisc_advs	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_advs	SITEID	character	17 values	0		Study Site Identifier
+cdisc_advs	USUBJID	character	254 values	0	ID	Unique Subject Identifier
+cdisc_advs	AGE	numeric	51 to 89	0		Age
+cdisc_advs	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_advs	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_advs	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_advs	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_advs	SEX	character	F, M	0		Sex
+cdisc_advs	SAFFL	character	Y	0		Safety Population Flag
+cdisc_advs	TRTSDT	Date	205 values	0		Date of First Exposure to Treatment
+cdisc_advs	TRTEDT	Date	214 values	0		Date of Last Exposure to Treatment
+cdisc_advs	TRTP	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Planned Treatment
+cdisc_advs	TRTPN	numeric	0 to 81	0		Planned Treatment (N)
+cdisc_advs	TRTA	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0		Actual Treatment
+cdisc_advs	TRTAN	numeric	0 to 81	0		Actual Treatment (N)
+cdisc_advs	PARAMCD	character	DIABP, HEIGHT, PULSE, SYSBP, TEMP, WEIGHT	0		Parameter Code
+cdisc_advs	PARAM	character	Diastolic Blood Pressure (mmHg), Height (cm), Pulse Rate (BEATS/MIN), Systolic Blood Pressure (mmHg), Temperature (C), Weight (kg)	0		Parameter
+cdisc_advs	PARAMN	numeric	1 to 6	0		Parameter Number
+cdisc_advs	ADT	Date	757 values	0		Analysis Date
+cdisc_advs	ADY	numeric	-37 to 286	0		Analysis Relative Day
+cdisc_advs	ATPTN	numeric	815 to 817	5477		Analysis Timepoint (N)
+cdisc_advs	ATPT	character	AFTER LYING DOWN FOR 5 MINUTES, AFTER STANDING FOR 1 MINUTE, AFTER STANDING FOR 3 MINUTES, 	0		Analysis Timepoint
+cdisc_advs	AVISIT	character	12 values	0		Analysis Visit
+cdisc_advs	AVISITN	numeric	0 to 99	9860		Analysis Visit (N)
+cdisc_advs	AVAL	numeric	33.11 to 217	10		Analysis Value
+cdisc_advs	BASE	numeric	34.02 to 194	388		Baseline Value
+cdisc_advs	CHG	numeric	-82 to 80	398		Change from Baseline
+cdisc_advs	PCHG	numeric	-55.22 to 106.5	398		Percent Change from Baseline
+cdisc_advs	VISITNUM	numeric	1 to 201	0		Visit Number
+cdisc_advs	VISIT	character	16 values	0		Visit Name
+cdisc_advs	VSSEQ	numeric	1 to 152	0		Sequence Number
+cdisc_advs	ANL01FL	character	, Y	0		Analysis Record Flag 01
+cdisc_advs	ABLFL	character	, Y	0		Baseline Record Flag
+cdisc_adlbc	STUDYID	character	CDISCPILOT01	0		Study Identifier
+cdisc_adlbc	SUBJID	character	254 values	0		Subject Identifier for the Study
+cdisc_adlbc	USUBJID	character	254 values	0	ID	Unique Subject Identifier
+cdisc_adlbc	TRTP	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0	Group	Planned Treatment
+cdisc_adlbc	TRTPN	numeric	0 to 81	0		Planned Treatment (N)
+cdisc_adlbc	TRTA	character	Placebo, Xanomeline High Dose, Xanomeline Low Dose	0		Actual Treatment
+cdisc_adlbc	TRTAN	numeric	0 to 81	0		Actual Treatment (N)
+cdisc_adlbc	TRTSDT	Date	205 values	0		Date of First Exposure to Treatment
+cdisc_adlbc	TRTEDT	Date	214 values	0		Date of Last Exposure to Treatment
+cdisc_adlbc	AGE	numeric	51 to 89	0		Age
+cdisc_adlbc	AGEGR1	character	<65, 65-80, >80	0		Pooled Age Group 1
+cdisc_adlbc	AGEGR1N	numeric	1 to 3	0		Pooled Age Group 1 (N)
+cdisc_adlbc	RACE	character	WHITE, BLACK OR AFRICAN AMERICAN, AMERICAN INDIAN OR ALASKA NATIVE	0		Race
+cdisc_adlbc	RACEN	numeric	1 to 6	0		Race (N)
+cdisc_adlbc	SEX	character	F, M	0		Sex
+cdisc_adlbc	COMP24FL	character	Y, N	0		Completers of Week 24 Population Flag
+cdisc_adlbc	DSRAEFL	character	, Y	0		Discontinued due to AE?
+cdisc_adlbc	SAFFL	character	Y	0		Safety Population Flag
+cdisc_adlbc	AVISIT	character	12 values	0		Analysis Visit
+cdisc_adlbc	AVISITN	numeric	0 to 99	1482		Analysis Visit (N)
+cdisc_adlbc	ADY	numeric	-101 to 213	0		Analysis Relative Day
+cdisc_adlbc	ADT	Date	696 values	0		Analysis Date
+cdisc_adlbc	VISIT	character	22 values	0		Visit Name
+cdisc_adlbc	VISITNUM	numeric	1 to 13.1	0		Visit Number
+cdisc_adlbc	PARAM	character	36 values	0		Parameter
+cdisc_adlbc	PARAMCD	character	36 values	0		Parameter Code
+cdisc_adlbc	PARAMN	numeric	18 to 135	0		Parameter (N)
+cdisc_adlbc	PARCAT1	character	CHEM	0		Parameter Category 1
+cdisc_adlbc	AVAL	numeric	-19.5 to 1860	5337		Analysis Value
+cdisc_adlbc	BASE	numeric	0.8072 to 618.6	37492		Baseline Value
+cdisc_adlbc	CHG	numeric	-402 to 1416	42029		Change from Baseline
+cdisc_adlbc	A1LO	numeric	0.71 to 196	37132		Analysis Range 1 Lower Limit
+cdisc_adlbc	A1HI	numeric	1.65 to 446	37132		Analysis Range 1 Upper Limit
+cdisc_adlbc	R2A1LO	numeric	0.5 to 96.2	37142		Ratio to Analysis Range 1 Lower Limit
+cdisc_adlbc	R2A1HI	numeric	0.06 to 9.62	37142		Ratio to Analysis Range 1 Upper Limit
+cdisc_adlbc	BR2A1LO	numeric	0.8 to 93.2	37492		Base Ratio to Analysis Range 1 Lower Lim
+cdisc_adlbc	BR2A1HI	numeric	0.1 to 9.32	37492		Base Ratio to Analysis Range 1 Upper Lim
+cdisc_adlbc	ANL01FL	character	, Y	0		Analysis Record Flag 1
+cdisc_adlbc	ALBTRVAL	numeric	1.066 to 1849	20		Amount Threshold Range
+cdisc_adlbc	ANRIND	character	N, , H, L	0		Analysis Reference Range Indicator
+cdisc_adlbc	BNRIND	character	N, , H	0		Baseline Reference Range Indicator
+cdisc_adlbc	ABLFL	character	Y, 	0		Baseline Record Flag
+cdisc_adlbc	AENTMTFL	character	, Y	0		Last value in treatment visit
+cdisc_adlbc	LBSEQ	numeric	1 to 379	0		Sequence Number
+cdisc_adlbc	LBNRIND	character	NORMAL, LOW, HIGH, 	0		Reference Range Indicator
+cdisc_adlbc	LBSTRESN	numeric	0.5489 to 1860	20		Numeric Result/Finding in Standard Units
+help_rct	age	integer	19 to 60	0		subject age at baseline (in years)
+help_rct	anysubstatus	integer	0 to 1	207		Use of any substance after detoxification (numeric indicator; see anysub).
+help_rct	anysub	factor	no, yes	207		use of any substance post-detox: a factor with levels no yes
+help_rct	cesd	integer	1 to 60	0		Center for Epidemiologic Studies Depression measure at baseline (high scores indicate more depressive symptoms)
+help_rct	d1	integer	0 to 100	0		lifetime number of hospitalizations for medical problems (measured at baseline)
+help_rct	daysanysub	integer	0 to 268	209		time (in days) to first use of any substance post-detox
+help_rct	dayslink	integer	2 to 456	22		time (in days) to linkage to primary care
+help_rct	drugrisk	integer	0 to 21	1		Risk Assessment Battery drug risk scale at baseline
+help_rct	e2b	integer	1 to 21	239		number of times in past 6 months entered a detox program (measured at baseline)
+help_rct	female	integer	0 to 1	0		0 for male, 1 for female
+help_rct	sex	factor	female, male	0		a factor with levels male female
+help_rct	g1b	factor	no, yes	0		experienced serious thoughts of suicide in last 30 days (measured at baseline): a factor with levels no yes
+help_rct	homeless	factor	homeless, housed	0		housing status: a factor with levels housed homeless
+help_rct	i1	integer	0 to 142	0		average number of drinks (standard units) consumed per day, in the past 30 days (measured at baseline)
+help_rct	i2	integer	0 to 184	0		maximum number of drinks (standard units) consumed per day, in the past 30 days (measured at baseline)
+help_rct	id	integer	1 to 470	0	ID	subject identifier
+help_rct	indtot	integer	4 to 45	0		Inventory of Drug Use Consequences (InDUC) total score (measured at baseline)
+help_rct	linkstatus	integer	0 to 1	22		post-detox linkage to primary care (0 = no, 1 = yes)
+help_rct	link	factor	no, yes	22		post-detox linkage to primary care: no yes
+help_rct	mcs	numeric	6.763 to 62.18	0		SF-36 Mental Component Score (measured at baseline, lower scores indicate worse status)
+help_rct	pcs	numeric	14.07 to 74.81	0		SF-36 Physical Component Score (measured at baseline, lower scores indicate worse status)
+help_rct	pss_fr	integer	0 to 14	0		perceived social support by friends (measured at baseline, higher scores indicate more support)
+help_rct	racegrp	factor	black, hispanic, other, white	0		race/ethnicity: levels black hispanic other white
+help_rct	satreat	factor	no, yes	0		any BSAS substance abuse treatment at baseline: no yes
+help_rct	sexrisk	integer	0 to 14	0		Risk Assessment Battery sex risk score (measured at baseline)
+help_rct	substance	factor	alcohol, cocaine, heroin	0		primary substance of abuse: alcohol cocaine heroin
+help_rct	treat	factor	no, yes	0	Group	randomized to HELP clinic: no yes
+help_rct	avg_drinks	integer	0 to 142	0		Average number of drinks (standard units) consumed per day (same as i1).
+help_rct	max_drinks	integer	0 to 184	0		Maximum number of drinks (standard units) consumed per day (same as i2).
+help_rct	hospitalizations	integer	0 to 100	0		lifetime number of hospitalizations for medical problems (measured at baseline)
+uis_drug	ID	numeric	1 to 628	0	ID	Identification Code; 1 - 628
+uis_drug	AGE	numeric	20 to 56	0		Age at Enrollment; Years
+uis_drug	BECK	numeric	0 to 54	0		Beck DepressionScore; 0.000 - 54.000
+uis_drug	HC	numeric	1 to 4	0		Heroin/Cocaine Use During; 1 = Heroin & Cocaine; 3 Months Prior to Admission; 2 = Heroin Only; 3 = Cocaine Only; 4 = Neither Heroin nor Cocaine
+uis_drug	IV	numeric	1 to 3	0		History of IV Drug Use; 1 = Never; 2 = Previous; 3 = Recent
+uis_drug	NDT	numeric	0 to 40	0		Number of Prior Drug Treatments; 0 - 40
+uis_drug	RACE	numeric	0 to 1	0		Subject's Race; 0 = White; 1 = Non-White
+uis_drug	TREAT	numeric	0 to 1	0	Group	Treatment Randomization; 0 = Short; Assignment; 1 = Long
+uis_drug	SITE	numeric	0 to 1	0		Treatment Site; 0 = A; 1 = B
+uis_drug	LEN.T	numeric	3 to 400	0		Length of Stay in Treatment; Days; (Admission Date to Exit Date)
+uis_drug	TIME	numeric	4 to 1172	0		Time to Drug Relapse; Days; (Measured from Admission Date)
+uis_drug	CENSOR	numeric	0 to 1	0		Event for Treating Lost to; 1 = Returned to Drugs; Follow-Up as Returned to Drugs; or Lost to Follow-Up; 0 = Otherwise
+uis_drug	Y	numeric	1.386 to 7.066	0		log of TIME;
+uis_drug	ND1	numeric	0.2439 to 10	0		Component of NDT;
+uis_drug	ND2	numeric	-23.03 to 0.3679	0		Component of NDT;
+uis_drug	LNDT	numeric	0 to 3.714	0		;
+uis_drug	FRAC	numeric	0.02222 to 2.433	0		Compliance fraction; LEN.T/90 for short trt; LEN.T/180 for long trt
+uis_drug	IV3	numeric	0 to 1	0		Recent IV use; 1 = Yes; 0 = No
+cocaine_relapse	Drug	factor	Desipramine, Lithium, Placebo	0	Group	Treatment drug: Desipramine, Lithium, or Placebo
+cocaine_relapse	Relapse	factor	no, yes	0		Did the patient relapse? no or yes
+smoking_patch	id	integer	1 to 130	0	ID	patient ID number
+smoking_patch	ttr	integer	0 to 182	0		Time in days until relapse
+smoking_patch	relapse	integer	0 to 1	0		Indicator of relapse (return to smoking)
+smoking_patch	grp	factor	combination, patchOnly	0	Group	Randomly assigned treatment group with levels combination or patchOnly
+smoking_patch	age	integer	22 to 86	0		Age in years at time of randomization
+smoking_patch	gender	factor	Female, Male	0		Female or Male
+smoking_patch	race	factor	black, hispanic, other, white	0		black, hispanic, white, or other
+smoking_patch	employment	factor	ft, other, pt	0		ft (full-time), pt (part-time), or other
+smoking_patch	yearsSmoking	integer	9 to 56	0		Number of years the patient had been a smoker
+smoking_patch	levelSmoking	factor	heavy, light	0		heavy or light
+smoking_patch	ageGroup2	factor	21-49, 50+	0		Age group with levels 21-49 or 50+
+smoking_patch	ageGroup4	factor	21-34, 35-49, 50-64, 65+	0		Age group with levels 21-34, 35-49, 50-64, or 65+
+smoking_patch	priorAttempts	integer	0 to 1000	0		The number of prior attempts to quit smoking
+smoking_patch	longestNoSmoke	integer	0 to 6205	0		The longest period of time, in days, that the patient has previously gone without smoking
+inhaler_crossover	subject	integer	1 to 286	0	ID	The subject number
+inhaler_crossover	rating	numeric	1 to 4	0		The rating of the inhaler instructions on a scale ranging from 1 to 4
+inhaler_crossover	treat	numeric	-0.5 to 0.5	0	Group	A contrast to indicate which of the two inhaler devices was used
+inhaler_crossover	period	numeric	-0.5 to 0.5	0		A contrast to indicate the time of administration
+inhaler_crossover	carry	numeric	-1 to 1	0		A contrast to indicate possible carry over effects
+leap_peanut	participant.ID	character	640 values	0	ID	Character vector, unique identifier for each participant.
+leap_peanut	stratum	factor	SPT-Negative, SPT-positive	0		Factor, outcome of a skin prick test (SPT) conducted before randomization, with levels SPT-Negative, participant shows no evidence of peanut allergy, and SPT-Positive, evidence of a peanut allergy. Participants were randomized separately within each stratum. The primary analysis of the study is typically restricted to the SPT-Negative group.
+leap_peanut	treatment.group	factor	Peanut Avoidance, Peanut Consumption	0	Group	Factor, randomized assignment for each participant, with levels Peanut Avoidance and Peanut Consumption
+leap_peanut	age.months	numeric	4.041 to 10.97	0		Participant age in months at randomization.
+leap_peanut	sex	factor	Female, Male	0		Factor, sex of participant with levels Female and Male
+leap_peanut	primary.ethnicity	factor	Asian, Black, Chinese, Middle Eastern, or Other Ethnic Group, Mixed, White	1		Factor variable with levels Asian, Black, Other, Mixed, and White.
+leap_peanut	overall.V60.outcome	factor	FAIL OFC, PASS OFC	12		Factor, indicating whether after 5 years, the participant had an allergic reaction in the OFC, with levels for having a reaction to a peanut based oral food challenge, with levels (FAIL OFC) (allergic reaction), (PASS OFC) (no allergic reaction)
+copd_dose	dose	numeric	0 to 100	0	Group	a numeric vector containing the dose values
+copd_dose	fev1	numeric	1.243 to 1.385	0		a numeric vector containing the least square mean per dose
+copd_dose	sdev	numeric	0.0145 to 0.0156	0		a numeric vector containing the standard errors of the least square means per dose
+copd_dose	n	numeric	49 to 55	0		Number of participants analyzed per treatment group
+arthritis_auranofin	id	integer	1 to 302	0	ID	Patient identifier variable.
+arthritis_auranofin	y	integer	1 to 5	18		Self-assessment score of rheumatoid arthritis measured on a five-level ordinal response scale.
+arthritis_auranofin	sex	integer	1 to 2	0		Coded as (1) for female and (2) for male.
+arthritis_auranofin	age	integer	21 to 66	0		Recorded at the baseline.
+arthritis_auranofin	trt	integer	1 to 2	0	Group	Treatment group variable, coded as (1) for the placebo group and (2) for the drug group.
+arthritis_auranofin	baseline	integer	1 to 5	0		Self-assessment score of rheumatoid arthritis at the baseline.
+arthritis_auranofin	time	numeric	1 to 5	0		Follow-up time recorded in months.
+arthritis_koch	ID	integer	1 to 84	0	ID	patient ID.
+arthritis_koch	Treatment	factor	Placebo, Treated	0	Group	factor indicating treatment (Placebo, Treated).
+arthritis_koch	Sex	factor	Female, Male	0		factor indicating sex (Female, Male).
+arthritis_koch	Age	integer	23 to 74	0		age of patient.
+arthritis_koch	Improved	ordered	None, Some, Marked	0		ordered factor indicating treatment outcome (None, Some, Marked).
+knee_injury	N	integer	1 to 127	0	ID	Patient's number
+knee_injury	Th	integer	1 to 2	0	Group	Therapy ( placebo = 1, treatment = 2)
+knee_injury	Age	integer	14 to 52	0		Age in years
+knee_injury	Sex	numeric	0 to 1	0		Gender (male = 0, female = 1)
+knee_injury	R1	integer	1 to 5	0		Pain before treatment (no pain = 1, severe pain = 5)
+knee_injury	R2	integer	1 to 5	0		Pain after three days of treatment
+knee_injury	R3	integer	1 to 5	0		Pain after seven days of treatment
+knee_injury	R4	integer	1 to 5	0		Pain after ten days of treatment
+achilles	Patient	integer	1 to 48	0	ID	a patient identifier variable.
+achilles	Treat	integer	1 to 2	0	Group	post-surgery treatments are either immediate mobilisation in a carbon-fibre orthosis with three 1.5cm heel raises (1) or traditional plaster cast immobilisation (2).
+achilles	Time	integer	1 to 3	0		recorded at baseline (1), six months (2) and one year (3) post-surgery.
+achilles	Activity	integer	1 to 3	19		ability to undertake usual activities post-surgery; this was scored by each patient as either no problem (1), some problem (2) or an inability (3) to perform usual activity (e.g. work, leisure, housework etc).
+hips_spondylitis	fbef	numeric	77 to 135	0		flexion angle before
+hips_spondylitis	faft	numeric	88 to 139	0		flexion angle after
+hips_spondylitis	rbef	numeric	2 to 48	0		rotation angle before
+hips_spondylitis	raft	numeric	2 to 50	0		rotation angle after
+hips_spondylitis	grp	factor	control, treat	0	Group	treatment group - a factor with levels control treat
+hips_spondylitis	side	factor	right, left	0		side of the body - a factor with levels right left
+hips_spondylitis	person	factor	39 levels	0	ID	id for the individual
+shoulder_pain	group1	character	N, Y	0	Group	Treatment group.
+shoulder_pain	group2	character	F, M	0		Gender group.
+shoulder_pain	subject	integer	1 to 89	0	ID	Patient identifier.
+shoulder_pain	time	integer	1 to 6	0		Measurement occasion.
+shoulder_pain	resp	integer	1 to 5	0		Shoulder pain score.
+chronic_pain	treat	factor	active, placebo	0	Group	a factor with levels active and placebo for treatment
+chronic_pain	response	factor	poor, fair, moderate, good, excellent	0		a factor with five levels poor, fair, moderate, good and excel for pain status after treatment for 4 weeks
+chronic_pain	center	factor	I, II	0		a factor with two levels I and II for two centers
+chronic_pain	diagnosis	factor	A, B, C, D	0		a factor with four levels A, B, C, and D for diagnoses
+labor_pain	subject	factor	83 levels	0	ID	an ordered factor indicating the subject on which the measurement was made. The levels are labelled 1 to 83.
+labor_pain	pain	numeric	0 to 100	0		a numeric vector of self--reported pain scores on a 100mm line.
+labor_pain	treatment	integer	0 to 1	0	Group	a dummy variable with values 1 for subjects who received a pain medication and 0 for subjects who received a placebo.
+labor_pain	time	numeric	30 to 180	0		a numeric vector of times (minutes since randomization) at which pain was measured.
+neuropathy	pain	numeric	-1.535 to 2.398	0		pain scores: ln(baseline / final).
+neuropathy	group	factor	control, treat	0	Group	a factor with levels "control" and "treat".
+resistance_training	id	factor	63 levels	0	ID	A factor with 63 levels: 5, 10, 15, 20, 25, ..., 520 (subject id)
+resistance_training	prt.f	factor	High, Low	0	Group	A factor with 2 levels: High, Low, i.e., training (intervention) intensity
+resistance_training	age.f	factor	Young, Old	0		A factor with 2 levels: Young, Old (stratifying variable)
+resistance_training	sex.f	factor	Female, Male	0		A factor with 2 levels: Female, Male (stratifying variable)
+resistance_training	bmi	numeric	18.37 to 32.29	0		A numeric vector with values of BMI at baseline ranging from 18.36 to 32.29
+resistance_training	iso.fo	numeric	0.16 to 2.565	0		A numeric vector with values of isometric force ranging from 0.16 to 2.565
+resistance_training	spec.fo	numeric	80.5 to 290	0		A numeric vector with values of specific force ranging from 80.5 to 290
+resistance_training	occ.f	factor	Pre, Pos	0		A factor with 2 levels: Pre, Pos, i.e., pre- and post-intervention
+resistance_training	fiber.f	factor	Type 1, Type 2	0		A factor with 2 levels: Type 1, Type 2, i.e., Type 1 and Type 2 muscle fiber
+toenail	patientID	factor	294 levels	0	ID	a unique identifier for each patient in the trial.
+toenail	outcome	factor	none or mild, moderate or severe	0		a factor indicating the severity of the patient's onycholysis (separation of the nail plate from the nail bed), with levels none or mild and moderate or severe.
+toenail	treatment	factor	itraconazole, terbinafine	0	Group	a factor indicating the treatment used with levels itraconazole and terbinafine.
+toenail	time	numeric	0 to 18.5	0		exact timing of visit in months.
+toenail	visit	integer	1 to 7	0		An integer represent the sequential visit number for each subject.
+seborrheic	center	factor	8 levels	0		a factor vector for eight centers
+seborrheic	treat	character	test, placebo	0	Group	a factor with levels placebo and test for placebo and test treatments, resectively
+seborrheic	score1	integer	0 to 5	1		a numeric vector for patient global scores for the face according to 6 categories (0 = cleared, 1 = excellent improvement, 2 = moderate improvement, 3 = slight improvement, 4 = no change, 5 = exacerbation)
+seborrheic	score2	integer	0 to 5	84		a numeric vector for patient global scores for the scalp with same categories as score1
+seborrheic	score3	integer	0 to 5	149		a numeric vector for patient global scores for the chest with same categories as score1
+seborrheic	severity1	integer	1 to 3	1		a numeric vector for the baseline desease severity for the face according to 3 categories (1 = mild, 2 = moderate, 3 = severe)
+seborrheic	severity2	integer	1 to 3	80		a numeric vector for the baseline desease severity for the scalp with same categories as severity1
+seborrheic	severity3	integer	1 to 3	149		a numeric vector for the baseline desease severity for the chest with same categories as severity1
+skin_condition	center	factor	1, 2, 3, 4, 5, 6	0		a factor vector for two centers
+skin_condition	treat	factor	placebo, test	0	Group	a factor with levels A and P for active and placebo treatments, skinectively
+skin_condition	stage	integer	3 to 5	0		a numeric vector for initial severity of the skin condition according to 3 categories (3 = fair, 4 = poor, 5 = exacerbation) at baseline measurement
+skin_condition	res1	integer	1 to 5	3		a numeric vector for extent of improvement at visit 1 according to 5 categories (1 = rapidly improving, 2 = slowly improving, 3 = stable, 4 = slowly worsening, 5 = rapidly worsening)
+skin_condition	res2	integer	1 to 5	16		a numeric vector for extent of improvement at visit 2 with same categories as res1
+skin_condition	res3	integer	1 to 5	30		a numeric vector for extent of improvement at visit 3 with same categories as res1
+wound_zinc	id	factor	30 levels	0	ID	patient identifier.
+wound_zinc	group	factor	AB, AC, BC	0		treatment group to which the patient has been randomized.
+wound_zinc	treat.num	integer	1 to 3	0		Treatment number.
+wound_zinc	vas	numeric	3.5 to 177	30		VAS-score relative to the wound.
+wound_zinc	treatment	factor	A, B, C	0	Group	Treatment used on the wound. A: active treatment (zink shower gel), B: placebo treatment (shower gel without zink), C: control treatment (demineralized water).
+epidermolysis	Id	integer	1001 to 2012	0	ID	study participant.
+epidermolysis	Time	character	t4, t12	0		end of the 4 weeks treatment period (t4) or 12 weeks after treatment ended (t12)
+epidermolysis	Group	character	V, P	0	Group	Treatment arm: diacerein cream (V) or placebo (P).
+epidermolysis	StdDiffCount	numeric	-4 to 1	1		blister uncertainty
+epidermolysis	Bin	integer	0 to 1	0		indicator of 40
+epidermolysis	DiffQoL	integer	-5 to 6	1		Change in quality of life since baseline.
+epidermolysis	period	integer	1 to 2	0		same as time but coded as numeric: 1 for t4 and 2 for t12
+raynaud_sildenafil	id	integer	1 to 38	0	ID	study participant.
+raynaud_sildenafil	age	integer	18 to 74	0		age in years, between 18 and 74 years.
+raynaud_sildenafil	male	integer	0 to 1	0		indicator of whether the participant was a male.
+raynaud_sildenafil	period	integer	1 to 5	0		number of the block for a given patient. From 1 to 5.
+raynaud_sildenafil	time	numeric	1 to 105	0		number of days since inclusion.
+raynaud_sildenafil	treatment	factor	placebo, lowDose, highDose	0	Group	treatment allocated during the period (placebo, lowDose, highDose)
+raynaud_sildenafil	rcs	numeric	0 to 10	0		RCS score, ranging from 0 to 10.
+raynaud_sildenafil	number	integer	0 to 9	0		daily number of attack, ranging from 0 to 9.
+raynaud_sildenafil	duration	integer	0 to 755	0		cumulative daily duration of attacks in minutes, between 0 and 755 minutes.
+calcium_bmd	girl	factor	112 levels	0	ID	patient identifier.
+calcium_bmd	grp	factor	C, P	0	Group	treatment group: calcium supplement (coded C) or placebo (coded P).
+calcium_bmd	dropout	factor	0, 1	0		Dropout indicator. Not described in the source documentation.
+calcium_bmd	dropvisit	integer	2 to 5	455		Visit of dropout. Not described in the source documentation.
+calcium_bmd	visit	factor	1, 2, 3, 4, 5	0		visit index.
+calcium_bmd	time.obs	numeric	0 to 2.234	59		visit time (in years).
+calcium_bmd	bmd	integer	746 to 1126	59		bone mineral density (mg/cm3).
+vitamin_a	survived	integer	0 to 1	0		indicator of survival (survived = 1) or death (survived = 0)
+vitamin_a	vitaminA_assigned	integer	0 to 1	0	Group	indicator of assignment to Vitamin A (vitaminA_assigned = 1) or placebo (vitaminA_assigned = 0)
+vitamin_a	vitaminA_received	integer	0 to 1	0		indicator of whether Vitamin A supplements were received (vitaminA_received = 1) or not received (vitaminA_received = 0)
+contraceptive_crossover	ID	integer	1 to 22	0	ID	ID number for each of the women
+contraceptive_crossover	StudyPeriod	integer	1 to 2	0		1=first or 2=second
+contraceptive_crossover	Treatment	factor	Drug, Placebo	0	Group	Drug or Placebo
+contraceptive_crossover	EE	numeric	1920 to 5624	0		Bioavailability of the ethinyl estradiol component of the oral contraceptive (in pg*hr/ml)
+contraceptive_crossover	ComparisonValues	numeric	-154.6 to 154.6	0		Comparison values used for a Tukey nonadditivity plot
+contraceptive_crossover	Residuals	numeric	-382.7 to 382.7	0		Residuals used for a Tukey nonadditivity plot
+be_replicate_full	subject	factor	77 levels	0	ID	a factor with 77 levels: 1, 2, , 78
+be_replicate_full	period	factor	1, 2, 3, 4	0		a factor with 4 levels: 1, 2, 3, 4
+be_replicate_full	sequence	factor	RTRT, TRTR	0		a factor with 2 levels: TRTR, RTRT
+be_replicate_full	treatment	factor	R, T	0	Group	a factor with 2 levels: T, R
+be_replicate_full	PK	numeric	208 to 33930	0		a numeric vector of pharmacokinetic responses acceptable for reference-scaling (generally C_{max})
+be_replicate_full	logPK	numeric	5.338 to 10.43	0		a numeric vector of the natural logarithms of PK
+be_replicate_partial	subject	factor	24 levels	0	ID	a factor with 24 levels: 1, 2, , 24
+be_replicate_partial	period	factor	1, 2, 3	0		a factor with 3 levels: 1, 2, 3
+be_replicate_partial	sequence	factor	RRT, RTR, TRR	0		a factor with 3 levels: TRR, RTR, RRT
+be_replicate_partial	treatment	factor	R, T	0	Group	a factor with 2 levels: T, R
+be_replicate_partial	PK	numeric	1809 to 4768	0		a numeric vector of pharmacokinetic responses acceptable for reference-scaling (generally C_{max})
+be_replicate_partial	logPK	numeric	7.5 to 8.47	0		a numeric vector of the natural logarithms of PK
+renin_plasma	resp	numeric	0.48 to 24.22	0		Plasma-renin activity measurement.
+renin_plasma	time	integer	0 to 12	0		Measurement time.
+renin_plasma	group	factor	Dobutamine, Fenoterol, Placebo, Propanolol	0	Group	Drug group.
+renin_plasma	subject	integer	1 to 52	0	ID	Subject identifier.
+menss	id	integer	1 to 159	0	ID	id number.
+menss	u.0	numeric	0.002 to 1	0		baseline utilities.
+menss	e	numeric	0.6148 to 1	113		Quality Adjusted Life Years (QALYs).
+menss	c	numeric	0 to 1039	113		Total costs in pounds.
+menss	age	integer	16 to 67	0		Age in years.
+menss	ethnicity	factor	0, 1	0		binary: white (1) and other (0).
+menss	employment	factor	0, 1	0		binary: working (1) and other (0).
+menss	sex_inst.0	numeric	0 to 155	0		baseline number of instances of unprotected sex.
+menss	sex_inst	integer	0 to 100	80		number of instances of unprotected sex at 12 months follow-up.
+menss	sti.0	integer	0 to 1	0		binary : baseline sti diagnosis (1) and no baseline sti diagnosis (0).
+menss	sti	integer	0 to 1	15		binary : sti diagnosis (1) and no sti diagnosis (0) at 12 months follow-up.
+menss	site	factor	1, 2, 3	0		site number.
+menss	trt	factor	1, 2	0	Group	Treatment arm indicator for the control (t = 1) and the active intervention (t = 2).
+pbs_trial	id	integer	1 to 244	0	ID	id number.
+pbs_trial	time	numeric	1 to 3	0		time indicator.
+pbs_trial	e	numeric	-0.594 to 1	53		Health-Related Quality of Life (HRQoL) utilities.
+pbs_trial	c	numeric	0 to 42640	23		Costs in pounds.
+pbs_trial	age	integer	18 to 76	0		Age in years.
+pbs_trial	gender	integer	0 to 1	0		binary: male (1) and female (0).
+pbs_trial	ethnicity	numeric	0 to 1	0		binary: white (1) and other (0).
+pbs_trial	living	factor	1, 2, 3	0		categorical: alone (1), with partner (2) and with parents (3).
+pbs_trial	carer	numeric	0 to 1	0		binary: paid carer (1) and family carer (0).
+pbs_trial	marital	factor	0, 1, 2	0		binary: single (1) and married (0).
+pbs_trial	disability	factor	1, 2, 3	0		categorical: mild (1), moderate (2) and severe (3).
+pbs_trial	site	integer	1 to 23	0		site number.
+pbs_trial	trt	factor	1, 2	0	Group	Treatment arm indicator for the control (t = 1) and the active intervention (t = 2).
+delirium_reduce	id	integer	1 to 500	0	ID	Identification number of a patient
+delirium_reduce	t.start	numeric	0 to 28.01	0		Start time of the interval (0 or time of last recurrence)
+delirium_reduce	t.stop	numeric	0.01 to 28.02	0		Stop time of the interval, either delirium recurrence time or censoring time.
+delirium_reduce	del	numeric	0 to 1	0		Delirium status
+delirium_reduce	death	numeric	0 to 1	0		Death status
+delirium_reduce	discharge	numeric	0 to 1	0		Discharge status
+delirium_reduce	treatment	numeric	0 to 1	0	Group	Treatment indicator, 1 if patient was randomized to receive 2mg of Haloperidol, 0 for control
+recovery_children	y	integer	0 to 6	0		recovery score
+recovery_children	Dos1	integer	0 to 1	0		Dosage=15 (yes = 1, no = 0)
+recovery_children	Dos2	integer	0 to 1	0		Dosage=20 (yes = 1, no = 0)
+recovery_children	Dos3	integer	0 to 1	0		Dosage=25 (yes = 1, no = 0)
+recovery_children	Age	integer	9 to 70	0		Age of child (in months)
+recovery_children	Age2	integer	81 to 4900	0		Squared age
+recovery_children	Dur	integer	25 to 190	0		Duration of surgery (in minutes)
+recovery_children	Rep1	integer	0 to 1	0		First repetition (yes = 1, no = 0)
+recovery_children	Rep2	integer	0 to 1	0		Second repetition (yes = 1, no = 0)
+recovery_children	Rep3	integer	0 to 1	0		Third repetition (yes = 1, no = 0)
+recovery_children	Person	integer	1 to 60	0	ID	ID-Variable for each child (1--60)
+adverse_events	E1	factor	no event, event	0		a factor with levels no event event
+adverse_events	E2	factor	no event, event	0		a factor with levels no event event
+adverse_events	E3	factor	no event, event	0		a factor with levels no event event
+adverse_events	E4	factor	no event, event	0		a factor with levels no event event
+adverse_events	E5	factor	no event, event	0		a factor with levels no event event
+adverse_events	E6	factor	no event, event	0		a factor with levels no event event
+adverse_events	E7	factor	no event, event	0		a factor with levels no event event
+adverse_events	E8	factor	no event, event	0		a factor with levels no event event
+adverse_events	E9	factor	no event, event	0		a factor with levels no event event
+adverse_events	E10	factor	no event, event	0		a factor with levels no event event
+adverse_events	E11	factor	no event, event	0		a factor with levels no event event
+adverse_events	E12	factor	no event, event	0		a factor with levels no event event
+adverse_events	E13	factor	no event, event	0		a factor with levels no event event
+adverse_events	E14	factor	no event, event	0		a factor with levels no event event
+adverse_events	E15	factor	no event, event	0		a factor with levels no event event
+adverse_events	E16	factor	no event, event	0		a factor with levels no event event
+adverse_events	E17	factor	no event, event	0		a factor with levels no event event
+adverse_events	E18	factor	no event, event	0		a factor with levels no event event
+adverse_events	E19	factor	no event, event	0		a factor with levels no event event
+adverse_events	E20	factor	no event, event	0		a factor with levels no event event
+adverse_events	E21	factor	no event, event	0		a factor with levels no event event
+adverse_events	E22	factor	no event, event	0		a factor with levels no event event
+adverse_events	E23	factor	no event, event	0		a factor with levels no event event
+adverse_events	E24	factor	no event, event	0		a factor with levels no event event
+adverse_events	E25	factor	no event, event	0		a factor with levels no event event
+adverse_events	E26	factor	no event, event	0		a factor with levels no event event
+adverse_events	E27	factor	no event, event	0		a factor with levels no event event
+adverse_events	E28	factor	no event, event	0		a factor with levels no event event
+adverse_events	group	factor	A, B	0	Group	group indicator.
+four_endpoints	treatment	factor	Drug, Placebo	0	Group	a factor with levels Drug Placebo
+four_endpoints	E1	integer	1 to 6	0		endpoint 1
+four_endpoints	E2	integer	0 to 21	0		endpoint 2
+four_endpoints	E3	integer	1 to 7	0		endpoint 3
+four_endpoints	E4	integer	3 to 10	0		endpoint 4

@@ -21,7 +21,8 @@ test_t(
 
 \item{paired}{Names of two columns; tests the mean of first minus second.}
 
-\item{groups}{The two groups to compare, in the order first minus second. Needed if the variable has more than two levels.}
+\item{groups}{The two groups to compare, in the order first minus second. Needed if the variable has more than two levels; otherwise the
+order of the levels is used.}
 
 \item{mu}{Mean, or difference of means, under the null hypothesis.}
 
@@ -30,14 +31,30 @@ test_t(
 \item{conf.level}{Confidence level.}
 }
 \value{
-A result with the tables \code{Summary}, \code{Test}, \code{Difference}, \verb{Effect size}, \code{Normality} and, for two groups, \code{Variance}.
+A result with the following tables:
+\itemize{
+\item \code{Summary}: sample size, missing values, mean, standard deviation and quantiles of each group. Paired tests have \code{Pairs} instead in the
+printed output, with one row per measurement; \code{Summary} then describes the differences.
+\item \code{Test}: t, degrees of freedom and p-value.
+\item \code{Mean} (one sample): the sample mean with its confidence interval, the reference value \code{Null} and the difference between the two.
+\item \code{Difference} (two groups and paired): the difference of the means with its confidence interval.
+\item \verb{Effect size}: Cohen's d and Hedges' g.
+\item \code{Normality}, and for two groups \code{Variance}: checks of the assumptions; see \code{summary()}.
+}
 }
 \description{
 One-sample, two-sample and paired t tests with effect sizes and checks of the assumptions.
 }
 \details{
-For two groups both the Welch and the pooled (Student) test are shown; the confidence interval of the difference and the figures use
-Welch. Differences are first group minus second group.
+For two groups the Welch and the pooled (Student) test are shown, each with its own confidence interval of the difference; \code{\link[=plot_rejection]{plot_rejection()}}
+draws the Welch test unless told otherwise. Differences are first group minus second group.
+\itemize{
+\item With a one-sided alternative the confidence interval of the mean or difference is one-sided as well. The interval of the effect size is
+always two-sided.
+\item For two groups Cohen's d is the observed difference divided by the pooled standard deviation, whatever \code{mu} is. For one sample and for
+pairs it is the distance from \code{mu} divided by the standard deviation of the values or of the differences.
+\item Rows with missing values are left out; their number is shown below the result.
+}
 }
 \examples{
 test_t(change ~ arm, trial, groups = c("High", "Placebo"))

@@ -13,7 +13,7 @@ R 4.1 이상이면 되고, 함께 설치할 패키지와 Rtools가 필요 없습
 ### Windows (R 4.3 이상)
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.0.0.zip",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.zip",
                  repos = NULL, type = "win.binary")
 ```
 
@@ -22,7 +22,7 @@ zip을 직접 내려받았다면 **압축을 풀지 말고** `install.packages(f
 ### macOS, Linux, 그 밖의 R 버전
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.0.0.tar.gz",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.tar.gz",
                  repos = NULL, type = "source")
 ```
 
@@ -81,7 +81,8 @@ bio_report(tt, g, km, file = "report.html")
 
 ## 알아둘 점
 
-- `trial`, `trial_long`, `relapse`는 모의 자료입니다. 앱에서 쓰던 공개 자료 35종은 `load_trial()`로 불러오며, 자료가 들어 있는 원래 패키지가 있어야 합니다.
+- 임상자료 141종과 항암 임상시험 생존곡선 304개가 들어 있습니다. `ACTG175`처럼 이름으로 바로 쓰고, `data_catalog("melanoma")`로 찾고, `data_info("ACTG175")`로 설명을 봅니다. `trial`, `trial_long`, `relapse`는 모의 자료입니다.
+- 자료는 원래의 라이선스를 유지합니다. `data_sources()`와 [LICENSE](LICENSE)에서 확인하고, 연구에 쓰면 해당 임상시험 논문을 인용하십시오.
 - Kaplan-Meier 신뢰구간의 기본값은 log 변환입니다. omnisurv의 기본값(log-log)과 다릅니다.
 - 혼합모형은 군집 변수 하나에 무작위 절편, 또는 무작위 절편과 기울기까지 지원합니다. 더 복잡한 구조에는 lme4를 쓰십시오.
 - 부호순위 검정의 위치 추정값은 차이가 0인 쌍도 포함하므로 `wilcox.test()`와 조금 다를 수 있습니다.
@@ -90,4 +91,4 @@ bio_report(tt, g, km, file = "report.html")
 
 ## 라이선스
 
-GPL (>= 3)
+코드는 GPL (>= 3)입니다. 임상자료는 각각 원래의 라이선스를 따르며 [LICENSE](LICENSE)에 정리했습니다.

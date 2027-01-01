@@ -1,0 +1,13 @@
+The functions, the catalogue and the manual of omnibio are licensed under the GNU General Public License, version 3 or later.
+
+The clinical data sets are works of their original authors. They are included as an aggregate, and each one keeps the licence of the
+source it was taken from. Column 'License' of data_catalog(full = TRUE) and the function data_sources() give the licence, the version
+and the authors of every source. The texts of these licences are in the folder 'licenses' of the installed package. The International
+Stroke Trial data (ist) are available under the Open Data Commons Attribution License (ODC-By) 1.0,
+https://opendatacommons.org/licenses/by/1-0/. The LEAP data (leap_peanut) come from ImmPort study SDY660 and may be redistributed under
+terms commensurate with the ImmPort User Agreement, https://docs.immport.org/home/agreement/, which forbids identifying participants and
+asks for an acknowledgement of ImmPort and the data providers. The data of asaur are dedicated to the public domain (CC0).
+
+The data sets trial, trial_long and relapse are simulated and are part of omnibio.
+
+If you publish results, cite the trial (column 'Reference') and not only this package.

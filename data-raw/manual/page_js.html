@@ -7,6 +7,13 @@ const seen=new Set(),gal=document.getElementById('gal');
 for(const im of $('img[data-f]')){const f=im.dataset.f;if(seen.has(f))continue;seen.add(f);
   const a=document.createElement('a');a.href='#fn-'+f.replaceAll('_','-');const s=document.createElement('span'),i=new Image();i.src=im.src;i.alt='';i.loading='lazy';s.append(i);a.append(s,f.replace('plot_','plot_\u200b'));gal.append(a)}
 const items=$('.map li'),arts=$('article');
+const E=i=>document.getElementById(i),dts=$('.dt'),words=v=>v.trim().toLowerCase().split(/\s+/).filter(Boolean);
+const dshow=()=>{const w=words(q.value+' '+E('dq').value),a=E('da').value,m=E('dm').value,k=E('dk').value;let n=0;
+  for(const e of dts){const d=e.dataset,v=(!a||d.a===a)&&(!k||d.t===k)&&(!m||d.m.split('|').includes(m))&&w.every(x=>d.k.includes(x));e.hidden=!v;n+=v}
+  for(const g of $('.da')){const c=g.querySelectorAll('.dt:not([hidden])').length;g.hidden=!c;g.querySelector('small').textContent=c}
+  E('dc').textContent=n?`데이터셋 ${n}종`:'찾는 데이터셋이 없습니다. 다른 낱말을 쓰거나 조건을 줄이십시오.';return n};
+for(const i of ['dq','da','dm','dk'])E(i).addEventListener('input',dshow);
+const reveal=()=>{let t;try{t=E(decodeURIComponent(location.hash.slice(1)))}catch{}if(t&&t.matches('#data details')){t.open=true;t.scrollIntoView()}};
 const show=()=>{const w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),on=w.length||tag;
   const ok=e=>(!tag||e.dataset.t.split(' ').includes(tag))&&w.every(x=>e.dataset.k.includes(x));
   let n=0;for(const e of items){const v=ok(e);e.hidden=!v;n+=v}
@@ -15,12 +22,15 @@ const show=()=>{const w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean
   for(const g of $('.st')){const c=g.querySelectorAll('li:not([hidden])').length;g.hidden=!c;g.querySelector('h3 span').textContent=c}
   for(const s of $('.sec')){s.hidden=!s.querySelector('article:not([hidden])');let h=null,any=false;for(const c of s.children){if(c.matches('.gt')){if(h)h.hidden=!any;h=c;any=false}else if(c.matches('article')&&!c.hidden)any=true}if(h)h.hidden=!any}
   gal.hidden=!!on;for(const p of $('.pl'))p.hidden=w.length>0;
-  cnt.textContent=n?`함수 ${n}개`:'찾는 함수가 없습니다. 다른 낱말로 검색하거나 전체를 누르십시오.'};
+  const m=dshow();E('data').hidden=w.length>0&&!m;
+  cnt.textContent=n?`함수 ${n}개`:m?'맞는 함수가 없습니다':'찾는 함수와 데이터셋이 없습니다. 다른 낱말로 검색하거나 전체를 누르십시오.';
+  if(m){const a=document.createElement('a');a.href='#data';a.textContent=`데이터셋 ${m}종`;cnt.append(', ',a)}};
 q.addEventListener('input',show);
-q.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=document.querySelector('.map li:not([hidden]) a');if(a)location.hash=a.hash}if(e.key==='Escape'){q.value='';show()}});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=document.querySelector('.map li:not([hidden]) a'),d=document.querySelector('.dt:not([hidden])');if(a)location.hash=a.hash;else if(d)location.hash=d.id}if(e.key==='Escape'){q.value='';show()}});
 for(const b of $('.bar button'))b.addEventListener('click',()=>{tag=b.dataset.t;if(!tag)q.value='';for(const x of $('.bar button'))x.setAttribute('aria-pressed',x===b);show();document.getElementById('cnt').scrollIntoView({block:'center'})});
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.hash.slice(1));if(t&&t.closest('[hidden]')){q.value='';tag='';for(const x of $('.bar button'))x.setAttribute('aria-pressed',!x.dataset.t);show()}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.getElementById(a.hash.slice(1));if(t&&t.closest('[hidden]')){q.value='';for(const i of ['dq','da','dm','dk'])E(i).value='';tag='';for(const x of $('.bar button'))x.setAttribute('aria-pressed',!x.dataset.t);show()}});
 for(const b of $('button[data-c]'))b.addEventListener('click',async()=>{const o=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='복사됨'}catch{b.textContent='복사하지 못함'}setTimeout(()=>b.textContent=o,1500)});
+window.addEventListener('hashchange',reveal);reveal();
 }
 </script>
 </body>

@@ -1,0 +1,10 @@
+Code	Korean	English
+IPD	개인자료	Individual participant data
+SUB	개인자료(일부)	Individual participant data, part of the trial
+MOD	가공된 실제 자료	Real trial data altered before release
+TAB	집계표 복원	One row per participant, expanded from a published table
+REC	곡선 재구성	Reconstructed from published survival curves
+AGG	집계자료	Aggregate data
+REL	관련 자료	Clinical data; randomised treatment groups absent or not documented
+HIST	역사적 자료	Historical data
+SIM	모의자료	Simulated from a real trial

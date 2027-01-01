@@ -21,7 +21,8 @@ test_wilcoxon(
 
 \item{paired}{Names of two columns; tests the mean of first minus second.}
 
-\item{groups}{The two groups to compare, in the order first minus second. Needed if the variable has more than two levels.}
+\item{groups}{The two groups to compare, in the order first minus second. Needed if the variable has more than two levels; otherwise the
+order of the levels is used.}
 
 \item{mu}{Location, or shift between the groups, under the null hypothesis.}
 

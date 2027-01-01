@@ -17,7 +17,7 @@ omnibio needs R 4.1 or later and nothing else.
 ### Windows (R 4.3 or later)
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.0.0.zip",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.zip",
                  repos = NULL, type = "win.binary")
 ```
 
@@ -26,7 +26,7 @@ If you downloaded the .zip file, do not unzip it. Run `install.packages(file.cho
 ### macOS, Linux and other R versions
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.0.0.tar.gz",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.tar.gz",
                  repos = NULL, type = "source")
 ```
 
@@ -83,7 +83,8 @@ bio_report(tt, g, km, file = "report.html", interpretation = "en")
 
 ## Notes
 
-- `trial`, `trial_long` and `relapse` are simulated. The 35 public data sets of the app are loaded by `load_trial()` from the packages that contain them.
+- 141 clinical data sets and 304 reconstructed survival curves of oncology trials are part of the package. Use them by name (`ACTG175`), search them with `data_catalog("melanoma")`, and read about one with `data_info("ACTG175")`. `trial`, `trial_long` and `relapse` are simulated.
+- The data keep the licences of their sources, see `data_sources()` and [LICENSE](LICENSE). In publications, cite the trial.
 - Kaplan-Meier limits use the log transformation by default, whereas omnisurv uses log-log.
 - Mixed models support one grouping factor with a random intercept, or a random intercept and slope.
 - The location estimate of the signed-rank test keeps zero differences and can differ slightly from `wilcox.test()`.
@@ -91,4 +92,4 @@ bio_report(tt, g, km, file = "report.html", interpretation = "en")
 
 ## License
 
-GPL (>= 3)
+GPL (>= 3) for the code. The clinical data sets keep their own licences, see [LICENSE](LICENSE).

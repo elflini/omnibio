@@ -1,0 +1,27 @@
+Dataset	Type	Instead	Korean	English
+GBSG2	duplicate	gbsg	gbsg와 같은 686명의 같은 값을 변수 이름만 달리 적은 자료	the same 686 patients and values as 'gbsg' under other variable names
+diabetic	duplicate	retinopathy	retinopathy와 같은 197명의 같은 추적 결과	the same 197 patients and follow-up as 'retinopathy'
+bladder	duplicate	bladder1	bladder1에서 두 군, 네 번째 재발까지만 골라 평가변수별 행으로 바꾼 자료	derived from 'bladder1' (two groups, up to four recurrences)
+bladder2	duplicate	bladder1	bladder1에서 만들 수 있음: subset(bladder1, treatment != "pyridoxine" & enum <= 4 & stop > start)	use subset(bladder1, treatment != "pyridoxine" & enum <= 4 & stop > start)
+cgd0	duplicate	cgd	cgd와 같은 환자와 감염 사건을 넓은 형식으로 적은 자료	the same patients and infections as 'cgd' in wide format
+udca	duplicate	udca2	udca1, udca2의 추적시간을 만든 날짜 자료	the calendar dates behind 'udca1' and 'udca2'
+armd	duplicate	armd_wide	armd_wide를 긴 형식으로 바꾼 자료. to_long()으로 만들 수 있음	use to_long() on 'armd_wide'
+cirrhosis_prednisone_id	duplicate	cirrhosis_prednisone	cirrhosis_prednisone의 환자별 첫 행: subset(cirrhosis_prednisone, !duplicated(id))	use subset(cirrhosis_prednisone, !duplicated(id))
+bladder_eortc	duplicate	bladder_eortc_cr	bladder_eortc_cr이 같은 시험의 재발을 더 많은 변수, 경쟁위험과 함께 담고 있음	'bladder_eortc_cr' has the same trial with more covariates and the competing risk
+licorice_gargle	terms		TSHS 포털 자료. 교육 목적으로 한정되며 연구 출판에는 원저자의 허락이 필요함	TSHS portal data: for education only, research publications need permission
+laryngoscope	terms		TSHS 포털 자료. 교육 목적으로 한정되며 연구 출판에는 원저자의 허락이 필요함	TSHS portal data: for education only, research publications need permission
+supraclavicular	terms		TSHS 포털 자료. 교육 목적으로 한정되며 연구 출판에는 원저자의 허락이 필요함	TSHS portal data: for education only, research publications need permission
+opt	terms		TSHS 포털 자료. 교육 목적으로 한정되며 연구 출판에는 원저자의 허락이 필요함	TSHS portal data: for education only, research publications need permission
+hfaction_cpx9	terms		HF-ACTION 자료. NHLBI가 이용 계약을 맺은 연구자에게 제공하며, 재배포 근거가 원 패키지에 없음	HF-ACTION records are distributed by the NHLBI under an agreement
+hfaction_cpx12	terms		HF-ACTION 자료. NHLBI가 이용 계약을 맺은 연구자에게 제공하며, 재배포 근거가 원 패키지에 없음	HF-ACTION records are distributed by the NHLBI under an agreement
+hfaction_nonischemic	terms		HF-ACTION 자료. NHLBI가 이용 계약을 맺은 연구자에게 제공하며, 재배포 근거가 원 패키지에 없음	HF-ACTION records are distributed by the NHLBI under an agreement
+solvd	terms		SOLVD 자료. NHLBI가 이용 계약을 맺은 연구자에게 제공하며, 재배포 근거가 원 패키지에 없음	SOLVD records are distributed by the NHLBI under an agreement
+jobs2	terms		원자료를 ICPSR이 보관하며, 원 도움말이 예시용으로만 제공한다고 밝힘	the source gives the data for illustration only; the archive is ICPSR
+colorectal_ffcd	terms		FFCD와 Gustave Roussy가 원 패키지에 제공한 자료로, 재배포 조건이 적혀 있지 않음	shared with the source package by the trial group; terms of redistribution are not stated
+colorectal_ffcd_tumor	terms		FFCD와 Gustave Roussy가 원 패키지에 제공한 자료로, 재배포 조건이 적혀 있지 않음	shared with the source package by the trial group; terms of redistribution are not stated
+breast_recovery	terms		연구자가 원 패키지에 제공한 자료로, 재배포 조건이 적혀 있지 않음	shared with the source package by the investigator; terms of redistribution are not stated
+calgb8923	terms		원 도움말에 출처 논문과 공개 근거가 없음	the source package does not state where the records come from
+eortc10994	terms		원 도움말에 출처 논문과 공개 근거가 없음	the source package does not state where the records come from
+ptsd_fireworks	privacy		한 재해를 겪은 소아 52명의 정신건강 자료로, 개인이 드러날 우려가 있음	mental health of 52 children after one known disaster
+pancreatic_imatinib	privacy		환자 41명의 등록, 진행, 사망 날짜가 그대로 들어 있음	contains the calendar dates of death of 41 patients
+smoking_intervention	privacy		참여자의 실제 우편번호가 들어 있고 지역마다 인원이 적음	contains the postal codes of the participants

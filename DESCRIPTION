@@ -1,8 +1,8 @@
 Package: omnibio
 Type: Package
 Title: Self-Contained Biostatistics with Publication-Ready Tables and Figures
-Version: 1.0.0
-Date: 2026-12-26
+Version: 1.1.0
+Date: 2027-01-01
 Authors@R: person("Jin Hyun", "Nam", email = "elflini@users.noreply.github.com", role = c("aut", "cre"),
     comment = "Bio-Health Big Data Lab")
 Description: One command-line interface to the analyses used in clinical and
@@ -14,8 +14,9 @@ Description: One command-line interface to the analyses used in clinical and
     estimated by functions of the package itself; no contributed package is
     needed. Every result shares the same table, figure, interpretation and
     export functions, including Excel and Word files written without external
-    software.
-License: GPL (>= 3)
+    software. Includes 141 clinical data sets with a searchable catalogue,
+    and reconstructed survival curves of 153 oncology trials.
+License: GPL (>= 3) + file LICENSE
 URL: https://elflini.github.io/omnibio/, https://github.com/elflini/omnibio
 BugReports: https://github.com/elflini/omnibio/issues
 Encoding: UTF-8

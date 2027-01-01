@@ -54,16 +54,31 @@ test_variance <- function(formula, data) { z <- .one_group(formula, data); if (m
 #'
 #' One-sample, two-sample and paired t tests with effect sizes and checks of the assumptions.
 #'
-#' For two groups both the Welch and the pooled (Student) test are shown; the confidence interval of the difference and the figures use
-#' Welch. Differences are first group minus second group.
+#' For two groups the Welch and the pooled (Student) test are shown, each with its own confidence interval of the difference; [plot_rejection()]
+#' draws the Welch test unless told otherwise. Differences are first group minus second group.
 #' @param formula `outcome ~ group` for two groups or `outcome ~ 1` for one sample. Omitted if `paired` is given.
 #' @param data A data frame.
 #' @param paired Names of two columns; tests the mean of first minus second.
-#' @param groups The two groups to compare, in the order first minus second. Needed if the variable has more than two levels.
+#' @param groups The two groups to compare, in the order first minus second. Needed if the variable has more than two levels; otherwise the
+#'   order of the levels is used.
 #' @param mu Mean, or difference of means, under the null hypothesis.
 #' @param alternative `"two.sided"`, `"less"` or `"greater"`.
 #' @param conf.level Confidence level.
-#' @return A result with the tables `Summary`, `Test`, `Difference`, `Effect size`, `Normality` and, for two groups, `Variance`.
+#' @return A result with the following tables:
+#'
+#' * `Summary`: sample size, missing values, mean, standard deviation and quantiles of each group. Paired tests have `Pairs` instead in the
+#'   printed output, with one row per measurement; `Summary` then describes the differences.
+#' * `Test`: t, degrees of freedom and p-value.
+#' * `Mean` (one sample): the sample mean with its confidence interval, the reference value `Null` and the difference between the two.
+#' * `Difference` (two groups and paired): the difference of the means with its confidence interval.
+#' * `Effect size`: Cohen's d and Hedges' g.
+#' * `Normality`, and for two groups `Variance`: checks of the assumptions; see `summary()`.
+#' @details
+#' * With a one-sided alternative the confidence interval of the mean or difference is one-sided as well. The interval of the effect size is
+#'   always two-sided.
+#' * For two groups Cohen's d is the observed difference divided by the pooled standard deviation, whatever `mu` is. For one sample and for
+#'   pairs it is the distance from `mu` divided by the standard deviation of the values or of the differences.
+#' * Rows with missing values are left out; their number is shown below the result.
 #' @seealso [test_wilcoxon()], [fit_anova()], [plot_rejection()], [interpret()]
 #' @examples
 #' test_t(change ~ arm, trial, groups = c("High", "Placebo"))
@@ -79,7 +94,9 @@ test_t <- function(formula = NULL, data, paired = NULL, groups = NULL, mu = 0, a
   if (!is.null(paired)) { z <- .paired(paired, data); lab <- paste(paired, collapse = " - "); o <- one(z$a - z$b, lab, "Paired t test", "t_paired"); o$tab$Pairs <- .rb(list(cbind(Variable = paired[1], .num_summary(z$a, conf.level)), cbind(Variable = paired[2], .num_summary(z$b, conf.level)))); o$tab <- o$tab[c("Pairs", names(o$tab)[-6])]
     return(.res(c("ob_t", "ob_groups"), paste("Paired t test:", lab), o$tab, if (z$dropped) paste(z$dropped, "incomplete pairs were left out."), o$hyp, c("Pairs", sh[-1]), x = o$x, g = o$g, yname = lab, gname = NULL, conf.level = conf.level, alternative = alternative, main = "Test", mu = mu)) }
   if (is.null(formula)) .stop("Give a formula, or two column names in 'paired'."); .check_formula(formula)
-  if (!length(all.vars(formula[[3]]))) { x <- eval(formula[[2]], .df(data), environment(formula)); if (!is.numeric(x)) .stop("The outcome must be numeric."); nm <- .deparse1(formula[[2]]); m <- sum(!is.finite(x)); o <- one(x[is.finite(x)], nm, "One-sample t test", "t_one"); return(.res(c("ob_t", "ob_groups"), paste("One-sample t test:", nm), o$tab, if (m) paste(m, "missing values were left out."), o$hyp, sh, x = o$x, g = o$g, yname = nm, gname = NULL, conf.level = conf.level, alternative = alternative, main = "Test", mu = mu)) }
+  if (!length(all.vars(formula[[3]]))) { x <- eval(formula[[2]], .df(data), environment(formula)); if (!is.numeric(x)) .stop("The outcome must be numeric."); nm <- .deparse1(formula[[2]]); m <- sum(!is.finite(x)); o <- one(x[is.finite(x)], nm, "One-sample t test", "t_one"); e <- o$tab$Difference
+    o$tab$Difference <- data.frame(Variable = nm, Mean = e$Estimate, SE = e$SE, Lower = e$Lower, Upper = e$Upper, Null = mu, Difference = e$Estimate - mu); names(o$tab)[3] <- sh[3] <- "Mean"
+    return(.res(c("ob_t", "ob_groups"), paste("One-sample t test:", nm), o$tab, if (m) paste(m, "missing values were left out."), o$hyp, sh, x = o$x, g = o$g, yname = nm, gname = NULL, conf.level = conf.level, alternative = alternative, main = "Test", mu = mu)) }
   z <- .one_group(formula, data, groups); s <- .two(z); a <- s$a; b <- s$b; na <- length(a); nb <- length(b); va <- var(a) / na; vb <- var(b) / nb; if (va + vb == 0) .stop("The data are constant."); d <- mean(a) - mean(b); dfp <- na + nb - 2; sp <- sqrt((var(a) * (na - 1) + var(b) * (nb - 1)) / dfp); sep <- sp * sqrt(1 / na + 1 / nb)
   dfw <- (va + vb)^2 / (va^2 / (na - 1) + vb^2 / (nb - 1)); sew <- sqrt(va + vb); tw <- (d - mu) / sew; tp <- (d - mu) / sep; cw <- .tci(d, sew, dfw, conf.level, alternative); cp <- .tci(d, sep, dfp, conf.level, alternative); k <- sqrt(1 / na + 1 / nb); J <- .hedges(dfp); dc <- .nct_ci(d / sep, dfp, k, conf.level); lab <- paste(levels(z$g), collapse = " - "); vt <- .var_tab(z$y, z$g); nt <- .norm_tab(z$y, z$g)
   T <- data.frame(Test = c("Welch t test", "Student t test (pooled)"), t = c(tw, tp), df = c(dfw, dfp), p_value = c(.tp(tw, dfw, alternative), .tp(tp, dfp, alternative)))

@@ -4,34 +4,68 @@
 \alias{data_catalog}
 \alias{load_trial}
 \alias{variable_dictionary}
-\title{Teaching data sets of the BioStatLab course}
+\alias{data_info}
+\alias{data_sources}
+\title{Clinical data sets of the package}
 \usage{
-data_catalog(full = FALSE)
+data_catalog(
+  search = NULL,
+  area = NULL,
+  method = NULL,
+  kind = NULL,
+  design = NULL,
+  full = FALSE
+)
 
 load_trial(name, population = c("randomized", "all"))
 
 variable_dictionary(name)
+
+data_info(name)
+
+data_sources()
 }
 \arguments{
+\item{search}{Words to search for in names, titles, descriptions, references and variables. All words must occur.}
+
+\item{area, design}{Clinical area and trial design in Korean, as shown in the catalogue. A part of the word is enough.}
+
+\item{method}{Type of outcome or analysis in Korean, as shown in column \code{Methods}.}
+
+\item{kind}{Kind of data: the label shown in the catalogue or its code, \code{"IPD"} (individual data), \code{"SUB"} (part of a trial), \code{"MOD"} (altered
+real data), \code{"TAB"} (expanded from a table), \code{"REC"} (reconstructed from curves), \code{"AGG"} (aggregate), \code{"REL"} (related data),
+\code{"HIST"} (historical) or \code{"SIM"} (simulated).}
+
 \item{full}{Return all columns of the catalogue?}
 
-\item{name}{Name of a data set, see column \code{Dataset} of \code{data_catalog()}.}
+\item{name}{Name of a data set, see column \code{Dataset} of \code{data_catalog()}. Upper and lower case are not distinguished.}
 
-\item{population}{For the PBC trial: the randomised patients or all patients.}
+\item{population}{For the PBC trial: the 312 randomised patients or all 418 patients. The object \code{PBC} has all patients.}
 }
 \value{
-A data frame.
+\code{data_catalog()}, \code{variable_dictionary()}, \code{load_trial()} and \code{data_sources()} return a data frame. \code{data_info()} returns a list with
+\code{catalog} (one row) and \code{variables}, which is printed as a description.
 }
 \description{
-\code{data_catalog()} lists 35 public clinical data sets that are distributed with other R packages, \code{load_trial()} loads one of them and
-\code{variable_dictionary()} describes its variables. The data are not redistributed with omnibio, so the source package has to be installed;
-'survival' and 'MASS' (23 of the data sets) come with R. The descriptions are in Korean.
+omnibio contains 141 clinical data sets, most of them from randomised trials, and the reconstructed survival curves of 153 oncology trials
+(\code{\link[=km_catalog]{km_catalog()}}). No other package is needed. Every data set can be used by its name, for example \code{ACTG175}, and has a help page.
+\code{data_catalog()} searches the list, \code{data_info()} describes one data set with its variables, source, licence and a first analysis,
+\code{variable_dictionary()} returns the variables as a table, \code{load_trial()} returns the data, and \code{data_sources()} lists the packages from which
+the data were taken. The descriptions are in Korean.
+}
+\details{
+The data sets are collected as an aggregate and each keeps the licence of its source, see \code{data_sources()} and the folder \code{licenses} of the
+installed package. In publications, cite the trial (column \code{Reference}).
+
+Data sets with the same participants and values as another one, and data sets with unclear terms of redistribution or a risk to privacy, are
+not included. Asking for one of them gives the reason.
 }
 \examples{
-head(data_catalog(), 3)
-if (requireNamespace("survival", quietly = TRUE)) {
-  d <- load_trial("PBC")
-  tab_describe(d, c("age", "bili"))
-}
+data_catalog("melanoma")
+data_catalog(method = "\uc7ac\ubc1c\uc0ac\uac74")      # recurrent events
+data_info("leap_peanut")
+d <- load_trial("PBC")
+tab_describe(d, c("age", "bili"))
 head(variable_dictionary("PBC"), 3)
+head(data_sources()[c("Package", "Version", "License")], 3)
 }

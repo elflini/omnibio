@@ -1,6 +1,6 @@
-# Validation of omnibio 1.0.0
+# Validation of omnibio 1.1.0
 
-The scripts were run with R 4.3.3 on Linux. Run them again with `Rscript validation/crosscheck.R`, `Rscript validation/random_data.R` and `Rscript validation/simulation.R`. The reference packages are needed only for these scripts.
+The scripts were run with R 4.3.3 on Linux. Run them again with `Rscript validation/crosscheck.R`, `Rscript validation/random_data.R` and `Rscript validation/simulation.R`. The reference packages are needed only for these scripts. The simulation was run with version 1.0.0; the estimation functions have not changed since.
 
 ## Comparison with other packages
 
@@ -156,7 +156,7 @@ The scripts were run with R 4.3.3 on Linux. Run them again with `Rscript validat
 
 ## Simulation
 
-500 replicates each; the Monte Carlo standard error of a 95% coverage is about 0.010.
+Run with version 1.0.0; the estimation code of these models has not changed since. 500 replicates each; the Monte Carlo standard error of a 95% coverage is about 0.010.
 
 | Setting | Parameter | Truth | Mean estimate | Coverage of the 95% interval |
 |---|---|---|---|---|

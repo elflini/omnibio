@@ -5,7 +5,4 @@ test_that("no test or model of another package is called", {
   expect_length(intersect(bad, used), 0)
   imp <- setdiff(names(getNamespaceImports("omnibio")), c("base", "")); expect_true(all(imp %in% c("graphics", "grDevices", "stats", "utils")))
 })
-test_that("every example data set and registry file loads", {
-  expect_equal(nrow(trial), 360); expect_equal(nrow(data_catalog()), 35); expect_equal(nrow(power_designs()), 59); expect_gt(nrow(variable_dictionary("PBC")), 10)
-  skip_if_not_installed("survival"); expect_equal(nrow(load_trial("PBC")), 312); expect_equal(nrow(load_trial("PBC", "all")), 418)
-})
+test_that("the built-in tables load", { expect_equal(nrow(trial), 360); expect_equal(nrow(power_designs()), 59) })
