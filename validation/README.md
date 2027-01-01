@@ -1,10 +1,10 @@
-# Validation of omnibio 1.1.0
+# Validation of omnibio 1.1.1
 
 The scripts were run with R 4.3.3 on Linux. Run them again with `Rscript validation/crosscheck.R`, `Rscript validation/random_data.R` and `Rscript validation/simulation.R`. The reference packages are needed only for these scripts. The simulation was run with version 1.0.0; the estimation functions have not changed since.
 
 ## Comparison with other packages
 
-96 of 96 comparisons are within tolerance. *Largest difference* is the largest absolute difference over the compared quantities.
+102 of 102 comparisons are within tolerance. *Largest difference* is the largest absolute difference over the compared quantities.
 
 | Area | Quantity | Reference | Largest difference | Tolerance |
 |---|---|---|---|---|
@@ -104,6 +104,12 @@ The scripts were run with R 4.3.3 on Linux. Run them again with `Rscript validat
 | Repeated measurements | GEE unstructured, poisson: estimates, robust SE | geepack::geeglm | 1.8e-06 | 1e-04 |
 | Multiple imputation | Rubin's rules: estimates, SE, df, FMI | mice::pool | 1.4e-13 | 1e-06 |
 | Sample size | Two-sample t, one-way ANOVA, two proportions: N | stats::power.* | 0.0e+00 | 1e-06 |
+| Comparison of survival models | Cox: likelihood ratio, p | survival::anova.coxph | 1.1e-13 | 1e-06 |
+| Comparison of survival models | Cox: AIC, BIC | stats::AIC, BIC | 1.1e-13 | 1e-06 |
+| Comparison of survival models | Stratified Cox: likelihood ratio | survival::anova.coxph | 3.4e-13 | 1e-06 |
+| Comparison of survival models | AFT weibull: likelihood ratio | survival::anova.survreg | 6.5e-11 | 1e-06 |
+| Comparison of survival models | AFT lognormal: likelihood ratio | survival::anova.survreg | 1.5e-11 | 1e-06 |
+| Comparison of survival models | AFT loglogistic: likelihood ratio | survival::anova.survreg | 2.0e-11 | 1e-06 |
 
 ## Random data sets
 

@@ -13,7 +13,8 @@ compare_poly(formula, data, degree = 3)
 compare_counts(formula, data)
 }
 \arguments{
-\item{...}{Models from \code{\link[=fit_lm]{fit_lm()}}, \code{\link[=fit_glm]{fit_glm()}}, \code{\link[=fit_logistic]{fit_logistic()}}, \code{\link[=fit_cox]{fit_cox()}} or \code{\link[=fit_lmm]{fit_lmm()}}.}
+\item{...}{Models from \code{\link[=fit_lm]{fit_lm()}}, \code{\link[=fit_glm]{fit_glm()}}, \code{\link[=fit_logistic]{fit_logistic()}}, \code{\link[=fit_cox]{fit_cox()}}, \code{\link[=fit_aft]{fit_aft()}}, \code{\link[=fit_parametric]{fit_parametric()}},
+\code{\link[=fit_lmm]{fit_lmm()}} or \code{\link[=fit_glmm]{fit_glmm()}}.}
 
 \item{formula}{For \code{compare_poly()} \code{y ~ x} with one continuous predictor; for \code{compare_counts()} the model formula.}
 
@@ -32,10 +33,14 @@ fits Poisson, quasi-Poisson and negative binomial models to the same count outco
 \details{
 All models must have the same outcome and the same observations; otherwise the function stops. A test is given only if the smaller
 model is nested in the larger one and both have the same family and link; other pairs can be compared by AIC. The F test uses the
-dispersion of the larger model of each pair. For count models, AIC does not apply to the quasi-Poisson model.
+dispersion of the larger model of each pair. Cox models are compared by the partial likelihood, and their BIC counts events; the models
+need the same strata and method for ties. No test is given with cluster-robust standard errors. GEE and Fine-Gray models have no ordinary
+likelihood and are not accepted. For count models, AIC does not apply to the quasi-Poisson model.
 }
 \examples{
 compare_models(fit_lm(sbp1 ~ sbp0, trial), fit_lm(sbp1 ~ sbp0 + arm, trial))
+compare_models(fit_cox(Surv(time, status) ~ arm, trial),
+  fit_cox(Surv(time, status) ~ arm + stage, trial))
 compare_poly(cost ~ age, trial)
 compare_counts(visits ~ arm + smoker + offset(log(fu)), trial)
 }

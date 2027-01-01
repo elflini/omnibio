@@ -13,7 +13,7 @@ R 4.1 이상이면 되고, 함께 설치할 패키지와 Rtools가 필요 없습
 ### Windows (R 4.3 이상)
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.zip",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.1.zip",
                  repos = NULL, type = "win.binary")
 ```
 
@@ -22,7 +22,7 @@ zip을 직접 내려받았다면 **압축을 풀지 말고** `install.packages(f
 ### macOS, Linux, 그 밖의 R 버전
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.tar.gz",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.1.tar.gz",
                  repos = NULL, type = "source")
 ```
 

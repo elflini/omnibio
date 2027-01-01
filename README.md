@@ -17,7 +17,7 @@ omnibio needs R 4.1 or later and nothing else.
 ### Windows (R 4.3 or later)
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.zip",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.1.zip",
                  repos = NULL, type = "win.binary")
 ```
 
@@ -26,7 +26,7 @@ If you downloaded the .zip file, do not unzip it. Run `install.packages(file.cho
 ### macOS, Linux and other R versions
 
 ```r
-install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.0.tar.gz",
+install.packages("https://elflini.github.io/omnibio/downloads/omnibio_1.1.1.tar.gz",
                  repos = NULL, type = "source")
 ```
 

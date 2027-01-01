@@ -114,7 +114,7 @@ vcov.ob_model <- function(object, ...) object$vcov
 nobs.ob_model <- function(object, ...) object$nobs %||% length(object$y)
 #' @rdname model_methods
 #' @export
-logLik.ob_model <- function(object, ...) structure(object$loglik, df = object$npar, nobs = object$nobs %||% length(object$y), class = "logLik")
+logLik.ob_model <- function(object, ...) structure(object$loglik, df = object$npar, nobs = if (inherits(object, "ob_cox")) object$events else object$nobs %||% length(object$y), class = "logLik")
 #' @rdname model_methods
 #' @export
 fitted.ob_model <- function(object, ...) object$fitted

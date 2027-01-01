@@ -24,6 +24,8 @@
 .need_level <- function(x) if (!is.numeric(x) || length(x) != 1 || is.na(x) || x <= 0 || x >= 1)
   .stop("'conf.level' must be a single number between 0 and 1.")
 .deparse1 <- function(x) paste(deparse(x, width.cutoff = 500L), collapse = " ")
+.varies <- function(x, id) any(tapply(as.character(x), as.character(id), function(z) length(unique(z))) > 1)   # does x change within an id?
+.fun_label <- function(f, x) { b <- body(f); s <- if (!is.null(b)) .deparse1(b); if (is.null(s) || grepl("^\\.(Call|External|Internal|C)\\(", s)) { s <- if (is.call(x) && identical(x[[1]], as.name("function")) || is.null(x)) "time" else paste0(if (is.character(x)) x else .deparse1(x), "(t)") }; s }
 .bq <- function(v) ifelse(make.names(v) == v, v, paste0("`", v, "`"))
 .vars <- function(x) if (is.null(x)) character() else if (inherits(x, "formula")) all.vars(x) else as.character(x)
 .has <- function(data, v) { m <- setdiff(v, names(data)); if (length(m)) .stop("Variable(s) not found in data: ", paste(m, collapse = ", ")) }

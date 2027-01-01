@@ -95,3 +95,9 @@
 "Repeated measurements","GEE unstructured, poisson: estimates, robust SE","geepack::geeglm",1.76360797099484e-06,1e-04,TRUE
 "Multiple imputation","Rubin's rules: estimates, SE, df, FMI","mice::pool",1.4210854715202e-13,1e-06,TRUE
 "Sample size","Two-sample t, one-way ANOVA, two proportions: N","stats::power.*",0,1e-06,TRUE
+"Comparison of survival models","Cox: likelihood ratio, p","survival::anova.coxph",1.13686837721616e-13,1e-06,TRUE
+"Comparison of survival models","Cox: AIC, BIC","stats::AIC, BIC",1.13686837721616e-13,1e-06,TRUE
+"Comparison of survival models","Stratified Cox: likelihood ratio","survival::anova.coxph",3.41060513164848e-13,1e-06,TRUE
+"Comparison of survival models","AFT weibull: likelihood ratio","survival::anova.survreg",6.54836185276508e-11,1e-06,TRUE
+"Comparison of survival models","AFT lognormal: likelihood ratio","survival::anova.survreg",1.45519152283669e-11,1e-06,TRUE
+"Comparison of survival models","AFT loglogistic: likelihood ratio","survival::anova.survreg",2.00088834390044e-11,1e-06,TRUE

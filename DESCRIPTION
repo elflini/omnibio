@@ -1,7 +1,7 @@
 Package: omnibio
 Type: Package
 Title: Self-Contained Biostatistics with Publication-Ready Tables and Figures
-Version: 1.1.0
+Version: 1.1.1
 Date: 2027-01-01
 Authors@R: person("Jin Hyun", "Nam", email = "elflini@users.noreply.github.com", role = c("aut", "cre"),
     comment = "Bio-Health Big Data Lab")

@@ -1,3 +1,10 @@
+# omnibio 1.1.1
+
+* `compare_models()` now compares Cox, accelerated failure time and parametric survival models, which stopped with an error before although the help page names `fit_cox()`. Cox models with different strata or methods for ties are refused, and no likelihood ratio test is given with cluster-robust standard errors or if only one of the models has a frailty. GEE and Fine-Gray models, which have no ordinary likelihood, stop with a message that names the alternative.
+* `fit_rm_anova()` and `plot_profile()` no longer fail when the identifier is a factor with unused levels, for example after removing participants.
+* `fit_cox(tvc = , tt = log)`: the note names the function of time instead of "NULL". The estimates were correct.
+* `BIC()` of a Cox model counts events instead of observations, as the table `Fit` already did. Values of `BIC()` change; the table does not.
+
 # omnibio 1.1.0
 
 The clinical data sets are now part of the package, and no other package is needed to use them.
